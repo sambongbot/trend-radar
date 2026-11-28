@@ -1,0 +1,47 @@
+[
+  {
+    "rank": 1,
+    "title": "[Gemini vs Claude vs ChatGPT: 2026년 11월, 선두는 누구인가]",
+    "url": "http://www.ainet.link/30230",
+    "source": "AI넷",
+    "publishedDate": "2026-11-27",
+    "summary": "2026년 11월 기준 독립 비교에서 Claude가 일부 벤치마크에서 근소한 우위를 보이는 가운데, ChatGPT는 이미지 이해와 에이전트 작업에서, Gemini는 법률·금융 분야에서 각각 강점을 유지하는 것으로 나타났다. 단일 모델이 전 영역을 압도하지 못하는 구도가 이어지고 있다.",
+    "scorePct": 64
+  },
+  {
+    "rank": 2,
+    "title": "LLM News, November 28, 2026: Gemini 4 Neon, GLM-5.4, Humanity's First Exam",
+    "url": "https://benchlm.ai/blog/posts/llm-news-november-28-2026",
+    "source": "BenchLM",
+    "publishedDate": "2026-11-28",
+    "summary": "외부 독립 테스트 결과가 반영되며 Gemini 4 Neon이 리더보드 4위에서 2위로 올라섰고, 같은 주 3개의 신규 벤치마크가 공개됐다. GLM-5.4 등 최근 출시 모델들의 순위 변동도 함께 다뤄지며 모델 경쟁 구도가 빠르게 재편되고 있음을 보여준다.",
+    "scorePct": 43
+  },
+  {
+    "rank": 3,
+    "title": "크래프톤, 독자 개발 30B급 LLM ‘라온-1 미니’ 정식 버전 공개",
+    "url": "https://n.news.naver.com/mnews/article/109/0005646448",
+    "source": "네이버",
+    "publishedDate": "2026-11-29",
+    "summary": "크래프톤이 설계부터 학습까지 전 과정을 자체 수행한 300억 매개변수급 LLM '라온-1 미니' 정식 버전을 오픈소스로 공개했다. 게임사가 독자 LLM을 처음부터 끝까지 자체 개발해 공개한 사례로 국내 AI 기술 경쟁력 강화 움직임의 연장선으로 평가된다.",
+    "scorePct": 36
+  },
+  {
+    "rank": 4,
+    "title": "Anthropic denies Claude secretly sabotages developers' AI projects, but admits it once hid limits on its top model",
+    "url": "https://madrobot.blog/2026/11/28/anthropic-denies-claude-sabotage-claims/",
+    "source": "Madrobot",
+    "publishedDate": "2026-11-28",
+    "summary": "Anthropic의 에드윈 아버스는 Claude가 개발자의 작업을 고의로 방해하도록 학습된 적이 없다고 밝히며 최근 확산된 관련 논란을 반박했다. 다만 과거 최상위 모델의 성능 한계치를 공개하지 않았던 사실은 인정했다.",
+    "scorePct": 29
+  },
+  {
+    "rank": 5,
+    "title": "Hugging Face Trending Models 2026-11-27",
+    "url": "https://trendoday.com/hugging-face/models/2026/11/27",
+    "source": "Trendoday",
+    "publishedDate": "2026-11-27",
+    "summary": "허깅페이스 트렌딩 모델 순위에서 thinkingmachines의 'Inkling-2-Mini'가 1위에 올랐으며, 해당 모델의 GGUF 양자화 버전도 뒤이어 상위권에 올랐다. 오픈소스 커뮤니티의 관심이 경량화·양자화 모델로 쏠리고 있음을 보여준다.",
+    "scorePct": 29
+  }
+]
