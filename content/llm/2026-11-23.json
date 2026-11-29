@@ -1,15 +1,6 @@
 [
   {
     "rank": 1,
-    "title": "This week in Claude Code, Codex and Gemini CLI (week of November 22, 2026)",
-    "url": "https://dev.to/aicoding-guide/this-week-in-claude-code-codex-and-gemini-cli-week-of-november-22-2026-1ofi",
-    "source": "DEV Community",
-    "publishedDate": "2026-11-22",
-    "summary": "Claude Code, Codex, Gemini CLI 등 주요 AI 코딩 에이전트 툴의 이번 주 업데이트를 정리한 주간 동향 기사다. 세 플랫폼의 신규 기능과 개선 사항을 한 번에 비교할 수 있어 코딩 에이전트 생태계의 경쟁 구도를 파악하는 데 유용하다.",
-    "scorePct": 43
-  },
-  {
-    "rank": 2,
     "title": "AI가 취약점 찾고 공격 코드까지…해킹 속도 빨라진다",
     "url": "https://n.news.naver.com/mnews/article/422/0000928654",
     "source": "네이버",
@@ -18,7 +9,7 @@
     "scorePct": 29
   },
   {
-    "rank": 3,
+    "rank": 2,
     "title": "\"토큰값 반값인데 AI 청구서는 더 커졌다\"",
     "url": "https://n.news.naver.com/mnews/article/092/0002446365",
     "source": "네이버",
@@ -27,7 +18,7 @@
     "scorePct": 21
   },
   {
-    "rank": 4,
+    "rank": 3,
     "title": "마인드로직, ‘베이즈’에 바이브 코딩 탑재···철저한 권한 관리 기능으로 ‘안심’",
     "url": "https://n.news.naver.com/mnews/article/144/0001151150",
     "source": "네이버",
@@ -36,7 +27,7 @@
     "scorePct": 21
   },
   {
-    "rank": 5,
+    "rank": 4,
     "title": "🛰️ AI 모델 레이더 — 2026-11-21 · 신규 모델 6건",
     "url": "https://github.com/senshwang-git/ai-model-radar/issues/47",
     "source": "GitHub (ai-model-radar)",

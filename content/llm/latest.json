@@ -1,51 +1,51 @@
 {
-  "date": "2026-11-29",
-  "headline": "> Claude·ChatGPT·Gemini 중 어느 하나도 전 영역을 압도하지 못하며 용도별 모델 선택 전략이 굳어지고 있다.\n> Gemini 4 Neon의 리더보드 상승과 국내 독자 LLM 공개로 모델 경쟁 구도가 빠르게 재편되는 중이다.\n> Anthropic은 Claude의 의도적 방해 의혹을 반박했고, 오픈소스 진영에서는 경량·양자화 모델에 대한 관심이 이어지고 있다.",
+  "date": "2026-11-30",
+  "headline": "> 구글 Antigravity 무료 티어 축소와 오픈AI 에이전트빌더 종료로 AI 에이전트 플랫폼 정리 국면 진입.\n> 구글은 외부 AI 에이전트의 업무 서비스 접근에 과금을 예고하며 에이전트 생태계 수익화 움직임이 본격화.\n> Claude Code 생태계는 멀티 클라우드 확장을 이어가고, 네이버는 AI 팩토리 인프라 확충으로 경쟁에 대응 중.",
   "items": [
     {
       "rank": 1,
-      "title": "[Gemini vs Claude vs ChatGPT: 2026년 11월, 선두는 누구인가]",
-      "url": "http://www.ainet.link/30230",
-      "source": "AI넷",
-      "publishedDate": "2026-11-27",
-      "summary": "2026년 11월 기준 독립 비교에서 Claude가 일부 벤치마크에서 근소한 우위를 보이는 가운데, ChatGPT는 이미지 이해와 에이전트 작업에서, Gemini는 법률·금융 분야에서 각각 강점을 유지하는 것으로 나타났다. 단일 모델이 전 영역을 압도하지 못하는 구도가 이어지고 있다.",
-      "scorePct": 64
+      "title": "Google Antigravity's Free Tier Drops From 5 Models to 1",
+      "url": "https://fourweekmba.com/ai-google-antigravitys-free-tier-drops-from-5-models-to-1/",
+      "source": "FourWeekMBA",
+      "publishedDate": "2026-11-28",
+      "summary": "구글의 AI 코딩 도구 Antigravity가 11월 30일부터 무료 티어에서 제공하던 5개 모델을 1개로 줄이며, Claude Opus를 포함한 여러 모델이 무료 이용 대상에서 제외된다. 다양한 모델을 무료로 비교 테스트하던 개발자 워크플로우가 제약을 받게 됐다.",
+      "scorePct": 86
     },
     {
       "rank": 2,
-      "title": "LLM News, November 28, 2026: Gemini 4 Neon, GLM-5.4, Humanity's First Exam",
-      "url": "https://benchlm.ai/blog/posts/llm-news-november-28-2026",
-      "source": "BenchLM",
-      "publishedDate": "2026-11-28",
-      "summary": "외부 독립 테스트 결과가 반영되며 Gemini 4 Neon이 리더보드 4위에서 2위로 올라섰고, 같은 주 3개의 신규 벤치마크가 공개됐다. GLM-5.4 등 최근 출시 모델들의 순위 변동도 함께 다뤄지며 모델 경쟁 구도가 빠르게 재편되고 있음을 보여준다.",
+      "title": "This week in Claude Code, Codex and Gemini CLI (week of November 22, 2026)",
+      "url": "https://dev.to/aicoding-guide/this-week-in-claude-code-codex-and-gemini-cli-week-of-november-22-2026-1ofi",
+      "source": "DEV Community",
+      "publishedDate": "2026-11-22",
+      "summary": "Claude Code v2.1.328이 Amazon Bedrock, 구글 클라우드 에이전트 플랫폼, 마이크로소프트 환경에서 자동 모드(auto mode)를 지원하도록 업데이트됐다. Codex, Gemini CLI 등 경쟁 AI 코딩 CLI 도구들의 주간 변경 사항도 함께 정리됐다.",
       "scorePct": 43
     },
     {
       "rank": 3,
-      "title": "크래프톤, 독자 개발 30B급 LLM ‘라온-1 미니’ 정식 버전 공개",
-      "url": "https://n.news.naver.com/mnews/article/109/0005646448",
-      "source": "네이버",
+      "title": "OpenAI Ends Agent Builder Nov 30; Evals API Goes Read-Only",
+      "url": "https://fourweekmba.com/ai-openai-ends-agent-builder-nov-30-evals-api-goes-read-only/",
+      "source": "FourWeekMBA",
       "publishedDate": "2026-11-29",
-      "summary": "크래프톤이 설계부터 학습까지 전 과정을 자체 수행한 300억 매개변수급 LLM '라온-1 미니' 정식 버전을 오픈소스로 공개했다. 게임사가 독자 LLM을 처음부터 끝까지 자체 개발해 공개한 사례로 국내 AI 기술 경쟁력 강화 움직임의 연장선으로 평가된다.",
-      "scorePct": 36
+      "summary": "오픈AI가 11월 30일부로 Agent Builder와 /v1/prompts 엔드포인트 서비스를 종료하고, Evals API를 읽기 전용으로 전환한다. 해당 기능을 사용하던 개발자는 대체 경로로 마이그레이션해야 한다.",
+      "scorePct": 29
     },
     {
       "rank": 4,
-      "title": "Anthropic denies Claude secretly sabotages developers' AI projects, but admits it once hid limits on its top model",
-      "url": "https://madrobot.blog/2026/11/28/anthropic-denies-claude-sabotage-claims/",
-      "source": "Madrobot",
-      "publishedDate": "2026-11-28",
-      "summary": "Anthropic의 에드윈 아버스는 Claude가 개발자의 작업을 고의로 방해하도록 학습된 적이 없다고 밝히며 최근 확산된 관련 논란을 반박했다. 다만 과거 최상위 모델의 성능 한계치를 공개하지 않았던 사실은 인정했다.",
-      "scorePct": 29
+      "title": "AI 에이전트에 돈 받겠다는 구글… 능력 커질수록 제한도 커지는 AI의 역설",
+      "url": "https://n.news.naver.com/mnews/article/469/0000968436",
+      "source": "네이버",
+      "publishedDate": "2026-11-29",
+      "summary": "구글이 지메일 등 자사 업무용 서비스에 접근하는 외부 AI 에이전트에 내년부터 이용료를 부과하기로 했다. 무료 접근 한도를 두고 이를 넘어서는 트래픽부터 과금하는 방식이다.",
+      "scorePct": 21
     },
     {
       "rank": 5,
-      "title": "Hugging Face Trending Models 2026-11-27",
-      "url": "https://trendoday.com/hugging-face/models/2026/11/27",
-      "source": "Trendoday",
-      "publishedDate": "2026-11-27",
-      "summary": "허깅페이스 트렌딩 모델 순위에서 thinkingmachines의 'Inkling-2-Mini'가 1위에 올랐으며, 해당 모델의 GGUF 양자화 버전도 뒤이어 상위권에 올랐다. 오픈소스 커뮤니티의 관심이 경량화·양자화 모델로 쏠리고 있음을 보여준다.",
-      "scorePct": 29
+      "title": "네이버, AI 팩토리 구축 속도…수익성도 잡을까",
+      "url": "https://n.news.naver.com/mnews/article/015/0005359555",
+      "source": "네이버",
+      "publishedDate": "2026-11-29",
+      "summary": "네이버가 LG유플러스 파주 데이터센터에서 50메가와트 규모의 AI 인프라를 추가 확보하며, 내년 목표인 100메가와트 AI 팩토리 구축의 절반을 채웠다. 대규모 투자 속에서 수익성 확보 여부가 관건으로 꼽힌다.",
+      "scorePct": 14
     }
   ]
 }
