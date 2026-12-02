@@ -1,0 +1,47 @@
+[
+  {
+    "rank": 1,
+    "title": "You can now use Claude by talking to your Apple Watch",
+    "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+    "source": "TechCrunch",
+    "publishedDate": "2026-12-01",
+    "summary": "Anthropic이 애플워치 전용 Claude 앱을 출시해 화면 없이 음성만으로 챗봇과 대화할 수 있게 됐다. 모바일 앱을 넘어 웨어러블까지 LLM 인터페이스가 확장되는 첫 사례다.",
+    "scorePct": 43
+  },
+  {
+    "rank": 2,
+    "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+    "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+    "source": "TechCrunch",
+    "publishedDate": "2026-12-02",
+    "summary": "OpenAI가 최상위 유료 요금제에서만 쓸 수 있던 선제적 AI 비서 기능 'Dots'를 ChatGPT Plus 요금제로 확대 적용했다. 더 넓은 사용자층이 에이전트형 자동화 기능에 접근할 수 있게 됐다.",
+    "scorePct": 43
+  },
+  {
+    "rank": 3,
+    "title": "Cursor Becomes Grok Build With a Rebuilt AI Coding Workspace",
+    "url": "https://winbuzzer.com/2026/12/01/cursor-becomes-grok-build-with-a-rebuilt-ai-coding-workspace-xcxwbn/",
+    "source": "WinBuzzer",
+    "publishedDate": "2026-12-01",
+    "summary": "AI 코딩 에디터 Cursor가 Grok Build로 리브랜딩되며 데스크톱 작업공간이 전면 재설계됐다. 프로젝트 관리 방식까지 바뀌는 대규모 개편이다.",
+    "scorePct": 43
+  },
+  {
+    "rank": 4,
+    "title": "Claude Code 2.1.334: auto-compact drops to 400K, worktrees stop losing commits",
+    "url": "https://www.claudehub.fr/en/blog/claude-code-2-1-334-autocompact-400k-worktrees-reliability/",
+    "source": "ClaudeHub",
+    "publishedDate": "2026-12-01",
+    "summary": "Claude Code 2.1.334 업데이트로 auto-compact 임계값이 40만 토큰으로 확대되고, 워크트리 사용 중 커밋이 유실되던 문제가 해결됐다. 장시간 세션과 멀티 워크트리 작업의 안정성이 개선됐다.",
+    "scorePct": 36
+  },
+  {
+    "rank": 5,
+    "title": "엔비디아, 차세대 오픈 모델 '네모트론 4' 발표...내년 초 출시",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218018",
+    "source": "AI타임스",
+    "publishedDate": "2026-12-02",
+    "summary": "엔비디아가 GTC 워싱턴에서 코딩·기업 지식업무·AI 에이전트 작업에 특화한 차세대 오픈 모델군 '네모트론4'를 공개했다. Ultra·Super·Lightning 세 종류로 구성되며 내년 초 출시될 예정이다.",
+    "scorePct": 29
+  }
+]
