@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-04",
-  "headline": "> 오픈AI-스페이스X 합의로 Grok Build(구 Cursor)의 OpenAI 모델 지원이 유지되며 AI 코딩 도구 공급 경쟁이 이어졌다.\n> 아마존 Ergo와 구글 제미나이4 라이브가 각각 가격 경쟁력과 응답 속도를 앞세운 신모델을 공개했다.\n> 업스테이지는 한국어 정보 최신성 벤치마크를 내놓으며 LLM 평가 인프라를 넓혔다.",
+  "date": "2026-12-05",
+  "headline": "> 구글·알리바바·업스테이지·Z.ai가 하루 사이 나란히 신모델을 공개하며 LLM 경쟁이 속도전으로 번지고 있다.\n> 큐원4·GLM-5.4 등 오픈 가중치 모델 공개가 이어지며 중형·경량 모델 경쟁이 심화되는 모습이다.\n> 완전동형암호 LLM 등 프라이버시 보존형 추론 연구도 새로운 실험 단계에 들어섰다.",
   "items": [
     {
       "rank": 1,
-      "title": "CROSSPOST: SIMON WILLISON: Three LLM Inflection Points in Twelve Months",
-      "url": "https://delong.micro.blog/2026/12/01/crosspost-simon-willison-three-llm.html",
-      "source": "Brad DeLong (crosspost of Simon Willison)",
-      "publishedDate": "2026-12-01",
-      "summary": "업계 관찰자가 최근 1년간 프런티어 LLM 역량 변화의 주요 변곡점들을 정리했다. 2026년 하반기 출시된 모델들이 시각적 추론 등에서 눈에 띄는 발전을 보였다는 평가가 담겼다.",
-      "scorePct": 71
+      "title": "Gemini 4 Neon now available for AI Mode in Google Search",
+      "url": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/",
+      "source": "9to5Google",
+      "publishedDate": "2026-12-04",
+      "summary": "구글이 제미나이4 네온 모델을 구글 검색의 AI 모드에 전 세계 순차 적용하기 시작했다. 구글 AI 프로 요금제 가입자부터 적용되며, 검색 결과에 최신 모델의 추론 능력을 결합하려는 시도다.",
+      "scorePct": 43
     },
     {
       "rank": 2,
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-      "source": "TechCrunch",
+      "title": "GLM-5.4 Is Out on Z.ai's Coding Plan: What Is Confirmed",
+      "url": "https://cellcog.ai/blog/glm-5-4/",
+      "source": "CellCog",
       "publishedDate": "2026-12-02",
-      "summary": "오픈AI가 스페이스X와 새 계약을 체결하며 코딩 도구 Grok Build(구 Cursor)에서 당초 중단 예정이던 OpenAI 모델 지원을 유지하기로 했다. 모델 제공사 간 협상 결과에 따라 코딩 어시스턴트의 모델 가용성이 좌우된 사례다.",
-      "scorePct": 57
+      "summary": "Z.ai가 신규 모델 GLM-5.4의 API를 기존 GLM-5.3과 동일한 가격에 공개하며 비전 지원과 '루프 트랜스' 기능을 추가했다. 코딩 플랜을 통해 개발자들이 곧바로 사용할 수 있도록 제공된다.",
+      "scorePct": 29
     },
     {
       "rank": 3,
-      "title": "Amazon debuts open weights AI model Ergo running at up to 2,200 tokens per second on its Trainium chips",
-      "url": "https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips",
-      "source": "VentureBeat",
-      "publishedDate": "2026-12-01",
-      "summary": "아마존이 자체 개발한 오픈 가중치 모델 'Ergo-1.0'을 공개했다. 트레이니엄 칩에서 초당 최대 2,200토큰 처리 속도를 내며, 토큰 가격은 GPT-6.2 Sol 및 Claude Sonnet 5 대비 67% 낮다.",
+      "title": "Introducing Solar Mini 4.5",
+      "url": "https://www.upstage.ai/blog/en/solar-mini-4-5",
+      "source": "Upstage",
+      "publishedDate": "2026-12-03",
+      "summary": "업스테이지가 독자적인 전문가 혼합(MoE) 구조를 적용한 경량 에이전트 모델 '솔라 미니 4.5'를 공개했다. 적은 연산 자원으로도 에이전트형 작업 수행을 목표로 설계됐다.",
       "scorePct": 29
     },
     {
       "rank": 4,
-      "title": "구글, 응답속도 0.5초 미만 음성 AI '제미나이4 라이브' 공개",
-      "url": "https://n.news.naver.com/mnews/article/030/0003493154",
-      "source": "네이버",
-      "publishedDate": "2026-12-03",
-      "summary": "구글이 응답 지연을 0.5초 미만으로 줄이고 음성 응답 속도를 기존 대비 3배 이상 높인 음성 특화 모델 '제미나이4 라이브'를 공개했다. 추론 성능과 응답 속도를 동시에 개선해 실시간 음성 AI의 체감 품질을 끌어올렸다.",
-      "scorePct": 21
+      "title": "Alibaba Releases Qwen4-35B-A3B, the First Mid-Size Qwen4 Open Weights",
+      "url": "https://pandaily.com/qwen4-35b-a3b-open-weights",
+      "source": "Pandaily",
+      "publishedDate": "2026-12-04",
+      "summary": "알리바바 큐원팀이 큐원4 계열 최초의 중형 오픈 가중치 모델 '큐원4-35B-A3B'를 공개했다. 혼합 전문가 구조를 적용해 적은 활성 파라미터로도 성능을 확보한 것이 특징이다.",
+      "scorePct": 29
     },
     {
       "rank": 5,
-      "title": "업스테이지, AI 한국어 정보 최신성 평가하는 벤치마크 2종 개발",
-      "url": "https://n.news.naver.com/mnews/article/030/0003493109",
-      "source": "네이버",
-      "publishedDate": "2026-12-04",
-      "summary": "업스테이지가 LLM의 한국어 정보 최신성을 평가하는 벤치마크 2종을 새로 구축해 공개했다. LLM이 학습 데이터 수집 시점 이후의 정보를 반영하지 못하는 한계를 측정하기 위한 지표다.",
-      "scorePct": 21
+      "title": "AI 개발사도 대화 내용 못 본다…완전동형암호 적용 LLM 등장",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218033",
+      "source": "AI타임스",
+      "publishedDate": "2026-12-02",
+      "summary": "한 암호 기술 스타트업이 완전동형암호(FHE)를 적용해 입력과 출력을 암호화된 상태로 처리하는 LLM '벨-제로'를 연구용 프리뷰로 공개했다. 메타 라마 3.1 8B를 기반으로 하며, 모델 운영사조차 대화 내용을 열람할 수 없는 구조를 구현한 것이 특징이다.",
+      "scorePct": 14
     }
   ]
 }

@@ -1,0 +1,47 @@
+[
+  {
+    "rank": 1,
+    "title": "Gemini 4 Neon now available for AI Mode in Google Search",
+    "url": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/",
+    "source": "9to5Google",
+    "publishedDate": "2026-12-04",
+    "summary": "구글이 제미나이4 네온 모델을 구글 검색의 AI 모드에 전 세계 순차 적용하기 시작했다. 구글 AI 프로 요금제 가입자부터 적용되며, 검색 결과에 최신 모델의 추론 능력을 결합하려는 시도다.",
+    "scorePct": 43
+  },
+  {
+    "rank": 2,
+    "title": "GLM-5.4 Is Out on Z.ai's Coding Plan: What Is Confirmed",
+    "url": "https://cellcog.ai/blog/glm-5-4/",
+    "source": "CellCog",
+    "publishedDate": "2026-12-02",
+    "summary": "Z.ai가 신규 모델 GLM-5.4의 API를 기존 GLM-5.3과 동일한 가격에 공개하며 비전 지원과 '루프 트랜스' 기능을 추가했다. 코딩 플랜을 통해 개발자들이 곧바로 사용할 수 있도록 제공된다.",
+    "scorePct": 29
+  },
+  {
+    "rank": 3,
+    "title": "Introducing Solar Mini 4.5",
+    "url": "https://www.upstage.ai/blog/en/solar-mini-4-5",
+    "source": "Upstage",
+    "publishedDate": "2026-12-03",
+    "summary": "업스테이지가 독자적인 전문가 혼합(MoE) 구조를 적용한 경량 에이전트 모델 '솔라 미니 4.5'를 공개했다. 적은 연산 자원으로도 에이전트형 작업 수행을 목표로 설계됐다.",
+    "scorePct": 29
+  },
+  {
+    "rank": 4,
+    "title": "Alibaba Releases Qwen4-35B-A3B, the First Mid-Size Qwen4 Open Weights",
+    "url": "https://pandaily.com/qwen4-35b-a3b-open-weights",
+    "source": "Pandaily",
+    "publishedDate": "2026-12-04",
+    "summary": "알리바바 큐원팀이 큐원4 계열 최초의 중형 오픈 가중치 모델 '큐원4-35B-A3B'를 공개했다. 혼합 전문가 구조를 적용해 적은 활성 파라미터로도 성능을 확보한 것이 특징이다.",
+    "scorePct": 29
+  },
+  {
+    "rank": 5,
+    "title": "AI 개발사도 대화 내용 못 본다…완전동형암호 적용 LLM 등장",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218033",
+    "source": "AI타임스",
+    "publishedDate": "2026-12-02",
+    "summary": "한 암호 기술 스타트업이 완전동형암호(FHE)를 적용해 입력과 출력을 암호화된 상태로 처리하는 LLM '벨-제로'를 연구용 프리뷰로 공개했다. 메타 라마 3.1 8B를 기반으로 하며, 모델 운영사조차 대화 내용을 열람할 수 없는 구조를 구현한 것이 특징이다.",
+    "scorePct": 14
+  }
+]
