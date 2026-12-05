@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-05",
-  "headline": "> 구글·알리바바·업스테이지·Z.ai가 하루 사이 나란히 신모델을 공개하며 LLM 경쟁이 속도전으로 번지고 있다.\n> 큐원4·GLM-5.4 등 오픈 가중치 모델 공개가 이어지며 중형·경량 모델 경쟁이 심화되는 모습이다.\n> 완전동형암호 LLM 등 프라이버시 보존형 추론 연구도 새로운 실험 단계에 들어섰다.",
+  "date": "2026-12-06",
+  "headline": "> 제미나이4 네온이 실무형 디버깅 테스트 1위, 클로드 페이블 5.2는 종합 리더보드 선두 유지\n> 앤트로픽이 테라폼 프로바이더를 베타 공개해 클로드 에이전트의 코드형 관리를 지원\n> 오픈AI는 GPT-6.2 부진 여파로 매출 정체, API엔 상태 모니터링 알림 기능 추가",
   "items": [
     {
       "rank": 1,
-      "title": "Gemini 4 Neon now available for AI Mode in Google Search",
-      "url": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/",
-      "source": "9to5Google",
+      "title": "Gemini 4 Neon Tops Nine-Model AI Debugging Test",
+      "url": "https://wisevoter.com/world/2026/12/04/gemini-4-neon-leads-ai-debugging-benchmark",
+      "source": "Wisevoter (citing VentureBeat)",
       "publishedDate": "2026-12-04",
-      "summary": "구글이 제미나이4 네온 모델을 구글 검색의 AI 모드에 전 세계 순차 적용하기 시작했다. 구글 AI 프로 요금제 가입자부터 적용되며, 검색 결과에 최신 모델의 추론 능력을 결합하려는 시도다.",
-      "scorePct": 43
+      "summary": "벤처비트가 진행한 실무형 디버깅 테스트에서 아홉 개 프런티어 모델 중 제미나이4 네온이 가장 높은 점수로 1위를 차지했다. 실제 코드베이스의 버그를 얼마나 정확히 찾아내는지를 기준으로 삼은 평가라 기존 수치 벤치마크보다 실용적 지표로 꼽힌다.",
+      "scorePct": 86
     },
     {
       "rank": 2,
-      "title": "GLM-5.4 Is Out on Z.ai's Coding Plan: What Is Confirmed",
-      "url": "https://cellcog.ai/blog/glm-5-4/",
-      "source": "CellCog",
-      "publishedDate": "2026-12-02",
-      "summary": "Z.ai가 신규 모델 GLM-5.4의 API를 기존 GLM-5.3과 동일한 가격에 공개하며 비전 지원과 '루프 트랜스' 기능을 추가했다. 코딩 플랜을 통해 개발자들이 곧바로 사용할 수 있도록 제공된다.",
-      "scorePct": 29
+      "title": "AI & LLM Leaderboard (Dec 2026): Top AI Models",
+      "url": "https://www.benchleader.com/",
+      "source": "BenchLeader",
+      "publishedDate": "2026-12-03",
+      "summary": "벤치리더 인덱스 집계에서 12월 3일 기준 클로드 페이블 5.2(최대 성능 모드)가 70.5점으로 선두에 올랐다. 여러 모델이 근소한 차이로 각축을 벌이는 가운데 종합 리더보드 1위가 또 한 번 교체됐다.",
+      "scorePct": 71
     },
     {
       "rank": 3,
-      "title": "Introducing Solar Mini 4.5",
-      "url": "https://www.upstage.ai/blog/en/solar-mini-4-5",
-      "source": "Upstage",
-      "publishedDate": "2026-12-03",
-      "summary": "업스테이지가 독자적인 전문가 혼합(MoE) 구조를 적용한 경량 에이전트 모델 '솔라 미니 4.5'를 공개했다. 적은 연산 자원으로도 에이전트형 작업 수행을 목표로 설계됐다.",
-      "scorePct": 29
+      "title": "Anthropic Terraform provider: Claude agents as code, in beta",
+      "url": "https://news.sulat.com/2026/12/04/anthropic-terraform-provider/",
+      "source": "Sulat AI & Tech News",
+      "publishedDate": "2026-12-04",
+      "summary": "앤트로픽이 클로드 플랫폼 리소스를 코드로 선언·관리할 수 있는 공식 테라폼 프로바이더를 베타로 공개했다. 에이전트 설정과 배포를 IaC 체계로 편입할 수 있게 되면서 인프라 자동화 워크플로에 클로드를 통합하기가 한결 쉬워졌다.",
+      "scorePct": 57
     },
     {
       "rank": 4,
-      "title": "Alibaba Releases Qwen4-35B-A3B, the First Mid-Size Qwen4 Open Weights",
-      "url": "https://pandaily.com/qwen4-35b-a3b-open-weights",
-      "source": "Pandaily",
-      "publishedDate": "2026-12-04",
-      "summary": "알리바바 큐원팀이 큐원4 계열 최초의 중형 오픈 가중치 모델 '큐원4-35B-A3B'를 공개했다. 혼합 전문가 구조를 적용해 적은 활성 파라미터로도 성능을 확보한 것이 특징이다.",
-      "scorePct": 29
+      "title": "📰 OpenAI API changes on 2026-12-03",
+      "url": "https://github.com/sahuagin/mu/issues/822",
+      "source": "GitHub (OpenAI API Changelog Tracker)",
+      "publishedDate": "2026-12-03",
+      "summary": "오픈AI가 에러율, 프롬프트 캐시 적중률 등 운영 지표에 대한 임계치·이벤트 알림 기능인 Health alerts를 API에 추가했다. 프로덕션에서 돌아가는 LLM 서비스의 상태를 실시간으로 감지할 수 있는 모니터링 기능이 강화된 것이다.",
+      "scorePct": 43
     },
     {
       "rank": 5,
-      "title": "AI 개발사도 대화 내용 못 본다…완전동형암호 적용 LLM 등장",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218033",
-      "source": "AI타임스",
-      "publishedDate": "2026-12-02",
-      "summary": "한 암호 기술 스타트업이 완전동형암호(FHE)를 적용해 입력과 출력을 암호화된 상태로 처리하는 LLM '벨-제로'를 연구용 프리뷰로 공개했다. 메타 라마 3.1 8B를 기반으로 하며, 모델 운영사조차 대화 내용을 열람할 수 없는 구조를 구현한 것이 특징이다.",
-      "scorePct": 14
+      "title": "WSJ \"오픈AI 매출 두 달째 제자리...4분기 내부 목표 20% 미달\"",
+      "url": "https://www.hankyung.com/article/202612049983i",
+      "source": "한국경제",
+      "publishedDate": "2026-12-04",
+      "summary": "월스트리트저널은 오픈AI의 11월 말 연환산 매출이 500억달러로 두 달째 제자리걸음을 하고 있다고 보도했다. 후속 모델 GPT-6.2에 대한 부진한 시장 반응이 4분기 내부 목표치를 20% 가까이 밑도는 주된 원인으로 지목됐다.",
+      "scorePct": 29
     }
   ]
 }
