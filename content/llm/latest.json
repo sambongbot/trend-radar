@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-06",
-  "headline": "> 제미나이4 네온이 실무형 디버깅 테스트 1위, 클로드 페이블 5.2는 종합 리더보드 선두 유지\n> 앤트로픽이 테라폼 프로바이더를 베타 공개해 클로드 에이전트의 코드형 관리를 지원\n> 오픈AI는 GPT-6.2 부진 여파로 매출 정체, API엔 상태 모니터링 알림 기능 추가",
+  "date": "2026-12-07",
+  "headline": "> 깃허브 코파일럿 '퓨전'이 코딩 에이전트 지수 1위에 오르며 비용 대비 성능 경쟁이 본격화됐다\n> 앤트로픽 오픈소스 지원 프로그램과 LLM 커맨드라인 도구 등 실무 생태계가 꾸준히 확장되고 있다\n> AI 추론력이 미해결 수학 난제 영역까지 뻗어가는 한편, 대형 플랫폼은 범용 AI 솔루션을 정리하고 있다",
   "items": [
     {
       "rank": 1,
-      "title": "Gemini 4 Neon Tops Nine-Model AI Debugging Test",
-      "url": "https://wisevoter.com/world/2026/12/04/gemini-4-neon-leads-ai-debugging-benchmark",
-      "source": "Wisevoter (citing VentureBeat)",
-      "publishedDate": "2026-12-04",
-      "summary": "벤처비트가 진행한 실무형 디버깅 테스트에서 아홉 개 프런티어 모델 중 제미나이4 네온이 가장 높은 점수로 1위를 차지했다. 실제 코드베이스의 버그를 얼마나 정확히 찾아내는지를 기준으로 삼은 평가라 기존 수치 벤치마크보다 실용적 지표로 꼽힌다.",
-      "scorePct": 86
-    },
-    {
-      "rank": 2,
-      "title": "AI & LLM Leaderboard (Dec 2026): Top AI Models",
-      "url": "https://www.benchleader.com/",
-      "source": "BenchLeader",
-      "publishedDate": "2026-12-03",
-      "summary": "벤치리더 인덱스 집계에서 12월 3일 기준 클로드 페이블 5.2(최대 성능 모드)가 70.5점으로 선두에 올랐다. 여러 모델이 근소한 차이로 각축을 벌이는 가운데 종합 리더보드 1위가 또 한 번 교체됐다.",
-      "scorePct": 71
-    },
-    {
-      "rank": 3,
-      "title": "Anthropic Terraform provider: Claude agents as code, in beta",
-      "url": "https://news.sulat.com/2026/12/04/anthropic-terraform-provider/",
-      "source": "Sulat AI & Tech News",
-      "publishedDate": "2026-12-04",
-      "summary": "앤트로픽이 클로드 플랫폼 리소스를 코드로 선언·관리할 수 있는 공식 테라폼 프로바이더를 베타로 공개했다. 에이전트 설정과 배포를 IaC 체계로 편입할 수 있게 되면서 인프라 자동화 워크플로에 클로드를 통합하기가 한결 쉬워졌다.",
+      "title": "GitHub Copilot Fusion tops Artificial Analysis's Coding Agent Index at 60, at $4.13 per task where Opus 5.5 in Claude Code costs $12.61",
+      "url": "https://mindpattern.ai/s/2026-12-06-github-copilot-fusion-tops-artificial-analysis-s-coding-agent-index-at-60-at-4-13-per",
+      "source": "Mindpattern",
+      "publishedDate": "2026-12-06",
+      "summary": "Artificial Analysis의 코딩 에이전트 지수에서 깃허브 코파일럿의 신규 라우팅 모델 '퓨전'이 60점으로 1위를 차지했다. 평균 작업당 비용은 4.13달러로, 클로드 코드에서 오퍼스 5.5를 쓸 때의 12.61달러보다 훨씬 저렴한 것으로 나타났다. 성능 경쟁에 이어 비용 효율성이 코딩 에이전트 시장의 새로운 경쟁 축으로 떠오르고 있다.",
       "scorePct": 57
     },
     {
+      "rank": 2,
+      "title": "비개발자 공무원, 오픈소스 AI 메인테이너 선정",
+      "url": "https://n.news.naver.com/mnews/article/092/0002448439",
+      "source": "네이버",
+      "publishedDate": "2026-12-07",
+      "summary": "개발을 전공하지 않은 현직 공무원이 직접 만든 AI 문서 도구로 앤트로픽의 오픈소스 메인테이너 지원 프로그램에 선정됐다. 해당 프로그램은 오픈소스 생태계에 실질적으로 기여한 개인을 지원하는 취지로 운영된다. 비전문 개발자도 AI 도구를 활용해 실제 오픈소스 프로젝트를 만들고 유지보수할 수 있음을 보여준 사례다.",
+      "scorePct": 36
+    },
+    {
+      "rank": 3,
+      "title": "Release: datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "source": "Simon Willison's Weblog",
+      "publishedDate": "2026-12-05",
+      "summary": "사이먼 윌리슨이 데이터 조회 도구 Datasette에 LLM 기능을 통합하는 datasette-llm 0.2a0을 공개했다. 이번 버전에서는 `datasette llm` 서브커맨드가 추가돼 커맨드라인에서 바로 LLM 호출을 실행할 수 있다. 데이터 분석 워크플로우에 LLM을 가볍게 접목하려는 개발자에게 실용적인 선택지를 제공한다.",
+      "scorePct": 29
+    },
+    {
       "rank": 4,
-      "title": "📰 OpenAI API changes on 2026-12-03",
-      "url": "https://github.com/sahuagin/mu/issues/822",
-      "source": "GitHub (OpenAI API Changelog Tracker)",
-      "publishedDate": "2026-12-03",
-      "summary": "오픈AI가 에러율, 프롬프트 캐시 적중률 등 운영 지표에 대한 임계치·이벤트 알림 기능인 Health alerts를 API에 추가했다. 프로덕션에서 돌아가는 LLM 서비스의 상태를 실시간으로 감지할 수 있는 모니터링 기능이 강화된 것이다.",
-      "scorePct": 43
+      "title": "[속보]“AI, 푸앵카레의 마지막 난제도 풀었다”…수학계 뒤흔드는 인공지능",
+      "url": "https://n.news.naver.com/mnews/article/016/0002733196",
+      "source": "네이버",
+      "publishedDate": "2026-12-06",
+      "summary": "인공지능이 100년 넘게 수학자들을 괴롭혀온 난제 해결에서 잇따라 성과를 내고 있다. 리만 가설 증명에 이어 이번에는 4차원 푸앵카레 추측을 반박하는 결과를 내놓아 수학계에 파장을 일으켰다. AI의 수학적 추론 능력이 정형화된 벤치마크를 넘어 전문가 수준의 미해결 난제 영역까지 확장되고 있음을 보여준다.",
+      "scorePct": 14
     },
     {
       "rank": 5,
-      "title": "WSJ \"오픈AI 매출 두 달째 제자리...4분기 내부 목표 20% 미달\"",
-      "url": "https://www.hankyung.com/article/202612049983i",
-      "source": "한국경제",
-      "publishedDate": "2026-12-04",
-      "summary": "월스트리트저널은 오픈AI의 11월 말 연환산 매출이 500억달러로 두 달째 제자리걸음을 하고 있다고 보도했다. 후속 모델 GPT-6.2에 대한 부진한 시장 반응이 4분기 내부 목표치를 20% 가까이 밑도는 주된 원인으로 지목됐다.",
-      "scorePct": 29
+      "title": "네이버, 클로바X 이어 'N클루' 종료…검색·쇼핑 AI 집중",
+      "url": "https://n.news.naver.com/mnews/article/003/0014366239",
+      "source": "네이버",
+      "publishedDate": "2026-12-06",
+      "summary": "네이버가 출시 약 2년 만에 기업용 AI 솔루션 'N클루'의 서비스를 종료하기로 했다. 올해 들어 대화형 AI 서비스 '클로바X'와 생성형 AI 검색 '큐:' 운영을 중단한 데 이어 세 번째 정리 조치다. 회사는 역량을 검색·쇼핑 중심 AI 서비스로 집중할 방침이다.",
+      "scorePct": 14
     }
   ]
 }
