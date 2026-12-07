@@ -1,50 +1,50 @@
 {
-  "date": "2026-12-07",
-  "headline": "> 깃허브 코파일럿 '퓨전'이 코딩 에이전트 지수 1위에 오르며 비용 대비 성능 경쟁이 본격화됐다\n> 앤트로픽 오픈소스 지원 프로그램과 LLM 커맨드라인 도구 등 실무 생태계가 꾸준히 확장되고 있다\n> AI 추론력이 미해결 수학 난제 영역까지 뻗어가는 한편, 대형 플랫폼은 범용 AI 솔루션을 정리하고 있다",
+  "date": "2026-12-08",
+  "headline": "> OpenAI가 GPT-5·o3 계열 API 지원을 12월 11일 종료하며 모델 세대교체를 가속한다.\n> 중국에서는 미니맥스가 구조조정 끝에 신모델로 1위에 오르며 경쟁 구도가 바뀌었다.\n> AI의 추론 능력이 수학 난제 반증과 UI 생성 디테일까지 파고들며 활용 범위를 넓히고 있다.",
   "items": [
     {
       "rank": 1,
-      "title": "GitHub Copilot Fusion tops Artificial Analysis's Coding Agent Index at 60, at $4.13 per task where Opus 5.5 in Claude Code costs $12.61",
-      "url": "https://mindpattern.ai/s/2026-12-06-github-copilot-fusion-tops-artificial-analysis-s-coding-agent-index-at-60-at-4-13-per",
-      "source": "Mindpattern",
-      "publishedDate": "2026-12-06",
-      "summary": "Artificial Analysis의 코딩 에이전트 지수에서 깃허브 코파일럿의 신규 라우팅 모델 '퓨전'이 60점으로 1위를 차지했다. 평균 작업당 비용은 4.13달러로, 클로드 코드에서 오퍼스 5.5를 쓸 때의 12.61달러보다 훨씬 저렴한 것으로 나타났다. 성능 경쟁에 이어 비용 효율성이 코딩 에이전트 시장의 새로운 경쟁 축으로 떠오르고 있다.",
-      "scorePct": 57
+      "title": "LLM UI Smells & How to Avoid Them",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "source": "Simon Willison's Weblog",
+      "publishedDate": "2026-12-07",
+      "summary": "Simon Willison이 LLM이 생성한 인터페이스에서 반복적으로 나타나는 시각적 특징들을 정리했다. 고정폭 글꼴 강조, 이모지 남용 등 'AI가 만든 티'를 알아보고 피하는 방법을 제시한다.",
+      "scorePct": 43
     },
     {
       "rank": 2,
-      "title": "비개발자 공무원, 오픈소스 AI 메인테이너 선정",
-      "url": "https://n.news.naver.com/mnews/article/092/0002448439",
-      "source": "네이버",
-      "publishedDate": "2026-12-07",
-      "summary": "개발을 전공하지 않은 현직 공무원이 직접 만든 AI 문서 도구로 앤트로픽의 오픈소스 메인테이너 지원 프로그램에 선정됐다. 해당 프로그램은 오픈소스 생태계에 실질적으로 기여한 개인을 지원하는 취지로 운영된다. 비전문 개발자도 AI 도구를 활용해 실제 오픈소스 프로젝트를 만들고 유지보수할 수 있음을 보여준 사례다.",
-      "scorePct": 36
+      "title": "What's New in Claude Code This Week (Nov 30-Dec 6)",
+      "url": "https://aiparabellum.com/whats-new-in-claude-code-nov-30-dec-6/",
+      "source": "AI Parabellum",
+      "publishedDate": "2026-12-06",
+      "summary": "Claude Code의 지난 한 주(11/30~12/6) 변경사항을 정리한 소식으로, git 주소를 통한 플러그인 설치와 Tab 자동완성 등 기능이 추가됐다. 코드 에이전트 도구의 세부 업데이트가 빠르게 누적되고 있음을 보여준다.",
+      "scorePct": 43
     },
     {
       "rank": 3,
-      "title": "Release: datasette-llm 0.2a0",
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-      "source": "Simon Willison's Weblog",
-      "publishedDate": "2026-12-05",
-      "summary": "사이먼 윌리슨이 데이터 조회 도구 Datasette에 LLM 기능을 통합하는 datasette-llm 0.2a0을 공개했다. 이번 버전에서는 `datasette llm` 서브커맨드가 추가돼 커맨드라인에서 바로 LLM 호출을 실행할 수 있다. 데이터 분석 워크플로우에 LLM을 가볍게 접목하려는 개발자에게 실용적인 선택지를 제공한다.",
-      "scorePct": 29
+      "title": "‘CEO 무급’ 배수진 끝에…새 AI 모델, 中 1위 등극 [마켓무버]",
+      "url": "https://n.news.naver.com/mnews/article/011/0004690330",
+      "source": "네이버",
+      "publishedDate": "2026-12-08",
+      "summary": "중국 AI 모델 개발사 미니맥스가 CEO 무급 등 강도 높은 구조조정 끝에 새 모델을 선보이며 중국 내 1위로 올라섰다. 딥시크·문샷AI 등 경쟁사에 뒤처졌다는 평가를 받던 상황에서 나온 반전이다.",
+      "scorePct": 36
     },
     {
       "rank": 4,
-      "title": "[속보]“AI, 푸앵카레의 마지막 난제도 풀었다”…수학계 뒤흔드는 인공지능",
-      "url": "https://n.news.naver.com/mnews/article/016/0002733196",
-      "source": "네이버",
-      "publishedDate": "2026-12-06",
-      "summary": "인공지능이 100년 넘게 수학자들을 괴롭혀온 난제 해결에서 잇따라 성과를 내고 있다. 리만 가설 증명에 이어 이번에는 4차원 푸앵카레 추측을 반박하는 결과를 내놓아 수학계에 파장을 일으켰다. AI의 수학적 추론 능력이 정형화된 벤치마크를 넘어 전문가 수준의 미해결 난제 영역까지 확장되고 있음을 보여준다.",
-      "scorePct": 14
+      "title": "OpenAI shuts off GPT-5 and o3 in its API on Dec. 11: what replaces them",
+      "url": "https://mlq.ai/news/openai-shuts-off-gpt-5-and-o3-in-its-api-on-dec-11-what-replaces-them/",
+      "source": "MLQ.ai",
+      "publishedDate": "2026-12-07",
+      "summary": "OpenAI가 12월 11일부로 API에서 gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3, o3-pro 모델 지원을 종료한다. 해당 모델을 쓰던 애플리케이션은 대체 모델로의 마이그레이션이 필요하다.",
+      "scorePct": 29
     },
     {
       "rank": 5,
-      "title": "네이버, 클로바X 이어 'N클루' 종료…검색·쇼핑 AI 집중",
-      "url": "https://n.news.naver.com/mnews/article/003/0014366239",
+      "title": "\"4차원 매끄러운 푸앵카레 추측 틀렸다\"…오픈AI, 수학계 난제 반증 제시",
+      "url": "https://n.news.naver.com/mnews/article/092/0002448612",
       "source": "네이버",
-      "publishedDate": "2026-12-06",
-      "summary": "네이버가 출시 약 2년 만에 기업용 AI 솔루션 'N클루'의 서비스를 종료하기로 했다. 올해 들어 대화형 AI 서비스 '클로바X'와 생성형 AI 검색 '큐:' 운영을 중단한 데 이어 세 번째 정리 조치다. 회사는 역량을 검색·쇼핑 중심 AI 서비스로 집중할 방침이다.",
+      "publishedDate": "2026-12-07",
+      "summary": "OpenAI가 4차원 매끄러운 푸앵카레 추측을 반증했다고 주장하는 논문을 공개하며 수학계에 파장을 일으켰다. AI가 현대 수학의 난제 해결에 직접 기여할 수 있는지를 둘러싼 논쟁이 이어지고 있다.",
       "scorePct": 14
     }
   ]

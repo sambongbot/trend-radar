@@ -1,0 +1,47 @@
+[
+  {
+    "rank": 1,
+    "title": "[대한민국 AI 혁신 리더] 한전KDN, 'K-ECP' 기반 AI 대전환(AX) 선도",
+    "url": "https://n.news.naver.com/mnews/article/030/0003494192",
+    "source": "네이버",
+    "publishedDate": "2026-12-08",
+    "summary": "에너지 ICT 공기업이 자체 클라우드 플랫폼에 고성능 GPU 인프라를 결합해 전력 분야 AI 전환을 추진하고 있다. 공공·에너지 영역까지 AI 인프라 내재화가 확산되고 있음을 보여주는 사례다.",
+    "scorePct": 50
+  },
+  {
+    "rank": 2,
+    "title": "\"AI서비스까지 시간, 60% 단축\" LG U+, AWS 리인벤트서 성과 공개",
+    "url": "https://n.news.naver.com/mnews/article/008/0005451504",
+    "source": "네이버",
+    "publishedDate": "2026-12-08",
+    "summary": "한 통신사가 AWS 리인벤트 2026에서 AI 서비스 개발부터 운영까지 걸리는 시간을 60% 단축한 사례를 공개했다. 클라우드 인프라를 활용해 AI 서비스 출시 속도를 끌어올린 대표적 실무 사례로 꼽힌다.",
+    "scorePct": 33
+  },
+  {
+    "rank": 3,
+    "title": "8일 후 나오는 '모두의 AI'…챗GPT·피클에 도전장",
+    "url": "https://m.news.nate.com/view/20261207n01598",
+    "source": "네이트뉴스",
+    "publishedDate": "2026-12-07",
+    "summary": "과학기술정보통신부가 통신 3사 컨소시엄이 참여하는 대국민 AI 서비스 공동 브랜드 '모두의 AI'를 12월 15일 정식 출시한다고 밝혔다. 정부 주도로 토종 AI 비서 서비스가 해외 AI 비서들과 경쟁 구도를 형성하게 됐다.",
+    "scorePct": 33
+  },
+  {
+    "rank": 4,
+    "title": "앱처럼 에이전트도 사고판다 … 빅테크 'AI 앱스토어' 각축전",
+    "url": "https://n.news.naver.com/mnews/article/009/0005774533",
+    "source": "네이버",
+    "publishedDate": "2026-12-07",
+    "summary": "애플이 아이폰 앱 설치 시 AI 에이전트를 함께 설치하는 방안을 추진 중이며, 아마존·마이크로소프트·앤트로픽 등도 에이전트를 사고파는 거래 플랫폼을 잇달아 선보이고 있다. AI 에이전트가 사람을 대신해 업무를 수행하는 시대가 가까워지면서 플랫폼 주도권을 둘러싼 빅테크 경쟁이 본격화되고 있다.",
+    "scorePct": 17
+  },
+  {
+    "rank": 5,
+    "title": "웹소설을 웹툰으로 뚝딱…노벨툰, 올인원 AI 웹툰 스튜디오 공개",
+    "url": "https://n.news.naver.com/mnews/article/008/0005451941",
+    "source": "네이버",
+    "publishedDate": "2026-12-08",
+    "summary": "AI 콘텐츠 제작 플랫폼이 웹소설 원고를 세로 스크롤 웹툰과 모션 숏츠로 한 번에 변환하는 올인원 AI 웹툰 스튜디오를 출시했다. 콘텐츠 제작 전 과정을 AI로 자동화한 신규 서비스다.",
+    "scorePct": 17
+  }
+]
