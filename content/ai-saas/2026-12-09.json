@@ -1,0 +1,47 @@
+[
+  {
+    "rank": 1,
+    "title": "기존 업무 시스템 그대로 AI 도입…한컴, '에이전틱 OS' 베타 출시",
+    "url": "https://zdnet.co.kr/view/?no=20261208091943",
+    "source": "ZDNet Korea",
+    "publishedDate": "2026-12-08",
+    "summary": "한컴이 그룹웨어, 전자결재, ERP, 메일 등 기존 시스템을 교체하지 않고 AI 에이전트를 연결하는 기업용 플랫폼 '한컴 에이전틱 OS' 베타를 공개했습니다. SaaS와 온프레미스 중에서 배포 방식을 고를 수 있습니다.",
+    "scorePct": 100
+  },
+  {
+    "rank": 2,
+    "title": "The AI Insider Funding Pulse",
+    "url": "https://theaiinsider.tech/2026/12/07/the-ai-insider-funding-pulse-5/",
+    "source": "The AI Insider",
+    "publishedDate": "2026-12-07",
+    "summary": "이번 주 AI 투자 동향으로, AI 에이전트용 웹 플랫폼 KERNEL이 6,000만 달러 시리즈B를 유치했습니다. AI 에이전트용 CPU를 만드는 Nuvacore도 Coatue 주도로 2억 달러 이상의 시리즈 투자를 받았습니다.",
+    "scorePct": 67
+  },
+  {
+    "rank": 3,
+    "title": "델 \"내년은 AI 에이전트 거버넌스 시대\"…삼성전자·IBK 사례 주목",
+    "url": "https://n.news.naver.com/mnews/article/008/0005452386",
+    "source": "네이버",
+    "publishedDate": "2026-12-09",
+    "summary": "델 테크놀로지스는 내년을 AI 에이전트 거버넌스, 즉 관리·통제 체계의 시대로 전망했습니다. AI 에이전트가 기업 핵심 업무를 맡으면서 인프라 수요가 늘고 있으며, 삼성전자와 IBK 사례가 함께 소개됐습니다.",
+    "scorePct": 56
+  },
+  {
+    "rank": 4,
+    "title": "에이엑스, 우리 회사만의 'AI 동료' 만드는 기업용 AI 플랫폼 에이워커 새 버전 공개",
+    "url": "https://www.thebigdata.co.kr/view.php?ud=2026120811231014259aeda69934_23",
+    "source": "더빅데이터",
+    "publishedDate": "2026-12-08",
+    "summary": "에이엑스가 중소·중견기업용 AI 에이전트 플랫폼 '에이워커'의 새 버전을 공개했습니다. 네이버웍스, 하이웍스 등 기존 업무 도구와 연동되며, 12월 중 에이워커 앱스와 데이터 기능을 추가로 공개할 예정입니다.",
+    "scorePct": 44
+  },
+  {
+    "rank": 5,
+    "title": "딥브레인AI, AI영상 만들고 딥페이크도 잡는다…탐지 사업 B2B 확대",
+    "url": "https://n.news.naver.com/mnews/article/293/0000094440",
+    "source": "네이버",
+    "publishedDate": "2026-12-09",
+    "summary": "딥브레인AI가 AI 휴먼과 영상 생성 기술을 바탕으로 딥페이크 탐지 사업을 B2B로 확대하고 있습니다. 생성형 AI로 합성 콘텐츠의 진위를 가리기 어려워지면서 탐지 수요가 커진 데 따른 움직임입니다.",
+    "scorePct": 22
+  }
+]
