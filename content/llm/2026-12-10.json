@@ -1,0 +1,47 @@
+[
+  {
+    "rank": 1,
+    "title": "Bringing the Gemini agent to businesses everywhere",
+    "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+    "source": "Google Blog",
+    "publishedDate": "2026-12-09",
+    "summary": "구글이 Gemini 에이전트를 전 세계 기업으로 확대하고, 관리자가 Claude Opus 5.5와 Sonnet 등 외부 모델도 활성화할 수 있게 했습니다. 기업 환경에서 하나의 에이전트 인터페이스로 여러 사의 모델을 선택해 쓰는 흐름이 뚜렷해졌습니다.",
+    "scorePct": 83
+  },
+  {
+    "rank": 2,
+    "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+    "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+    "source": "CNBC",
+    "publishedDate": "2026-12-08",
+    "summary": "Anthropic이 사용 정책을 개정해 널리 쓰이는 암호 체계를 깨는 새로운 방법이나 개선된 방법을 개발하는 데 Claude 모델을 쓰지 못하도록 금지했습니다. AI가 인터넷 암호 체계의 취약점을 찾아낼 수 있다는 우려가 커진 데 따른 조치입니다. 보안 연구나 코딩 업무에 Claude를 쓰는 개발자는 허용 범위를 확인해야 합니다.",
+    "scorePct": 50
+  },
+  {
+    "rank": 3,
+    "title": "OpenAI Dots Personal Agents Expand to ChatGPT Plus Worldwide",
+    "url": "https://techmymoney.com/2026/12/09/openai-dots-personal-agents-chatgpt-plus-worldwide/",
+    "source": "TechMyMoney",
+    "publishedDate": "2026-12-09",
+    "summary": "OpenAI가 항상 켜져 있는 개인 에이전트 'Dots'를 전 세계 ChatGPT Plus 이용자에게 확대했습니다. 사용자가 요청할 때만 동작하던 방식에서 상시 동작하는 에이전트로 제품 형태가 이동하고 있음을 보여줍니다.",
+    "scorePct": 17
+  },
+  {
+    "rank": 4,
+    "title": "\"AI 공급망 패권 쥐려면 … 토큰·에이전트·인재 확보가 핵심\"",
+    "url": "https://n.news.naver.com/mnews/article/009/0005775698",
+    "source": "네이버",
+    "publishedDate": "2026-12-10",
+    "summary": "칭화대 장야친 석좌교수는 AI 공급망의 주도권을 쥐려면 가성비 좋은 토큰 생산 능력, 다양한 에이전트, 인재 확보가 핵심이라고 진단했습니다. 한국은 독자적 반도체 기술과 자국어에 특화된 LLM을 갖춘 점이 강점이라고 평가했습니다.",
+    "scorePct": 8
+  },
+  {
+    "rank": 5,
+    "title": "AI 에이전트 자율성 높이되 통제권은 기업에…'레드햇 AI 3.6' 공개",
+    "url": "https://n.news.naver.com/mnews/article/092/0002448897",
+    "source": "네이버",
+    "publishedDate": "2026-12-10",
+    "summary": "레드햇이 AI 에이전트의 운영 통제와 보안 기능을 강화한 'Red Hat AI 3.6'을 공개했습니다. 에이전트가 자율적으로 업무를 수행하되 관리자가 설정한 권한 범위를 벗어나지 못하도록 제어하는 데 초점을 맞췄습니다.",
+    "scorePct": 8
+  }
+]

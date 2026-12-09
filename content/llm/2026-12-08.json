@@ -6,7 +6,7 @@
     "source": "Simon Willison's Weblog",
     "publishedDate": "2026-12-07",
     "summary": "Simon Willison이 LLM이 생성한 인터페이스에서 반복적으로 나타나는 시각적 특징들을 정리했다. 고정폭 글꼴 강조, 이모지 남용 등 'AI가 만든 티'를 알아보고 피하는 방법을 제시한다.",
-    "scorePct": 43
+    "scorePct": 33
   },
   {
     "rank": 2,
@@ -15,7 +15,7 @@
     "source": "AI Parabellum",
     "publishedDate": "2026-12-06",
     "summary": "Claude Code의 지난 한 주(11/30~12/6) 변경사항을 정리한 소식으로, git 주소를 통한 플러그인 설치와 Tab 자동완성 등 기능이 추가됐다. 코드 에이전트 도구의 세부 업데이트가 빠르게 누적되고 있음을 보여준다.",
-    "scorePct": 43
+    "scorePct": 33
   },
   {
     "rank": 3,
@@ -24,7 +24,7 @@
     "source": "네이버",
     "publishedDate": "2026-12-08",
     "summary": "중국 AI 모델 개발사 미니맥스가 CEO 무급 등 강도 높은 구조조정 끝에 새 모델을 선보이며 중국 내 1위로 올라섰다. 딥시크·문샷AI 등 경쟁사에 뒤처졌다는 평가를 받던 상황에서 나온 반전이다.",
-    "scorePct": 36
+    "scorePct": 25
   },
   {
     "rank": 4,
@@ -33,7 +33,7 @@
     "source": "MLQ.ai",
     "publishedDate": "2026-12-07",
     "summary": "OpenAI가 12월 11일부로 API에서 gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3, o3-pro 모델 지원을 종료한다. 해당 모델을 쓰던 애플리케이션은 대체 모델로의 마이그레이션이 필요하다.",
-    "scorePct": 29
+    "scorePct": 17
   },
   {
     "rank": 5,
@@ -42,6 +42,6 @@
     "source": "네이버",
     "publishedDate": "2026-12-07",
     "summary": "OpenAI가 4차원 매끄러운 푸앵카레 추측을 반증했다고 주장하는 논문을 공개하며 수학계에 파장을 일으켰다. AI가 현대 수학의 난제 해결에 직접 기여할 수 있는지를 둘러싼 논쟁이 이어지고 있다.",
-    "scorePct": 14
+    "scorePct": 0
   }
 ]

@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-09",
-  "headline": "> OpenAI가 Codex 이용자 일부를 미공개 모델 GPT 6.3 Astra로 라우팅하며 차기 모델 테스트에 들어갔습니다.\n> MS·오픈AI·엔비디아·노션이 AI 비서 간 데이터·맥락 공유를 위한 에이전트 호환 표준을 추진합니다.\n> Anthropic의 중국 관련 결정과 ChatGPT 사용량 통합 등 주요 AI 사업자의 정책·제품 변화가 이어집니다.",
+  "date": "2026-12-10",
+  "headline": "> Anthropic이 암호 해독 목적의 Claude 사용을 금지하며 모델 오남용 통제를 강화했습니다.\n> 구글과 OpenAI가 Gemini 에이전트와 Dots 개인 에이전트를 확대하며 에이전트 경쟁이 가속되고 있습니다.\n> 기업용 AI 플랫폼은 에이전트의 자율성과 함께 권한 통제·보안 기능을 핵심 요소로 내세우고 있습니다.",
   "items": [
     {
       "rank": 1,
-      "title": "[WT논평] Anthropic proves Big Tech can say no to China",
-      "url": "https://n.news.naver.com/mnews/article/022/0004181594",
-      "source": "네이버",
+      "title": "Bringing the Gemini agent to businesses everywhere",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+      "source": "Google Blog",
       "publishedDate": "2026-12-09",
-      "summary": "한 칼럼은 Claude를 만드는 Anthropic이 지난 11월 중국 관련 사안에서 거절 결정을 내린 것을 두고, 미국 빅테크도 중국에 '아니오'라고 말할 수 있음을 보여줬다고 평가했습니다. AI 모델 제공 정책과 지정학적 리스크가 맞물리는 흐름을 짚은 논평입니다.",
-      "scorePct": 43
+      "summary": "구글이 Gemini 에이전트를 전 세계 기업으로 확대하고, 관리자가 Claude Opus 5.5와 Sonnet 등 외부 모델도 활성화할 수 있게 했습니다. 기업 환경에서 하나의 에이전트 인터페이스로 여러 사의 모델을 선택해 쓰는 흐름이 뚜렷해졌습니다.",
+      "scorePct": 83
     },
     {
       "rank": 2,
-      "title": "OpenAI routes some Codex users to GPT 6.3 Astra",
-      "url": "https://www.testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra/",
-      "source": "TestingCatalog",
-      "publishedDate": "2026-12-07",
-      "summary": "테스터들에 따르면 OpenAI가 GPT-6.2 Astra를 쓰던 일부 Codex 사용자를 아직 발표되지 않은 모델로 라우팅하고 있으며, 이 모델은 GPT 6.3 Astra로 추정됩니다. 정식 발표 전 코딩 에이전트에서 차기 모델을 시험하는 정황입니다.",
-      "scorePct": 43
+      "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+      "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+      "source": "CNBC",
+      "publishedDate": "2026-12-08",
+      "summary": "Anthropic이 사용 정책을 개정해 널리 쓰이는 암호 체계를 깨는 새로운 방법이나 개선된 방법을 개발하는 데 Claude 모델을 쓰지 못하도록 금지했습니다. AI가 인터넷 암호 체계의 취약점을 찾아낼 수 있다는 우려가 커진 데 따른 조치입니다. 보안 연구나 코딩 업무에 Claude를 쓰는 개발자는 허용 범위를 확인해야 합니다.",
+      "scorePct": 50
     },
     {
       "rank": 3,
-      "title": "OpenAI merges ChatGPT Work mode with chat, adds shared limits",
-      "url": "https://techbriefly.com/2026/12/07/openai-merges-chatgpt-work-mode-with-chat-adds-shared-limits/",
-      "source": "TechBriefly",
-      "publishedDate": "2026-12-07",
-      "summary": "OpenAI가 ChatGPT의 Work 모드를 일반 채팅과 통합하고, Plus·Pro·Business 요금제가 하나의 사용량 한도를 공유하도록 바꿨습니다. 모드별로 나뉘던 사용 방식이 단일 흐름으로 정리됩니다.",
-      "scorePct": 29
+      "title": "OpenAI Dots Personal Agents Expand to ChatGPT Plus Worldwide",
+      "url": "https://techmymoney.com/2026/12/09/openai-dots-personal-agents-chatgpt-plus-worldwide/",
+      "source": "TechMyMoney",
+      "publishedDate": "2026-12-09",
+      "summary": "OpenAI가 항상 켜져 있는 개인 에이전트 'Dots'를 전 세계 ChatGPT Plus 이용자에게 확대했습니다. 사용자가 요청할 때만 동작하던 방식에서 상시 동작하는 에이전트로 제품 형태가 이동하고 있음을 보여줍니다.",
+      "scorePct": 17
     },
     {
       "rank": 4,
-      "title": "초면인데 “말씀 많이 들었습니다”…업무공유 ‘AI비서 동맹’ 생긴다",
-      "url": "https://n.news.naver.com/mnews/article/009/0005775181",
+      "title": "\"AI 공급망 패권 쥐려면 … 토큰·에이전트·인재 확보가 핵심\"",
+      "url": "https://n.news.naver.com/mnews/article/009/0005775698",
       "source": "네이버",
-      "publishedDate": "2026-12-08",
-      "summary": "엔비디아, 마이크로소프트, 오픈AI, 노션이 서로 다른 기업의 AI 비서 사이에서 업무 절차와 작업 맥락을 공유할 수 있는 호환 표준을 추진합니다. AI 비서를 바꿔도 기존 데이터와 맥락을 그대로 이어 쓸 수 있게 하는 것이 목표입니다.",
-      "scorePct": 21
+      "publishedDate": "2026-12-10",
+      "summary": "칭화대 장야친 석좌교수는 AI 공급망의 주도권을 쥐려면 가성비 좋은 토큰 생산 능력, 다양한 에이전트, 인재 확보가 핵심이라고 진단했습니다. 한국은 독자적 반도체 기술과 자국어에 특화된 LLM을 갖춘 점이 강점이라고 평가했습니다.",
+      "scorePct": 8
     },
     {
       "rank": 5,
-      "title": "AI비서 닷츠로 일할땐 음성으로…\"고민만 말해도 답변품질 달라\"",
-      "url": "https://n.news.naver.com/mnews/article/001/0016487637",
+      "title": "AI 에이전트 자율성 높이되 통제권은 기업에…'레드햇 AI 3.6' 공개",
+      "url": "https://n.news.naver.com/mnews/article/092/0002448897",
       "source": "네이버",
-      "publishedDate": "2026-12-09",
-      "summary": "오픈AI코리아는 AI 에이전트 '닷츠'에 업무를 맡길 때 원하는 결과와 그 일이 필요한 이유를 음성으로 설명하면 사용자 의도에 더 잘 맞는 답변을 얻을 수 있다고 소개했습니다. 요청의 취지와 배경을 함께 전달하는 것이 답변 품질을 좌우한다는 설명입니다.",
-      "scorePct": 21
+      "publishedDate": "2026-12-10",
+      "summary": "레드햇이 AI 에이전트의 운영 통제와 보안 기능을 강화한 'Red Hat AI 3.6'을 공개했습니다. 에이전트가 자율적으로 업무를 수행하되 관리자가 설정한 권한 범위를 벗어나지 못하도록 제어하는 데 초점을 맞췄습니다.",
+      "scorePct": 8
     }
   ]
 }

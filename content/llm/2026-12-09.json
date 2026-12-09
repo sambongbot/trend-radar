@@ -6,7 +6,7 @@
     "source": "네이버",
     "publishedDate": "2026-12-09",
     "summary": "한 칼럼은 Claude를 만드는 Anthropic이 지난 11월 중국 관련 사안에서 거절 결정을 내린 것을 두고, 미국 빅테크도 중국에 '아니오'라고 말할 수 있음을 보여줬다고 평가했습니다. AI 모델 제공 정책과 지정학적 리스크가 맞물리는 흐름을 짚은 논평입니다.",
-    "scorePct": 43
+    "scorePct": 33
   },
   {
     "rank": 2,
@@ -15,7 +15,7 @@
     "source": "TestingCatalog",
     "publishedDate": "2026-12-07",
     "summary": "테스터들에 따르면 OpenAI가 GPT-6.2 Astra를 쓰던 일부 Codex 사용자를 아직 발표되지 않은 모델로 라우팅하고 있으며, 이 모델은 GPT 6.3 Astra로 추정됩니다. 정식 발표 전 코딩 에이전트에서 차기 모델을 시험하는 정황입니다.",
-    "scorePct": 43
+    "scorePct": 33
   },
   {
     "rank": 3,
@@ -24,7 +24,7 @@
     "source": "TechBriefly",
     "publishedDate": "2026-12-07",
     "summary": "OpenAI가 ChatGPT의 Work 모드를 일반 채팅과 통합하고, Plus·Pro·Business 요금제가 하나의 사용량 한도를 공유하도록 바꿨습니다. 모드별로 나뉘던 사용 방식이 단일 흐름으로 정리됩니다.",
-    "scorePct": 29
+    "scorePct": 17
   },
   {
     "rank": 4,
@@ -33,7 +33,7 @@
     "source": "네이버",
     "publishedDate": "2026-12-08",
     "summary": "엔비디아, 마이크로소프트, 오픈AI, 노션이 서로 다른 기업의 AI 비서 사이에서 업무 절차와 작업 맥락을 공유할 수 있는 호환 표준을 추진합니다. AI 비서를 바꿔도 기존 데이터와 맥락을 그대로 이어 쓸 수 있게 하는 것이 목표입니다.",
-    "scorePct": 21
+    "scorePct": 8
   },
   {
     "rank": 5,
@@ -42,6 +42,6 @@
     "source": "네이버",
     "publishedDate": "2026-12-09",
     "summary": "오픈AI코리아는 AI 에이전트 '닷츠'에 업무를 맡길 때 원하는 결과와 그 일이 필요한 이유를 음성으로 설명하면 사용자 의도에 더 잘 맞는 답변을 얻을 수 있다고 소개했습니다. 요청의 취지와 배경을 함께 전달하는 것이 답변 품질을 좌우한다는 설명입니다.",
-    "scorePct": 21
+    "scorePct": 8
   }
 ]

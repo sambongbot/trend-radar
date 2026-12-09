@@ -6,7 +6,7 @@
     "source": "9to5Google",
     "publishedDate": "2026-11-17",
     "summary": "OpenAI가 2026년 11월 17일 GPT-6.2 Astra와 Sol을 출시했다. Astra는 복잡한 다단계 전문 작업에서 강점을 보이며, 일주일 전 공개된 Claude Fable 5.2로부터 성능 우위를 되찾으려는 목적으로 평가된다.",
-    "scorePct": 71
+    "scorePct": 67
   },
   {
     "rank": 2,
@@ -15,7 +15,7 @@
     "source": "Prime Radiant Blog",
     "publishedDate": "2026-11-17",
     "summary": "코딩 에이전트를 위한 새로운 '외부 샌드박스 패턴'이 제안됐다. 에이전트 자체는 개발자 로컬 환경에서 계속 실행하되, 실제 코드 실행만 외부 격리 환경으로 분리해 보안성과 로컬 컨텍스트 유지를 동시에 확보하는 방식이다.",
-    "scorePct": 57
+    "scorePct": 50
   },
   {
     "rank": 3,
@@ -24,7 +24,7 @@
     "source": "Unite.AI",
     "publishedDate": "2026-11-17",
     "summary": "OVHcloud가 자사 최초의 오픈소스 LLM 패밀리 'Olala'를 공개했다. 첫 모델은 경량 버전인 Olala Mini 7A1B로, 유럽 클라우드 사업자가 직접 오픈소스 모델 개발에 뛰어든 사례다.",
-    "scorePct": 29
+    "scorePct": 17
   },
   {
     "rank": 4,
@@ -33,7 +33,7 @@
     "source": "KuCoin News",
     "publishedDate": "2026-11-17",
     "summary": "DeepSeek가 2026년 11월 17일부로 무료 API 사용에 입력 글자 수 제한 등 제약을 걸고, 사용량이 많은 이용자를 유료 플랜으로 유도하기 시작했다. 그동안 저비용 모델로 시장 점유율을 넓혀온 DeepSeek의 수익화 전환 신호로 해석된다.",
-    "scorePct": 29
+    "scorePct": 17
   },
   {
     "rank": 5,
@@ -42,6 +42,6 @@
     "source": "네이버",
     "publishedDate": "2026-11-18",
     "summary": "AI 모델의 GPU 비용을 줄이기 위한 경량화·효율화 기법이 다이어트에 비유되며 소개됐다. 단순히 모델 크기를 줄이는 데 그치지 않고 기본 성능 저하 없이 비용을 절감하는 균형이 핵심 과제로 제시된다.",
-    "scorePct": 21
+    "scorePct": 8
   }
 ]
