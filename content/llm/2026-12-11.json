@@ -1,0 +1,47 @@
+[
+  {
+    "rank": 1,
+    "title": "Open Source AI Models: 5 Labs Ship, gpt-oss Idles",
+    "url": "https://shattered.io/open-source-ai-models-5-labs-ship-gpt-oss-idles-16-months-dec-10/",
+    "source": "shattered.io",
+    "publishedDate": "2026-12-10",
+    "summary": "Qwen4-35B-A3B, MiniMax M4, GLM 등 5개 연구소가 최근 공개한 오픈웨이트 모델을 정리한 기사다. 반면 gpt-oss는 업데이트 없이 정체된 상태라고 짚는다.",
+    "scorePct": 50
+  },
+  {
+    "rank": 2,
+    "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+    "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+    "source": "CNBC",
+    "publishedDate": "2026-12-09",
+    "summary": "OpenAI가 ChatGPT 안에서 잠재적으로 해로운 대화를 더 일찍 끊어 주는 새로운 개입 장치를 발표했다. 폭력 등 위험 상황이 이어지는 것을 제한하는 안전장치를 강화한 것이다.",
+    "scorePct": 33
+  },
+  {
+    "rank": 3,
+    "title": "'모두의 AI' 출격 앞둔 SKT, 노타와 손잡은 이유는",
+    "url": "https://n.news.naver.com/mnews/article/293/0000094592",
+    "source": "네이버",
+    "publishedDate": "2026-12-10",
+    "summary": "SK텔레콤이 AI 추론 효율화 기업 노타와 협력해 자체 AI 모델의 경량화에 나섰다. 성능 향상 중심이던 경쟁이 실제 서비스 환경에서의 효율 중심으로 옮겨가고 있다는 점을 보여준다.",
+    "scorePct": 25
+  },
+  {
+    "rank": 4,
+    "title": "편리해진 'AI 에이전트' 확산의 역설…해커도 '자동화 무기' 얻는다",
+    "url": "https://n.news.naver.com/mnews/article/003/0014376570",
+    "source": "네이버",
+    "publishedDate": "2026-12-10",
+    "summary": "피클, 닷츠, 뮤즈 같은 AI 에이전트가 확산되면서 에이전트에 부여된 정당한 권한을 노리는 사이버 공격이 앞으로 1년여 동안 눈에 띄게 늘어날 전망이다. 공격자들도 에이전트를 자동화 무기로 활용하게 된다는 경고다.",
+    "scorePct": 8
+  },
+  {
+    "rank": 5,
+    "title": "AI 만들던 기업이 로봇까지? 앤트로픽·오픈AI '새로운 전장' [IT+]",
+    "url": "https://n.news.naver.com/mnews/article/665/0000008749",
+    "source": "네이버",
+    "publishedDate": "2026-12-10",
+    "summary": "앤트로픽이 기존 로봇에 자사 AI를 접목하는 데 그치지 않고 로봇을 직접 개발하는 정황이 포착됐다. 오픈AI와 경쟁하는 생성형 AI 기업들이 로봇을 새로운 전장으로 삼기 시작했다는 분석이다.",
+    "scorePct": 0
+  }
+]
