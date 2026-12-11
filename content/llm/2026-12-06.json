@@ -6,7 +6,7 @@
     "source": "Wisevoter (citing VentureBeat)",
     "publishedDate": "2026-12-04",
     "summary": "벤처비트가 진행한 실무형 디버깅 테스트에서 아홉 개 프런티어 모델 중 제미나이4 네온이 가장 높은 점수로 1위를 차지했다. 실제 코드베이스의 버그를 얼마나 정확히 찾아내는지를 기준으로 삼은 평가라 기존 수치 벤치마크보다 실용적 지표로 꼽힌다.",
-    "scorePct": 83
+    "scorePct": 86
   },
   {
     "rank": 2,
@@ -15,7 +15,7 @@
     "source": "BenchLeader",
     "publishedDate": "2026-12-03",
     "summary": "벤치리더 인덱스 집계에서 12월 3일 기준 클로드 페이블 5.2(최대 성능 모드)가 70.5점으로 선두에 올랐다. 여러 모델이 근소한 차이로 각축을 벌이는 가운데 종합 리더보드 1위가 또 한 번 교체됐다.",
-    "scorePct": 67
+    "scorePct": 71
   },
   {
     "rank": 3,
@@ -24,7 +24,7 @@
     "source": "Sulat AI & Tech News",
     "publishedDate": "2026-12-04",
     "summary": "앤트로픽이 클로드 플랫폼 리소스를 코드로 선언·관리할 수 있는 공식 테라폼 프로바이더를 베타로 공개했다. 에이전트 설정과 배포를 IaC 체계로 편입할 수 있게 되면서 인프라 자동화 워크플로에 클로드를 통합하기가 한결 쉬워졌다.",
-    "scorePct": 50
+    "scorePct": 57
   },
   {
     "rank": 4,
@@ -33,7 +33,7 @@
     "source": "GitHub (OpenAI API Changelog Tracker)",
     "publishedDate": "2026-12-03",
     "summary": "오픈AI가 에러율, 프롬프트 캐시 적중률 등 운영 지표에 대한 임계치·이벤트 알림 기능인 Health alerts를 API에 추가했다. 프로덕션에서 돌아가는 LLM 서비스의 상태를 실시간으로 감지할 수 있는 모니터링 기능이 강화된 것이다.",
-    "scorePct": 33
+    "scorePct": 43
   },
   {
     "rank": 5,
@@ -42,6 +42,6 @@
     "source": "한국경제",
     "publishedDate": "2026-12-04",
     "summary": "월스트리트저널은 오픈AI의 11월 말 연환산 매출이 500억달러로 두 달째 제자리걸음을 하고 있다고 보도했다. 후속 모델 GPT-6.2에 대한 부진한 시장 반응이 4분기 내부 목표치를 20% 가까이 밑도는 주된 원인으로 지목됐다.",
-    "scorePct": 17
+    "scorePct": 29
   }
 ]

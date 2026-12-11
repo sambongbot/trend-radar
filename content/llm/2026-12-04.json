@@ -6,7 +6,7 @@
     "source": "Brad DeLong (crosspost of Simon Willison)",
     "publishedDate": "2026-12-01",
     "summary": "업계 관찰자가 최근 1년간 프런티어 LLM 역량 변화의 주요 변곡점들을 정리했다. 2026년 하반기 출시된 모델들이 시각적 추론 등에서 눈에 띄는 발전을 보였다는 평가가 담겼다.",
-    "scorePct": 67
+    "scorePct": 71
   },
   {
     "rank": 2,
@@ -15,7 +15,7 @@
     "source": "TechCrunch",
     "publishedDate": "2026-12-02",
     "summary": "오픈AI가 스페이스X와 새 계약을 체결하며 코딩 도구 Grok Build(구 Cursor)에서 당초 중단 예정이던 OpenAI 모델 지원을 유지하기로 했다. 모델 제공사 간 협상 결과에 따라 코딩 어시스턴트의 모델 가용성이 좌우된 사례다.",
-    "scorePct": 50
+    "scorePct": 57
   },
   {
     "rank": 3,
@@ -24,7 +24,7 @@
     "source": "VentureBeat",
     "publishedDate": "2026-12-01",
     "summary": "아마존이 자체 개발한 오픈 가중치 모델 'Ergo-1.0'을 공개했다. 트레이니엄 칩에서 초당 최대 2,200토큰 처리 속도를 내며, 토큰 가격은 GPT-6.2 Sol 및 Claude Sonnet 5 대비 67% 낮다.",
-    "scorePct": 17
+    "scorePct": 29
   },
   {
     "rank": 4,
@@ -33,7 +33,7 @@
     "source": "네이버",
     "publishedDate": "2026-12-03",
     "summary": "구글이 응답 지연을 0.5초 미만으로 줄이고 음성 응답 속도를 기존 대비 3배 이상 높인 음성 특화 모델 '제미나이4 라이브'를 공개했다. 추론 성능과 응답 속도를 동시에 개선해 실시간 음성 AI의 체감 품질을 끌어올렸다.",
-    "scorePct": 8
+    "scorePct": 21
   },
   {
     "rank": 5,
@@ -42,6 +42,6 @@
     "source": "네이버",
     "publishedDate": "2026-12-04",
     "summary": "업스테이지가 LLM의 한국어 정보 최신성을 평가하는 벤치마크 2종을 새로 구축해 공개했다. LLM이 학습 데이터 수집 시점 이후의 정보를 반영하지 못하는 한계를 측정하기 위한 지표다.",
-    "scorePct": 8
+    "scorePct": 21
   }
 ]

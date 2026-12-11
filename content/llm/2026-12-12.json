@@ -1,0 +1,47 @@
+[
+  {
+    "rank": 1,
+    "title": "Claude Duet drops waitlist, expands to more than 150 countries",
+    "url": "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/",
+    "source": "9to5Mac",
+    "publishedDate": "2026-12-10",
+    "summary": "Anthropic이 Claude Duet의 대기 명단을 없애고 Pro, Max, Ultra, Team 구독자를 대상으로 150개국 이상에 제공을 확대했습니다. 업무형 에이전트가 시험 단계를 벗어나 본격적으로 보급되는 단계에 들어섰습니다.",
+    "scorePct": 43
+  },
+  {
+    "rank": 2,
+    "title": "Claude Code May 23 Update: Background Sessions Improvements and /code-review Command",
+    "url": "https://code.claude.com/docs/en/changelog",
+    "source": "Anthropic Claude Code Changelog",
+    "publishedDate": "2026-05-23",
+    "summary": "Claude Code 2.1.341 버전에 단기 토큰이 필요한 게이트웨이 환경을 위한 customHeadersHelper 설정이 추가되었습니다. 사내 프록시나 게이트웨이를 거쳐 Claude Code를 쓰는 환경에서 인증 헤더를 동적으로 갱신할 수 있게 됩니다.",
+    "scorePct": 36
+  },
+  {
+    "rank": 3,
+    "title": "튀르키예도 자국어 특화 AI 모델 공개...\"외국 AI 의존 줄인다\"",
+    "url": "https://n.news.naver.com/mnews/article/052/0002445674",
+    "source": "네이버",
+    "publishedDate": "2026-12-12",
+    "summary": "튀르키예 정부가 자국어에 특화된 대형언어모델 제품군 '빌게(BILGE)'를 공개했습니다. 외국 AI에 대한 의존을 줄이겠다는 취지로, 각국이 언어별 소버린 LLM을 확보하려는 흐름의 한 사례입니다.",
+    "scorePct": 36
+  },
+  {
+    "rank": 4,
+    "title": "Programmatic tool calling in GitHub Copilot",
+    "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+    "source": "GitHub Changelog",
+    "publishedDate": "2026-12-10",
+    "summary": "GitHub Copilot의 모델이 run_program 도구로 짧은 JavaScript 프로그램을 작성·실행해 서로 의존하는 도구 호출을 한 번에 연결할 수 있게 되었습니다. 여러 번 왕복하던 도구 호출이 줄어 지연 시간과 토큰 비용 절감이 기대됩니다.",
+    "scorePct": 36
+  },
+  {
+    "rank": 5,
+    "title": "Claude's new explore page will let you find artifacts created by your colleagues",
+    "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+    "source": "TechCrunch",
+    "publishedDate": "2026-12-09",
+    "summary": "Anthropic이 Claude에 Explore 페이지를 추가해 동료가 만든 문서, 대시보드, 소형 앱 등 아티팩트를 찾아 재사용할 수 있게 했습니다. 개인 단위의 생성 결과물이 조직 내에서 공유되고 재활용되는 구조로 확장됩니다.",
+    "scorePct": 0
+  }
+]

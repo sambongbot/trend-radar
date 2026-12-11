@@ -1,50 +1,50 @@
 {
-  "date": "2026-12-11",
-  "headline": "> 앤트로픽이 AI 모델을 넘어 로봇 개발로 영역을 넓히는 정황이 포착됐습니다.\n> 오픈웨이트 모델 출시가 이어지는 가운데 OpenAI는 ChatGPT에 유해 상황 개입 장치를 도입했습니다.\n> 개인형 AI 에이전트가 확산되면서 에이전트를 노린 보안 위협과 모델 경량화 경쟁이 부각되고 있습니다.",
+  "date": "2026-12-12",
+  "headline": "> Claude Duet이 대기 명단을 없애고 150여 개국으로 확대되며 Claude 에이전트 생태계가 넓어졌습니다.\n> Claude Code는 게이트웨이용 단기 토큰 헤더 설정을 추가했고, GitHub Copilot은 프로그램형 도구 호출을 도입했습니다.\n> 튀르키예가 자국어 특화 LLM 제품군을 공개해 소버린 AI 경쟁이 이어지고 있습니다.",
   "items": [
     {
       "rank": 1,
-      "title": "Open Source AI Models: 5 Labs Ship, gpt-oss Idles",
-      "url": "https://shattered.io/open-source-ai-models-5-labs-ship-gpt-oss-idles-16-months-dec-10/",
-      "source": "shattered.io",
+      "title": "Claude Duet drops waitlist, expands to more than 150 countries",
+      "url": "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/",
+      "source": "9to5Mac",
       "publishedDate": "2026-12-10",
-      "summary": "Qwen4-35B-A3B, MiniMax M4, GLM 등 5개 연구소가 최근 공개한 오픈웨이트 모델을 정리한 기사다. 반면 gpt-oss는 업데이트 없이 정체된 상태라고 짚는다.",
-      "scorePct": 50
+      "summary": "Anthropic이 Claude Duet의 대기 명단을 없애고 Pro, Max, Ultra, Team 구독자를 대상으로 150개국 이상에 제공을 확대했습니다. 업무형 에이전트가 시험 단계를 벗어나 본격적으로 보급되는 단계에 들어섰습니다.",
+      "scorePct": 43
     },
     {
       "rank": 2,
-      "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
-      "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
-      "source": "CNBC",
-      "publishedDate": "2026-12-09",
-      "summary": "OpenAI가 ChatGPT 안에서 잠재적으로 해로운 대화를 더 일찍 끊어 주는 새로운 개입 장치를 발표했다. 폭력 등 위험 상황이 이어지는 것을 제한하는 안전장치를 강화한 것이다.",
-      "scorePct": 33
+      "title": "Claude Code May 23 Update: Background Sessions Improvements and /code-review Command",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Anthropic Claude Code Changelog",
+      "publishedDate": "2026-05-23",
+      "summary": "Claude Code 2.1.341 버전에 단기 토큰이 필요한 게이트웨이 환경을 위한 customHeadersHelper 설정이 추가되었습니다. 사내 프록시나 게이트웨이를 거쳐 Claude Code를 쓰는 환경에서 인증 헤더를 동적으로 갱신할 수 있게 됩니다.",
+      "scorePct": 36
     },
     {
       "rank": 3,
-      "title": "'모두의 AI' 출격 앞둔 SKT, 노타와 손잡은 이유는",
-      "url": "https://n.news.naver.com/mnews/article/293/0000094592",
+      "title": "튀르키예도 자국어 특화 AI 모델 공개...\"외국 AI 의존 줄인다\"",
+      "url": "https://n.news.naver.com/mnews/article/052/0002445674",
       "source": "네이버",
-      "publishedDate": "2026-12-10",
-      "summary": "SK텔레콤이 AI 추론 효율화 기업 노타와 협력해 자체 AI 모델의 경량화에 나섰다. 성능 향상 중심이던 경쟁이 실제 서비스 환경에서의 효율 중심으로 옮겨가고 있다는 점을 보여준다.",
-      "scorePct": 25
+      "publishedDate": "2026-12-12",
+      "summary": "튀르키예 정부가 자국어에 특화된 대형언어모델 제품군 '빌게(BILGE)'를 공개했습니다. 외국 AI에 대한 의존을 줄이겠다는 취지로, 각국이 언어별 소버린 LLM을 확보하려는 흐름의 한 사례입니다.",
+      "scorePct": 36
     },
     {
       "rank": 4,
-      "title": "편리해진 'AI 에이전트' 확산의 역설…해커도 '자동화 무기' 얻는다",
-      "url": "https://n.news.naver.com/mnews/article/003/0014376570",
-      "source": "네이버",
+      "title": "Programmatic tool calling in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+      "source": "GitHub Changelog",
       "publishedDate": "2026-12-10",
-      "summary": "피클, 닷츠, 뮤즈 같은 AI 에이전트가 확산되면서 에이전트에 부여된 정당한 권한을 노리는 사이버 공격이 앞으로 1년여 동안 눈에 띄게 늘어날 전망이다. 공격자들도 에이전트를 자동화 무기로 활용하게 된다는 경고다.",
-      "scorePct": 8
+      "summary": "GitHub Copilot의 모델이 run_program 도구로 짧은 JavaScript 프로그램을 작성·실행해 서로 의존하는 도구 호출을 한 번에 연결할 수 있게 되었습니다. 여러 번 왕복하던 도구 호출이 줄어 지연 시간과 토큰 비용 절감이 기대됩니다.",
+      "scorePct": 36
     },
     {
       "rank": 5,
-      "title": "AI 만들던 기업이 로봇까지? 앤트로픽·오픈AI '새로운 전장' [IT+]",
-      "url": "https://n.news.naver.com/mnews/article/665/0000008749",
-      "source": "네이버",
-      "publishedDate": "2026-12-10",
-      "summary": "앤트로픽이 기존 로봇에 자사 AI를 접목하는 데 그치지 않고 로봇을 직접 개발하는 정황이 포착됐다. 오픈AI와 경쟁하는 생성형 AI 기업들이 로봇을 새로운 전장으로 삼기 시작했다는 분석이다.",
+      "title": "Claude's new explore page will let you find artifacts created by your colleagues",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "source": "TechCrunch",
+      "publishedDate": "2026-12-09",
+      "summary": "Anthropic이 Claude에 Explore 페이지를 추가해 동료가 만든 문서, 대시보드, 소형 앱 등 아티팩트를 찾아 재사용할 수 있게 했습니다. 개인 단위의 생성 결과물이 조직 내에서 공유되고 재활용되는 구조로 확장됩니다.",
       "scorePct": 0
     }
   ]
