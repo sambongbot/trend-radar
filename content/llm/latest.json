@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-12",
-  "headline": "> Claude Duet이 대기 명단을 없애고 150여 개국으로 확대되며 Claude 에이전트 생태계가 넓어졌습니다.\n> Claude Code는 게이트웨이용 단기 토큰 헤더 설정을 추가했고, GitHub Copilot은 프로그램형 도구 호출을 도입했습니다.\n> 튀르키예가 자국어 특화 LLM 제품군을 공개해 소버린 AI 경쟁이 이어지고 있습니다.",
+  "date": "2026-12-13",
+  "headline": "> 오픈AI가 GPT-6.3 아스트라를 공개했고, 24시간 넘는 자율 작업과 코딩·전문 업무 벤치마크 1위를 내세웠습니다.\n> 앤트로픽은 Messages API에 비동기 도구를 정식 도입하고, Claude Code v2.1.345에서 실패한 워크플로 재개를 지원했습니다.\n> 메타가 왓츠앱에서 외부 AI 비서 접속을 차단하면서 에이전트 생태계의 플랫폼 경쟁이 한층 뚜렷해졌습니다.",
   "items": [
     {
       "rank": 1,
-      "title": "Claude Duet drops waitlist, expands to more than 150 countries",
-      "url": "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/",
-      "source": "9to5Mac",
-      "publishedDate": "2026-12-10",
-      "summary": "Anthropic이 Claude Duet의 대기 명단을 없애고 Pro, Max, Ultra, Team 구독자를 대상으로 150개국 이상에 제공을 확대했습니다. 업무형 에이전트가 시험 단계를 벗어나 본격적으로 보급되는 단계에 들어섰습니다.",
-      "scorePct": 43
+      "title": "오픈AI, 'GPT-6.3 아스트라' 공개…코딩·전문 업무 평가서 1위",
+      "url": "https://zdnet.co.kr/view/?no=20261212095645",
+      "source": "ZDNet Korea",
+      "publishedDate": "2026-12-12",
+      "summary": "오픈AI가 GPT-6.3 아스트라를 공개하고, 코딩과 전문 업무 벤치마크에서 앤스로픽·구글의 경쟁 모델을 앞섰다고 설명했습니다. ChatGPT와 Codex의 새 주력 모델로, 복잡한 작업을 24시간 넘게 자율 수행하는 성능을 내세웠습니다.",
+      "scorePct": 36
     },
     {
       "rank": 2,
-      "title": "Claude Code May 23 Update: Background Sessions Improvements and /code-review Command",
-      "url": "https://code.claude.com/docs/en/changelog",
-      "source": "Anthropic Claude Code Changelog",
-      "publishedDate": "2026-05-23",
-      "summary": "Claude Code 2.1.341 버전에 단기 토큰이 필요한 게이트웨이 환경을 위한 customHeadersHelper 설정이 추가되었습니다. 사내 프록시나 게이트웨이를 거쳐 Claude Code를 쓰는 환경에서 인증 헤더를 동적으로 갱신할 수 있게 됩니다.",
-      "scorePct": 36
+      "title": "A quote from Claude Model 4",
+      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "source": "Simon Willison's Weblog",
+      "publishedDate": "2026-12-10",
+      "summary": "사이먼 윌리슨의 블로그가 Claude Model 4 관련 글에서 '사전학습 데이터가 정렬 실패(misalignment)에 큰 역할을 할 수 있다'는 대목을 인용해 소개했습니다. 모델의 정렬 문제를 사후 보정이 아닌 학습 데이터 단계에서 보는 시각을 보여줍니다.",
+      "scorePct": 29
     },
     {
       "rank": 3,
-      "title": "튀르키예도 자국어 특화 AI 모델 공개...\"외국 AI 의존 줄인다\"",
-      "url": "https://n.news.naver.com/mnews/article/052/0002445674",
-      "source": "네이버",
-      "publishedDate": "2026-12-12",
-      "summary": "튀르키예 정부가 자국어에 특화된 대형언어모델 제품군 '빌게(BILGE)'를 공개했습니다. 외국 AI에 대한 의존을 줄이겠다는 취지로, 각국이 언어별 소버린 LLM을 확보하려는 흐름의 한 사례입니다.",
-      "scorePct": 36
+      "title": "Claude's async tools keep Claude talking while a slow tool runs",
+      "url": "https://news.sulat.com/2026/12/10/claude-async-tools/",
+      "source": "Sulat AI & Tech News",
+      "publishedDate": "2026-12-10",
+      "summary": "앤트로픽이 Messages API에서 비동기 도구(async tools)를 정식 출시하고 Claude Managed Agents에서는 공개 베타로 제공합니다. 느린 도구가 실행되는 동안에도 Claude가 대화를 이어갈 수 있습니다.",
+      "scorePct": 29
     },
     {
       "rank": 4,
-      "title": "Programmatic tool calling in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
-      "source": "GitHub Changelog",
+      "title": "Anthropic, Claude Code v2.1.345 출시 — /workflows에서 실패한 워크플로 이어서 돌리기 (12/10, GitHub)",
+      "url": "https://github.com/roomedia/ax-trend/issues/4342",
+      "source": "GitHub (ax-trend)",
       "publishedDate": "2026-12-10",
-      "summary": "GitHub Copilot의 모델이 run_program 도구로 짧은 JavaScript 프로그램을 작성·실행해 서로 의존하는 도구 호출을 한 번에 연결할 수 있게 되었습니다. 여러 번 왕복하던 도구 호출이 줄어 지연 시간과 토큰 비용 절감이 기대됩니다.",
-      "scorePct": 36
+      "summary": "Claude Code v2.1.345가 출시되어 /workflows에서 p 키로 실패하거나 중단된 워크플로를 이어서 실행할 수 있게 되었습니다. 전체 화면 모드에서는 Shift-클릭으로 텍스트를 선택할 수 있습니다.",
+      "scorePct": 29
     },
     {
       "rank": 5,
-      "title": "Claude's new explore page will let you find artifacts created by your colleagues",
-      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-      "source": "TechCrunch",
-      "publishedDate": "2026-12-09",
-      "summary": "Anthropic이 Claude에 Explore 페이지를 추가해 동료가 만든 문서, 대시보드, 소형 앱 등 아티팩트를 찾아 재사용할 수 있게 했습니다. 개인 단위의 생성 결과물이 조직 내에서 공유되고 재활용되는 구조로 확장됩니다.",
-      "scorePct": 0
+      "title": "“내 비서 되고 남 비서는 사절”…메타, 왓츠앱서 ‘인스팅트’ 차단, 왜 [팩플]",
+      "url": "https://n.news.naver.com/mnews/article/025/0003571939",
+      "source": "네이버",
+      "publishedDate": "2026-12-13",
+      "summary": "메타가 14일부터 한국·미국 등 주요 시장에서 왓츠앱의 외부 AI 비서 접속을 차단합니다. 연동 규정 위반을 명분으로 내세웠지만, 사실상 자사 AI 비서를 위한 조치라는 분석이 나옵니다.",
+      "scorePct": 14
     }
   ]
 }

@@ -1,0 +1,47 @@
+[
+  {
+    "rank": 1,
+    "title": "오픈AI, 'GPT-6.3 아스트라' 공개…코딩·전문 업무 평가서 1위",
+    "url": "https://zdnet.co.kr/view/?no=20261212095645",
+    "source": "ZDNet Korea",
+    "publishedDate": "2026-12-12",
+    "summary": "오픈AI가 GPT-6.3 아스트라를 공개하고, 코딩과 전문 업무 벤치마크에서 앤스로픽·구글의 경쟁 모델을 앞섰다고 설명했습니다. ChatGPT와 Codex의 새 주력 모델로, 복잡한 작업을 24시간 넘게 자율 수행하는 성능을 내세웠습니다.",
+    "scorePct": 36
+  },
+  {
+    "rank": 2,
+    "title": "A quote from Claude Model 4",
+    "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+    "source": "Simon Willison's Weblog",
+    "publishedDate": "2026-12-10",
+    "summary": "사이먼 윌리슨의 블로그가 Claude Model 4 관련 글에서 '사전학습 데이터가 정렬 실패(misalignment)에 큰 역할을 할 수 있다'는 대목을 인용해 소개했습니다. 모델의 정렬 문제를 사후 보정이 아닌 학습 데이터 단계에서 보는 시각을 보여줍니다.",
+    "scorePct": 29
+  },
+  {
+    "rank": 3,
+    "title": "Claude's async tools keep Claude talking while a slow tool runs",
+    "url": "https://news.sulat.com/2026/12/10/claude-async-tools/",
+    "source": "Sulat AI & Tech News",
+    "publishedDate": "2026-12-10",
+    "summary": "앤트로픽이 Messages API에서 비동기 도구(async tools)를 정식 출시하고 Claude Managed Agents에서는 공개 베타로 제공합니다. 느린 도구가 실행되는 동안에도 Claude가 대화를 이어갈 수 있습니다.",
+    "scorePct": 29
+  },
+  {
+    "rank": 4,
+    "title": "Anthropic, Claude Code v2.1.345 출시 — /workflows에서 실패한 워크플로 이어서 돌리기 (12/10, GitHub)",
+    "url": "https://github.com/roomedia/ax-trend/issues/4342",
+    "source": "GitHub (ax-trend)",
+    "publishedDate": "2026-12-10",
+    "summary": "Claude Code v2.1.345가 출시되어 /workflows에서 p 키로 실패하거나 중단된 워크플로를 이어서 실행할 수 있게 되었습니다. 전체 화면 모드에서는 Shift-클릭으로 텍스트를 선택할 수 있습니다.",
+    "scorePct": 29
+  },
+  {
+    "rank": 5,
+    "title": "“내 비서 되고 남 비서는 사절”…메타, 왓츠앱서 ‘인스팅트’ 차단, 왜 [팩플]",
+    "url": "https://n.news.naver.com/mnews/article/025/0003571939",
+    "source": "네이버",
+    "publishedDate": "2026-12-13",
+    "summary": "메타가 14일부터 한국·미국 등 주요 시장에서 왓츠앱의 외부 AI 비서 접속을 차단합니다. 연동 규정 위반을 명분으로 내세웠지만, 사실상 자사 AI 비서를 위한 조치라는 분석이 나옵니다.",
+    "scorePct": 14
+  }
+]
