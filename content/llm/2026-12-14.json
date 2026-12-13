@@ -1,0 +1,47 @@
+[
+  {
+    "rank": 1,
+    "title": "[팽동현의 테크픽] 로컬 AI 문턱 낮춘다…실행 엔진 ‘춘추전국시대’",
+    "url": "https://n.news.naver.com/mnews/article/029/0003064215",
+    "source": "네이버",
+    "publishedDate": "2026-12-13",
+    "summary": "알리바바가 이달 초 공개한 개방형 모델 'Qwen4-35B-A3B'의 원본과 파생 모델이 13일에도 허깅페이스 인기 급상승 순위에 올랐다. 로컬에서 모델을 돌리는 실행 엔진이 여럿 경쟁하며 로컬 AI의 진입 문턱이 낮아지고 있다.",
+    "scorePct": 36
+  },
+  {
+    "rank": 2,
+    "title": "[박준성의 SW] 2026년 에이전트 코딩 결산과 2027년 과제",
+    "url": "https://n.news.naver.com/mnews/article/092/0002449361",
+    "source": "네이버",
+    "publishedDate": "2026-12-14",
+    "summary": "2026년은 에이전트 코딩이 시연 단계를 넘어 일상 업무로 들어온 해였다. 연초에는 AI가 쓸 만한 코드를 만드느냐가 논쟁이었지만 연말에는 AI가 만든 코드를 어떻게 검증할 것인가로 쟁점이 옮겨 갔고, 이 칼럼은 2027년의 과제를 짚는다.",
+    "scorePct": 29
+  },
+  {
+    "rank": 3,
+    "title": "AI News December 12, 2026: Helpful, Honest, and Harmless Robots",
+    "url": "https://aiweekly.co/ai-news-today/edition/2026-12-12",
+    "source": "AI Weekly",
+    "publishedDate": "2026-12-12",
+    "summary": "12월 12일자 AI 뉴스 모음에는 Anthropic의 위험 보고서(risk report) 업데이트와 Thinking Machines의 Inkling 2 Mini 소식이 포함됐다. Claude 사용자와 모델 안전성 동향을 추적하는 독자가 한 번에 살펴볼 수 있는 요약본이다.",
+    "scorePct": 29
+  },
+  {
+    "rank": 4,
+    "title": "사망자들이 실업급여 신청... 美메릴랜드 AI 해킹 비상사태 선포",
+    "url": "https://n.news.naver.com/mnews/article/023/0004015073",
+    "source": "네이버",
+    "publishedDate": "2026-12-13",
+    "summary": "AI를 동원한 사이버 공격으로 미국 메릴랜드주가 비상사태를 선포했다. 닷새 만에 17개 주의 실업보험 시스템이 멈췄고, 사망자 명의의 실업급여 신청이 이어졌다.",
+    "scorePct": 21
+  },
+  {
+    "rank": 5,
+    "title": "AI에 내놓은 대화 기록 … 기업엔 '황금알'",
+    "url": "https://n.news.naver.com/mnews/article/009/0005777178",
+    "source": "네이버",
+    "publishedDate": "2026-12-13",
+    "summary": "파산한 미국 챗봇 업체 캐릭터AI의 대화 데이터가 주목받으면서 빅테크의 대화 기록 확보전이 벌어지고 있다. 제미나이는 대화 기록을 광고에 활용한다고 명시했고, Anthropic은 이용자가 동의하면 대화를 5년간 보관한다.",
+    "scorePct": 14
+  }
+]
