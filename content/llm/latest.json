@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-15",
-  "headline": "> 앤트로픽, 사용자 최다 요청이 AI 안전이라는 조사 결과 공개\n> 아모데이 CEO, AI 인류 멸종 가능성은 10% 미만이라며 비관론 반박\n> Cursor가 Grok Build로 이름을 바꾸며 AI 코딩 도구 판도 재편",
+  "date": "2026-12-16",
+  "headline": "> ChatGPT, Chat과 Work를 하나의 대화로 통합\n> OpenAI·Anthropic 간 자기개선 AI 안전 논쟁 격화\n> AI 기반 해킹 가속에 정부·보안업계 방어용 AI 모델 확산 대응",
   "items": [
     {
       "rank": 1,
-      "title": "Copilot Enterprise vs Business: $39 vs $19 a Seat",
-      "url": "https://shattered.io/github-copilot-enterprise-vs-business-39-vs-19-seat-cursor-claude-code-dec-12",
-      "source": "shattered.io",
-      "publishedDate": "2026-12-12",
-      "summary": "GitHub Copilot의 Enterprise와 Business 요금제를 좌석당 $39 대 $19로 비교하고, Cursor·Claude Code와도 견준 글이다. 팀 단위 AI 코딩 도구 도입 시 비용 차이를 가늠할 수 있다.",
-      "scorePct": 57
-    },
-    {
-      "rank": 2,
-      "title": "Magnitude Runs Large AI Models From Your SSD",
-      "url": "https://www.technology.org/2026/12/14/magnitude-open-source-inference-engine-gpu-ram-ssd-github-trending/",
-      "source": "Technology.org",
+      "title": "ChatGPT Updates by OpenAI - December 2026 - Releasebot",
+      "url": "https://releasebot.io/updates/openai/chatgpt",
+      "source": "Releasebot",
       "publishedDate": "2026-12-14",
-      "summary": "오픈소스 추론 엔진 Magnitude는 모델을 GPU, RAM, SSD에 나눠 올려 대형 모델을 실행하며, GitHub 주간 트렌딩 1위에 올랐다. GPU 메모리가 부족한 환경에서도 큰 모델을 돌릴 수 있는 접근이다.",
+      "summary": "OpenAI가 12월 14일 ChatGPT 변경을 통해 Chat과 Work를 하나의 대화로 통합했다. 사용자는 대화를 오가지 않고 한 흐름 안에서 일반 대화와 업무 작업을 함께 처리할 수 있다.",
       "scorePct": 43
     },
     {
+      "rank": 2,
+      "title": "AI發 해킹에 속수무책…정부, ‘AI 방패’ 보급에 1200억원",
+      "url": "https://n.news.naver.com/mnews/article/018/0006425886",
+      "source": "네이버",
+      "publishedDate": "2026-12-15",
+      "summary": "정부가 사이버보안 특화 AI 모델 연계 사업에 총 1200억원을 투입하고, 보안 사각지대에 놓인 중소기업에 'AI 방패'를 보급하기로 했다. AI 기반 사이버 공격이 고도화되는 데 대응하는 조치다.",
+      "scorePct": 29
+    },
+    {
       "rank": 3,
-      "title": "Claude users' biggest request is AI safety",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
-      "source": "TechCrunch",
-      "publishedDate": "2026-12-13",
-      "summary": "테크크런치는 앤트로픽이 Claude 사용자의 요청을 분석한 결과, 가장 많이 요청한 주제가 AI 안전이었다고 보도했다. 사용자가 모델에 기대하는 바가 성능뿐 아니라 안전성에도 있음을 보여주는 자료다.",
+      "title": "Anthropic's AI 'hypocrisy needs to be called out,' David Sacks says",
+      "url": "https://foxnews.com/live-news/ai-news-models-safety-openai-anthropic-12-15-26",
+      "source": "Fox News",
+      "publishedDate": "2026-12-15",
+      "summary": "OpenAI는 자사 모델 개발에서 완전한 재귀적 자기개선(recursive self-improvement)을 추진하지 않는다고 밝혔다. 이와 관련해 David Sacks는 Anthropic의 '위선'을 짚어야 한다고 비판했다(12월 15일 보도).",
       "scorePct": 29
     },
     {
       "rank": 4,
-      "title": "VS Code vs Cursor: 75.9% vs 17.9%, Now Grok Build",
-      "url": "https://shattered.io/vs-code-vs-cursor-grok-build-75-9-vs-17-9-usage-8-plus-plan-dec-14/",
-      "source": "shattered.io",
-      "publishedDate": "2026-12-14",
-      "summary": "VS Code와 Cursor의 사용 비중을 75.9% 대 17.9%로 비교한 글로, Cursor가 Grok Build로 이름을 바꾼 사실도 다룬다. 요금제별 가격 정보도 함께 정리했다.",
-      "scorePct": 29
+      "title": "\"AI 해킹엔 수천원, 방어엔 수억원\"…보안 팬데믹 경고",
+      "url": "https://n.news.naver.com/mnews/article/001/0016501102",
+      "source": "네이버",
+      "publishedDate": "2026-12-15",
+      "summary": "로그프레소는 AI 해킹에는 수천원이 들지만 방어에는 수억원이 든다며 보안 팬데믹을 경고했다. AI 공격 속도에 기존 방어 체계가 역부족이어서 공격·방어 AI를 결합해 스스로 진화하는 보안 체계를 추진한다고 밝혔다.",
+      "scorePct": 21
     },
     {
       "rank": 5,
-      "title": "AI가 인류 멸종 시킨다?…앤트로픽 창업자 “가능성 10% 미만”",
-      "url": "https://n.news.naver.com/mnews/article/009/0005777803",
+      "title": "반나절에 미국 정부 서버 81대 침투 정황…\"AI가 해킹 100배 가속\"",
+      "url": "https://n.news.naver.com/mnews/article/092/0002449660",
       "source": "네이버",
-      "publishedDate": "2026-12-14",
-      "summary": "앤트로픽 공동 창업자 다리오 아모데이 CEO는 13일 AI가 인류를 멸종시킬 가능성은 10%보다 훨씬 낮다고 밝혔다. 자사 전·현직 연구원들이 제기한 비관론에 직접 선을 그은 발언이다.",
-      "scorePct": 14
+      "publishedDate": "2026-12-16",
+      "summary": "해커가 AI를 사용해 보안 패치 배포 다음 날 공격을 수행했고, 13시간도 안 돼 미국 정부 서버 81대에 몰래 드나드는 통로를 만든 정황이 드러났다. 전문가들은 AI가 해킹을 100배 가속한다고 평가했다.",
+      "scorePct": 21
     }
   ]
 }

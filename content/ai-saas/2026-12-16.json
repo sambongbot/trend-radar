@@ -1,0 +1,47 @@
+[
+  {
+    "rank": 1,
+    "title": "삼성·LG·SK·메가존 ‘클로드’ 공식 판매… 앤트로픽, 국내 기업용 AI 영토 확장",
+    "url": "https://n.news.naver.com/mnews/article/005/0001891461",
+    "source": "네이버",
+    "publishedDate": "2026-12-16",
+    "summary": "앤트로픽이 한국 기업 4곳과 일본 기업 5곳에 클로드 공식 판매 권한을 부여한다. 삼성SDS, LG CNS, SK AX, 메가존클라우드 등 현지 IT 기업의 영업망을 활용해 기업용 시장을 공략한다.",
+    "scorePct": 33
+  },
+  {
+    "rank": 2,
+    "title": "로그프레소 \"내년 목표는 에이전틱 완성·PaaS 출시\"",
+    "url": "https://n.news.naver.com/mnews/article/092/0002449723",
+    "source": "네이버",
+    "publishedDate": "2026-12-16",
+    "summary": "로그프레소가 AI로 방어 체계의 허점을 먼저 찾아 탐지 규칙을 고치고 보안 패치까지 적용하는 '에이전틱 XDR' 완성을 내년 목표로 제시했다. PaaS 출시도 함께 추진한다.",
+    "scorePct": 22
+  },
+  {
+    "rank": 3,
+    "title": "플래티어, 클로드와 그루비 연결…대화만으로 AI 마케팅 캠페인 운영",
+    "url": "https://www.etnews.com/20261215000037",
+    "source": "전자신문",
+    "publishedDate": "2026-12-15",
+    "summary": "플래티어가 Claude와 자사 SaaS형 마케팅 솔루션 '그루비'를 연결하는 MCP 커넥터 베타를 공개했다. 대화만으로 세그먼트 생성, 캠페인 설계, 성과 분석이 가능하며 22일부터 제공된다.",
+    "scorePct": 22
+  },
+  {
+    "rank": 4,
+    "title": "퍼플렉시티, 기업가치 46조6000억원으로 투자 유치…엔비디아 참여",
+    "url": "https://www.ddaily.co.kr/page/view/2026121511192707814",
+    "source": "디지털데일리",
+    "publishedDate": "2026-12-15",
+    "summary": "퍼플렉시티가 기업가치 350억달러(약 46조6000억원)를 인정받아 투자를 유치했다. 엔비디아가 투자에 참여했으며 투자액은 공개되지 않았다. 퍼플렉시티는 기업용 AI 에이전트로 사업을 확대하고 있다.",
+    "scorePct": 22
+  },
+  {
+    "rank": 5,
+    "title": "에피트리, 중기부 팁스 선정…AI 에이전트 기반 API 자동화 기술 고도화",
+    "url": "https://www.hankyung.com/article/202612148618O",
+    "source": "한국경제",
+    "publishedDate": "2026-12-14",
+    "summary": "에피트리가 중소벤처기업부 팁스(TIPS)에 선정돼 최대 8억 원 규모의 R&D 자금을 확보했다. 이 자금으로 AI 에이전트 기반 API 자동화 기술을 고도화할 계획이다.",
+    "scorePct": 22
+  }
+]

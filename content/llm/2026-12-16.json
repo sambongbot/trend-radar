@@ -1,0 +1,47 @@
+[
+  {
+    "rank": 1,
+    "title": "ChatGPT Updates by OpenAI - December 2026 - Releasebot",
+    "url": "https://releasebot.io/updates/openai/chatgpt",
+    "source": "Releasebot",
+    "publishedDate": "2026-12-14",
+    "summary": "OpenAI가 12월 14일 ChatGPT 변경을 통해 Chat과 Work를 하나의 대화로 통합했다. 사용자는 대화를 오가지 않고 한 흐름 안에서 일반 대화와 업무 작업을 함께 처리할 수 있다.",
+    "scorePct": 43
+  },
+  {
+    "rank": 2,
+    "title": "AI發 해킹에 속수무책…정부, ‘AI 방패’ 보급에 1200억원",
+    "url": "https://n.news.naver.com/mnews/article/018/0006425886",
+    "source": "네이버",
+    "publishedDate": "2026-12-15",
+    "summary": "정부가 사이버보안 특화 AI 모델 연계 사업에 총 1200억원을 투입하고, 보안 사각지대에 놓인 중소기업에 'AI 방패'를 보급하기로 했다. AI 기반 사이버 공격이 고도화되는 데 대응하는 조치다.",
+    "scorePct": 29
+  },
+  {
+    "rank": 3,
+    "title": "Anthropic's AI 'hypocrisy needs to be called out,' David Sacks says",
+    "url": "https://foxnews.com/live-news/ai-news-models-safety-openai-anthropic-12-15-26",
+    "source": "Fox News",
+    "publishedDate": "2026-12-15",
+    "summary": "OpenAI는 자사 모델 개발에서 완전한 재귀적 자기개선(recursive self-improvement)을 추진하지 않는다고 밝혔다. 이와 관련해 David Sacks는 Anthropic의 '위선'을 짚어야 한다고 비판했다(12월 15일 보도).",
+    "scorePct": 29
+  },
+  {
+    "rank": 4,
+    "title": "\"AI 해킹엔 수천원, 방어엔 수억원\"…보안 팬데믹 경고",
+    "url": "https://n.news.naver.com/mnews/article/001/0016501102",
+    "source": "네이버",
+    "publishedDate": "2026-12-15",
+    "summary": "로그프레소는 AI 해킹에는 수천원이 들지만 방어에는 수억원이 든다며 보안 팬데믹을 경고했다. AI 공격 속도에 기존 방어 체계가 역부족이어서 공격·방어 AI를 결합해 스스로 진화하는 보안 체계를 추진한다고 밝혔다.",
+    "scorePct": 21
+  },
+  {
+    "rank": 5,
+    "title": "반나절에 미국 정부 서버 81대 침투 정황…\"AI가 해킹 100배 가속\"",
+    "url": "https://n.news.naver.com/mnews/article/092/0002449660",
+    "source": "네이버",
+    "publishedDate": "2026-12-16",
+    "summary": "해커가 AI를 사용해 보안 패치 배포 다음 날 공격을 수행했고, 13시간도 안 돼 미국 정부 서버 81대에 몰래 드나드는 통로를 만든 정황이 드러났다. 전문가들은 AI가 해킹을 100배 가속한다고 평가했다.",
+    "scorePct": 21
+  }
+]
