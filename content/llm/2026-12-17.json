@@ -1,0 +1,47 @@
+[
+  {
+    "rank": 1,
+    "title": "Claude Code adds voice conversations on desktop and web",
+    "url": "https://news.sulat.com/2026/12/16/claude-code-voice/",
+    "source": "Sulat AI & Tech News",
+    "publishedDate": "2026-12-16",
+    "summary": "Anthropic이 Claude Code의 데스크톱과 웹 버전에 음성 대화 기능을 베타로 추가했다. Pro, Max, Ultra 등 유료 플랜 사용자가 대상이며, 말로 작업을 지시하고 음성으로 답을 받을 수 있다.",
+    "scorePct": 71
+  },
+  {
+    "rank": 2,
+    "title": "OpenAI, 말로 맥 제어하는 '스카이다이브' 공개…작업 속도 10배 빨라진다",
+    "url": "https://www.cnet.co.kr/view/?no=20261215204906",
+    "source": "씨넷코리아",
+    "publishedDate": "2026-12-15",
+    "summary": "OpenAI가 맥용 ChatGPT 데스크톱 앱에 음성·텍스트로 컴퓨터를 조작하는 '스카이다이브'를 추가했다. OSWorld 2.1 평가에서 정확도는 비슷하면서 작업당 소요 시간이 11분에서 크게 줄어, 약 10배 빨라졌다고 한다.",
+    "scorePct": 43
+  },
+  {
+    "rank": 3,
+    "title": "Gemini Decision 2: A frontier decision model",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "source": "Google Blog",
+    "publishedDate": "2026-12-15",
+    "summary": "Google이 선택지별 확률을 반환하는 의사결정 특화 모델 Gemini Decision 2를 공개했다. 프런티어급 모델로 소개되며 Google 블로그를 통해 발표됐다.",
+    "scorePct": 43
+  },
+  {
+    "rank": 4,
+    "title": "GitHub Copilot models deprecated on December 14, 2026",
+    "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+    "source": "GitHub Changelog",
+    "publishedDate": "2026-12-15",
+    "summary": "GitHub는 2026년 12월 14일자로 여러 Copilot 모델을 채팅, 편집, 에이전트 기능 등에서 지원 중단했다고 changelog로 공지했다. 해당 모델을 쓰던 팀은 대체 모델로 설정을 바꿔야 한다.",
+    "scorePct": 29
+  },
+  {
+    "rank": 5,
+    "title": "앤트로픽, 기업용 클로드에 '모델 라우터' 도입...업무별 모델 자동 선택",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218465",
+    "source": "AI타임스",
+    "publishedDate": "2026-12-16",
+    "summary": "Anthropic이 기업용 Claude에 '자동(Auto)' 모델 라우터를 베타로 도입했다. 첫 업무 요청을 보고 하이쿠 5.5, 소넷 5.5, 오퍼스 5.5 중 적합한 모델과 추론 수준을 골라준다.",
+    "scorePct": 21
+  }
+]
