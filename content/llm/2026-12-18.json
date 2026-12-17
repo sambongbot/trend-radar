@@ -1,0 +1,47 @@
+[
+  {
+    "rank": 1,
+    "title": "AI tool updates, December 17: Sign in with Claude for plugins, GitHub CLI expiring tokens and Copilot GA in Xcode",
+    "url": "https://opentools.ai/news/ai-tool-updates-december-17-am-sign-in-with-claude-plugins",
+    "source": "OpenTools",
+    "publishedDate": "2026-12-17",
+    "summary": "Sign in with Claude가 플러그인 22개로 확대되어 베타로 열렸다. 같은 날 Xcode 27.3에서 Copilot이 정식 출시(GA)됐고, GitHub CLI의 만료형 토큰 관련 소식도 함께 전해졌다.",
+    "scorePct": 43
+  },
+  {
+    "rank": 2,
+    "title": "GPT 신모델, 손가락 움직임으로 폰 비번 간파",
+    "url": "https://n.news.naver.com/mnews/article/015/0005366987",
+    "source": "네이버",
+    "publishedDate": "2026-12-17",
+    "summary": "GPT 신모델이 스마트폰 뒷면과 기기를 쥔 손만 찍힌 영상에서 엄지손가락의 움직임만으로 비밀번호를 알아맞혔다고 보도됐다. 입력 화면이 보이지 않는 영상에서도 정보를 추론한 사례다.",
+    "scorePct": 29
+  },
+  {
+    "rank": 3,
+    "title": "Google launches Gemini Titanium cybersecurity AI model for partners",
+    "url": "https://qz.com/google-gemini-titanium-cybersecurity-ai-model-partners-121626",
+    "source": "Quartz",
+    "publishedDate": "2026-12-16",
+    "summary": "Google이 사이버보안 특화 모델 Gemini Titanium을 공개했다. 검증된 사용자와 파트너에게만 제한적으로 제공되며, 새로 마련된 Fairwind Beacon 프로그램을 통해 운영된다.",
+    "scorePct": 29
+  },
+  {
+    "rank": 4,
+    "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+    "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+    "source": "CNBC",
+    "publishedDate": "2026-12-16",
+    "summary": "로드아일랜드, 켄터키, 뉴멕시코, 뉴햄프셔 4개 주 법무장관이 Anthropic, OpenAI, Meta, SpaceX, Alphabet 등 frontier AI 개발사를 안전성 우려로 제소했다. CNBC가 12월 16일 보도했다.",
+    "scorePct": 29
+  },
+  {
+    "rank": 5,
+    "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+    "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+    "source": "GitHub Changelog",
+    "publishedDate": "2026-12-15",
+    "summary": "Moonshot AI의 오픈 웨이트 코딩 모델 Kimi K3.1 Pro가 GitHub Copilot에서 정식 제공(GA)된다. 대상은 Copilot Pro, Pro+ 등 유료 플랜이다.",
+    "scorePct": 29
+  }
+]

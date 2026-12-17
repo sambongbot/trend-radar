@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-17",
-  "headline": "> Claude Code가 데스크톱·웹에서 음성 대화 베타를 시작하고, 기업용 Claude에는 업무별 모델 자동 선택 라우터가 들어왔습니다.\n> OpenAI는 맥을 음성으로 제어하는 '스카이다이브'를, Google은 선택지별 확률을 돌려주는 Gemini Decision 2를 공개했습니다.\n> GitHub Copilot은 일부 모델을 지원 중단해 사용자의 모델 선택 점검이 필요해졌습니다.",
+  "date": "2026-12-18",
+  "headline": "> Claude 플러그인 로그인 연동이 22개 플러그인으로 베타 확대되고, Copilot에는 Kimi K3.1 Pro가 정식 탑재됐습니다.\n> Google은 검증된 파트너 전용 사이버보안 모델 Gemini Titanium을 공개했고, GPT 신모델의 시각 분석 능력이 화제입니다.\n> 미국 4개 주가 Anthropic·OpenAI 등 주요 AI 개발사를 안전성 문제로 제소하며 규제 압력이 커지고 있습니다.",
   "items": [
     {
       "rank": 1,
-      "title": "Claude Code adds voice conversations on desktop and web",
-      "url": "https://news.sulat.com/2026/12/16/claude-code-voice/",
-      "source": "Sulat AI & Tech News",
-      "publishedDate": "2026-12-16",
-      "summary": "Anthropic이 Claude Code의 데스크톱과 웹 버전에 음성 대화 기능을 베타로 추가했다. Pro, Max, Ultra 등 유료 플랜 사용자가 대상이며, 말로 작업을 지시하고 음성으로 답을 받을 수 있다.",
-      "scorePct": 71
+      "title": "AI tool updates, December 17: Sign in with Claude for plugins, GitHub CLI expiring tokens and Copilot GA in Xcode",
+      "url": "https://opentools.ai/news/ai-tool-updates-december-17-am-sign-in-with-claude-plugins",
+      "source": "OpenTools",
+      "publishedDate": "2026-12-17",
+      "summary": "Sign in with Claude가 플러그인 22개로 확대되어 베타로 열렸다. 같은 날 Xcode 27.3에서 Copilot이 정식 출시(GA)됐고, GitHub CLI의 만료형 토큰 관련 소식도 함께 전해졌다.",
+      "scorePct": 43
     },
     {
       "rank": 2,
-      "title": "OpenAI, 말로 맥 제어하는 '스카이다이브' 공개…작업 속도 10배 빨라진다",
-      "url": "https://www.cnet.co.kr/view/?no=20261215204906",
-      "source": "씨넷코리아",
-      "publishedDate": "2026-12-15",
-      "summary": "OpenAI가 맥용 ChatGPT 데스크톱 앱에 음성·텍스트로 컴퓨터를 조작하는 '스카이다이브'를 추가했다. OSWorld 2.1 평가에서 정확도는 비슷하면서 작업당 소요 시간이 11분에서 크게 줄어, 약 10배 빨라졌다고 한다.",
-      "scorePct": 43
+      "title": "GPT 신모델, 손가락 움직임으로 폰 비번 간파",
+      "url": "https://n.news.naver.com/mnews/article/015/0005366987",
+      "source": "네이버",
+      "publishedDate": "2026-12-17",
+      "summary": "GPT 신모델이 스마트폰 뒷면과 기기를 쥔 손만 찍힌 영상에서 엄지손가락의 움직임만으로 비밀번호를 알아맞혔다고 보도됐다. 입력 화면이 보이지 않는 영상에서도 정보를 추론한 사례다.",
+      "scorePct": 29
     },
     {
       "rank": 3,
-      "title": "Gemini Decision 2: A frontier decision model",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "source": "Google Blog",
-      "publishedDate": "2026-12-15",
-      "summary": "Google이 선택지별 확률을 반환하는 의사결정 특화 모델 Gemini Decision 2를 공개했다. 프런티어급 모델로 소개되며 Google 블로그를 통해 발표됐다.",
-      "scorePct": 43
+      "title": "Google launches Gemini Titanium cybersecurity AI model for partners",
+      "url": "https://qz.com/google-gemini-titanium-cybersecurity-ai-model-partners-121626",
+      "source": "Quartz",
+      "publishedDate": "2026-12-16",
+      "summary": "Google이 사이버보안 특화 모델 Gemini Titanium을 공개했다. 검증된 사용자와 파트너에게만 제한적으로 제공되며, 새로 마련된 Fairwind Beacon 프로그램을 통해 운영된다.",
+      "scorePct": 29
     },
     {
       "rank": 4,
-      "title": "GitHub Copilot models deprecated on December 14, 2026",
-      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
-      "source": "GitHub Changelog",
-      "publishedDate": "2026-12-15",
-      "summary": "GitHub는 2026년 12월 14일자로 여러 Copilot 모델을 채팅, 편집, 에이전트 기능 등에서 지원 중단했다고 changelog로 공지했다. 해당 모델을 쓰던 팀은 대체 모델로 설정을 바꿔야 한다.",
+      "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+      "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+      "source": "CNBC",
+      "publishedDate": "2026-12-16",
+      "summary": "로드아일랜드, 켄터키, 뉴멕시코, 뉴햄프셔 4개 주 법무장관이 Anthropic, OpenAI, Meta, SpaceX, Alphabet 등 frontier AI 개발사를 안전성 우려로 제소했다. CNBC가 12월 16일 보도했다.",
       "scorePct": 29
     },
     {
       "rank": 5,
-      "title": "앤트로픽, 기업용 클로드에 '모델 라우터' 도입...업무별 모델 자동 선택",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218465",
-      "source": "AI타임스",
-      "publishedDate": "2026-12-16",
-      "summary": "Anthropic이 기업용 Claude에 '자동(Auto)' 모델 라우터를 베타로 도입했다. 첫 업무 요청을 보고 하이쿠 5.5, 소넷 5.5, 오퍼스 5.5 중 적합한 모델과 추론 수준을 골라준다.",
-      "scorePct": 21
+      "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+      "source": "GitHub Changelog",
+      "publishedDate": "2026-12-15",
+      "summary": "Moonshot AI의 오픈 웨이트 코딩 모델 Kimi K3.1 Pro가 GitHub Copilot에서 정식 제공(GA)된다. 대상은 Copilot Pro, Pro+ 등 유료 플랜이다.",
+      "scorePct": 29
     }
   ]
 }
