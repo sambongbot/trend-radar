@@ -1,0 +1,47 @@
+[
+  {
+    "rank": 1,
+    "title": "MCP tunnels are now generally available on Claude Enterprise",
+    "url": "https://claude.com/changelog/mcp-tunnels-is-generally-available",
+    "source": "Claude (Anthropic)",
+    "publishedDate": "2026-12-16",
+    "summary": "Anthropic이 Claude Enterprise에서 MCP 터널을 정식 출시(GA)했습니다. 외부에서 들어오는 인바운드 연결을 열지 않고도 사설망 내부의 MCP 서버에 Claude를 연결할 수 있습니다.",
+    "scorePct": 64
+  },
+  {
+    "rank": 2,
+    "title": "챗GPT·제미나이 학습시키는 업체 또 해킹…민감정보 유출 우려",
+    "url": "https://n.news.naver.com/mnews/article/421/0009352108",
+    "source": "네이버",
+    "publishedDate": "2026-12-19",
+    "summary": "오픈AI와 구글 등에 AI 학습용 데이터를 공급하는 미국 업체 머코어가 올해 2차례 사이버공격을 받았습니다. 민감정보 유출 우려와 함께 AI 개발사들의 공급망 보안에 비상이 걸렸습니다.",
+    "scorePct": 36
+  },
+  {
+    "rank": 3,
+    "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
+    "url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
+    "source": "MarkTechPost",
+    "publishedDate": "2026-12-18",
+    "summary": "Mistral AI가 오픈웨이트 MoE 모델 Mistral 5 Flash와 Nano를 공개했습니다. Flash는 약 4,220억 파라미터에 활성 파라미터 240억, 100만 토큰 컨텍스트 윈도우를 갖췄습니다.",
+    "scorePct": 29
+  },
+  {
+    "rank": 4,
+    "title": "앤트로픽, AI로 생물학 가설 270개 쏟아냈다…검증에 1억불 지원",
+    "url": "https://n.news.naver.com/mnews/article/001/0016508352",
+    "source": "네이버",
+    "publishedDate": "2026-12-18",
+    "summary": "Anthropic이 AI 에이전트들의 협업으로 생물학 가설 270개를 도출했습니다. 이 가설을 전 세계 연구자가 검증하도록 1억 달러를 지원하기로 했습니다.",
+    "scorePct": 21
+  },
+  {
+    "rank": 5,
+    "title": "[IT백과] 망분리 안에서 돌아가는 AI…금융권이 中 오픈웨이트 큐원·GLM을 택한 이유",
+    "url": "https://n.news.naver.com/mnews/article/138/0002252612",
+    "source": "네이버",
+    "publishedDate": "2026-12-19",
+    "summary": "국내 은행·자산운용·증권·캐피털 등 금융권 상당수가 망분리 환경의 사내 AI 플랫폼 주력 모델로 중국산 오픈웨이트 모델을 쓰고 있습니다. 대표적으로 큐원(Qwen)과 GLM이 쓰이며, 기사는 금융권이 이 모델들을 택한 이유를 짚습니다.",
+    "scorePct": 21
+  }
+]

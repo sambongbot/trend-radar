@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-18",
-  "headline": "> Claude 플러그인 로그인 연동이 22개 플러그인으로 베타 확대되고, Copilot에는 Kimi K3.1 Pro가 정식 탑재됐습니다.\n> Google은 검증된 파트너 전용 사이버보안 모델 Gemini Titanium을 공개했고, GPT 신모델의 시각 분석 능력이 화제입니다.\n> 미국 4개 주가 Anthropic·OpenAI 등 주요 AI 개발사를 안전성 문제로 제소하며 규제 압력이 커지고 있습니다.",
+  "date": "2026-12-19",
+  "headline": "> Anthropic이 사설망 안의 MCP 서버를 연결하는 MCP 터널을 Claude Enterprise에 정식 출시했습니다.\n> Mistral이 약 4,220억 파라미터 MoE 오픈웨이트 모델 Mistral 5 Flash와 Nano를 공개했습니다.\n> 금융권은 망분리 환경의 사내 AI에 중국산 오픈웨이트 모델을 쓰고 있고, AI 학습 데이터 공급 업체는 또 해킹을 당했습니다.",
   "items": [
     {
       "rank": 1,
-      "title": "AI tool updates, December 17: Sign in with Claude for plugins, GitHub CLI expiring tokens and Copilot GA in Xcode",
-      "url": "https://opentools.ai/news/ai-tool-updates-december-17-am-sign-in-with-claude-plugins",
-      "source": "OpenTools",
-      "publishedDate": "2026-12-17",
-      "summary": "Sign in with Claude가 플러그인 22개로 확대되어 베타로 열렸다. 같은 날 Xcode 27.3에서 Copilot이 정식 출시(GA)됐고, GitHub CLI의 만료형 토큰 관련 소식도 함께 전해졌다.",
-      "scorePct": 43
+      "title": "MCP tunnels are now generally available on Claude Enterprise",
+      "url": "https://claude.com/changelog/mcp-tunnels-is-generally-available",
+      "source": "Claude (Anthropic)",
+      "publishedDate": "2026-12-16",
+      "summary": "Anthropic이 Claude Enterprise에서 MCP 터널을 정식 출시(GA)했습니다. 외부에서 들어오는 인바운드 연결을 열지 않고도 사설망 내부의 MCP 서버에 Claude를 연결할 수 있습니다.",
+      "scorePct": 64
     },
     {
       "rank": 2,
-      "title": "GPT 신모델, 손가락 움직임으로 폰 비번 간파",
-      "url": "https://n.news.naver.com/mnews/article/015/0005366987",
+      "title": "챗GPT·제미나이 학습시키는 업체 또 해킹…민감정보 유출 우려",
+      "url": "https://n.news.naver.com/mnews/article/421/0009352108",
       "source": "네이버",
-      "publishedDate": "2026-12-17",
-      "summary": "GPT 신모델이 스마트폰 뒷면과 기기를 쥔 손만 찍힌 영상에서 엄지손가락의 움직임만으로 비밀번호를 알아맞혔다고 보도됐다. 입력 화면이 보이지 않는 영상에서도 정보를 추론한 사례다.",
-      "scorePct": 29
+      "publishedDate": "2026-12-19",
+      "summary": "오픈AI와 구글 등에 AI 학습용 데이터를 공급하는 미국 업체 머코어가 올해 2차례 사이버공격을 받았습니다. 민감정보 유출 우려와 함께 AI 개발사들의 공급망 보안에 비상이 걸렸습니다.",
+      "scorePct": 36
     },
     {
       "rank": 3,
-      "title": "Google launches Gemini Titanium cybersecurity AI model for partners",
-      "url": "https://qz.com/google-gemini-titanium-cybersecurity-ai-model-partners-121626",
-      "source": "Quartz",
-      "publishedDate": "2026-12-16",
-      "summary": "Google이 사이버보안 특화 모델 Gemini Titanium을 공개했다. 검증된 사용자와 파트너에게만 제한적으로 제공되며, 새로 마련된 Fairwind Beacon 프로그램을 통해 운영된다.",
+      "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
+      "url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
+      "source": "MarkTechPost",
+      "publishedDate": "2026-12-18",
+      "summary": "Mistral AI가 오픈웨이트 MoE 모델 Mistral 5 Flash와 Nano를 공개했습니다. Flash는 약 4,220억 파라미터에 활성 파라미터 240억, 100만 토큰 컨텍스트 윈도우를 갖췄습니다.",
       "scorePct": 29
     },
     {
       "rank": 4,
-      "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-      "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-      "source": "CNBC",
-      "publishedDate": "2026-12-16",
-      "summary": "로드아일랜드, 켄터키, 뉴멕시코, 뉴햄프셔 4개 주 법무장관이 Anthropic, OpenAI, Meta, SpaceX, Alphabet 등 frontier AI 개발사를 안전성 우려로 제소했다. CNBC가 12월 16일 보도했다.",
-      "scorePct": 29
+      "title": "앤트로픽, AI로 생물학 가설 270개 쏟아냈다…검증에 1억불 지원",
+      "url": "https://n.news.naver.com/mnews/article/001/0016508352",
+      "source": "네이버",
+      "publishedDate": "2026-12-18",
+      "summary": "Anthropic이 AI 에이전트들의 협업으로 생물학 가설 270개를 도출했습니다. 이 가설을 전 세계 연구자가 검증하도록 1억 달러를 지원하기로 했습니다.",
+      "scorePct": 21
     },
     {
       "rank": 5,
-      "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
-      "source": "GitHub Changelog",
-      "publishedDate": "2026-12-15",
-      "summary": "Moonshot AI의 오픈 웨이트 코딩 모델 Kimi K3.1 Pro가 GitHub Copilot에서 정식 제공(GA)된다. 대상은 Copilot Pro, Pro+ 등 유료 플랜이다.",
-      "scorePct": 29
+      "title": "[IT백과] 망분리 안에서 돌아가는 AI…금융권이 中 오픈웨이트 큐원·GLM을 택한 이유",
+      "url": "https://n.news.naver.com/mnews/article/138/0002252612",
+      "source": "네이버",
+      "publishedDate": "2026-12-19",
+      "summary": "국내 은행·자산운용·증권·캐피털 등 금융권 상당수가 망분리 환경의 사내 AI 플랫폼 주력 모델로 중국산 오픈웨이트 모델을 쓰고 있습니다. 대표적으로 큐원(Qwen)과 GLM이 쓰이며, 기사는 금융권이 이 모델들을 택한 이유를 짚습니다.",
+      "scorePct": 21
     }
   ]
 }
