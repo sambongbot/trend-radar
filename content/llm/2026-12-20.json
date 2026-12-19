@@ -1,0 +1,47 @@
+[
+  {
+    "rank": 1,
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "source": "OpenAI",
+    "publishedDate": "2026-12-18",
+    "summary": "오픈AI가 실시간 음성 모델 GPT-Live-1.2를 발표했다. 음성 대화 도중 라이브 영상을 입력으로 받는 풀 듀플렉스 방식을 지원한다.",
+    "scorePct": 43
+  },
+  {
+    "rank": 2,
+    "title": "“크리스마스 케이크 예약해줘” 한마디에 화들짝…AI 비서들, 비교해보니 [AI, 뭐래?]",
+    "url": "https://n.news.naver.com/mnews/article/016/0002739282",
+    "source": "네이버",
+    "publishedDate": "2026-12-19",
+    "summary": "\"크리스마스 케이크 예약해줘\"라는 같은 요청을 스타트업 피클, 오픈AI 닷츠, 메타 뮤즈 등 AI 에이전트 서비스에 던져 반응을 비교했다. 서비스별로 실제 예약 수행 방식과 성능 차이가 드러난다.",
+    "scorePct": 29
+  },
+  {
+    "rank": 3,
+    "title": "구글, '제미나이 헬륨' 출시...오퍼스 5.5와 동급 성능에 비용은 3분의 1",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218629",
+    "source": "AI타임스",
+    "publishedDate": "2026-12-19",
+    "summary": "구글 딥마인드가 18일(현지시간) 대규모 업무 처리, 코딩, 에이전트 실행에 특화한 '제미나이 헬륨'을 출시했다. 종합 지능 평가에서 클로드 오퍼스 5.5와 동점을 기록하면서 작업 비용은 3분의 1 수준이라고 한다.",
+    "scorePct": 29
+  },
+  {
+    "rank": 4,
+    "title": "[AI 클로즈업] 오픈AI·구글·메타·앤트로픽, 음성 AI 에이전트 경쟁 격화… 말로 업무 처리",
+    "url": "https://www.ddaily.co.kr/page/view/2026121810343100152",
+    "source": "디지털데일리",
+    "publishedDate": "2026-12-18",
+    "summary": "앤트로픽이 음성으로 문서를 작성하는 '퀵 라이트'와 모바일 실시간 통역 기능을 베타로 내놓았다. 메타도 '뮤즈 리얼타임 보이스'를 API로 공개해 오픈AI·구글까지 포함한 빅테크의 음성 AI 에이전트 경쟁이 격화되고 있다.",
+    "scorePct": 29
+  },
+  {
+    "rank": 5,
+    "title": "\"해줘\"도 요령 있게…말 한마디로 달라지는 'AI 비서 100% 활용법'[AI대리인③]",
+    "url": "https://n.news.naver.com/mnews/article/003/0014393973",
+    "source": "네이버",
+    "publishedDate": "2026-12-20",
+    "summary": "AI 비서에게 \"오늘 비 와?\"처럼 묻는 것과 \"평일마다 오전 7시에 서울 날씨를 확인하고, 퇴근 시간인 오후 6~8시에 비 소식이 있는 날만 아침에 우산을 챙기라고 알려줘\"라고 지시하는 것의 차이를 짚는다. 조건·시간·대상을 구체적으로 명시하는 프롬프트 요령을 소개한다.",
+    "scorePct": 14
+  }
+]

@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-19",
-  "headline": "> Anthropic이 사설망 안의 MCP 서버를 연결하는 MCP 터널을 Claude Enterprise에 정식 출시했습니다.\n> Mistral이 약 4,220억 파라미터 MoE 오픈웨이트 모델 Mistral 5 Flash와 Nano를 공개했습니다.\n> 금융권은 망분리 환경의 사내 AI에 중국산 오픈웨이트 모델을 쓰고 있고, AI 학습 데이터 공급 업체는 또 해킹을 당했습니다.",
+  "date": "2026-12-20",
+  "headline": "> 구글 제미나이 헬륨, 클로드 오퍼스 5.5와 동급 지능에 비용은 3분의 1\n> 오픈AI GPT-Live-1.2 공개, 음성 대화 중 실시간 영상 입력 지원\n> 앤트로픽·메타·오픈AI 음성 에이전트 경쟁 격화, AI 비서는 구체적 지시가 성능을 좌우",
   "items": [
     {
       "rank": 1,
-      "title": "MCP tunnels are now generally available on Claude Enterprise",
-      "url": "https://claude.com/changelog/mcp-tunnels-is-generally-available",
-      "source": "Claude (Anthropic)",
-      "publishedDate": "2026-12-16",
-      "summary": "Anthropic이 Claude Enterprise에서 MCP 터널을 정식 출시(GA)했습니다. 외부에서 들어오는 인바운드 연결을 열지 않고도 사설망 내부의 MCP 서버에 Claude를 연결할 수 있습니다.",
-      "scorePct": 64
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "source": "OpenAI",
+      "publishedDate": "2026-12-18",
+      "summary": "오픈AI가 실시간 음성 모델 GPT-Live-1.2를 발표했다. 음성 대화 도중 라이브 영상을 입력으로 받는 풀 듀플렉스 방식을 지원한다.",
+      "scorePct": 43
     },
     {
       "rank": 2,
-      "title": "챗GPT·제미나이 학습시키는 업체 또 해킹…민감정보 유출 우려",
-      "url": "https://n.news.naver.com/mnews/article/421/0009352108",
+      "title": "“크리스마스 케이크 예약해줘” 한마디에 화들짝…AI 비서들, 비교해보니 [AI, 뭐래?]",
+      "url": "https://n.news.naver.com/mnews/article/016/0002739282",
       "source": "네이버",
       "publishedDate": "2026-12-19",
-      "summary": "오픈AI와 구글 등에 AI 학습용 데이터를 공급하는 미국 업체 머코어가 올해 2차례 사이버공격을 받았습니다. 민감정보 유출 우려와 함께 AI 개발사들의 공급망 보안에 비상이 걸렸습니다.",
-      "scorePct": 36
+      "summary": "\"크리스마스 케이크 예약해줘\"라는 같은 요청을 스타트업 피클, 오픈AI 닷츠, 메타 뮤즈 등 AI 에이전트 서비스에 던져 반응을 비교했다. 서비스별로 실제 예약 수행 방식과 성능 차이가 드러난다.",
+      "scorePct": 29
     },
     {
       "rank": 3,
-      "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
-      "url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
-      "source": "MarkTechPost",
-      "publishedDate": "2026-12-18",
-      "summary": "Mistral AI가 오픈웨이트 MoE 모델 Mistral 5 Flash와 Nano를 공개했습니다. Flash는 약 4,220억 파라미터에 활성 파라미터 240억, 100만 토큰 컨텍스트 윈도우를 갖췄습니다.",
+      "title": "구글, '제미나이 헬륨' 출시...오퍼스 5.5와 동급 성능에 비용은 3분의 1",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218629",
+      "source": "AI타임스",
+      "publishedDate": "2026-12-19",
+      "summary": "구글 딥마인드가 18일(현지시간) 대규모 업무 처리, 코딩, 에이전트 실행에 특화한 '제미나이 헬륨'을 출시했다. 종합 지능 평가에서 클로드 오퍼스 5.5와 동점을 기록하면서 작업 비용은 3분의 1 수준이라고 한다.",
       "scorePct": 29
     },
     {
       "rank": 4,
-      "title": "앤트로픽, AI로 생물학 가설 270개 쏟아냈다…검증에 1억불 지원",
-      "url": "https://n.news.naver.com/mnews/article/001/0016508352",
-      "source": "네이버",
+      "title": "[AI 클로즈업] 오픈AI·구글·메타·앤트로픽, 음성 AI 에이전트 경쟁 격화… 말로 업무 처리",
+      "url": "https://www.ddaily.co.kr/page/view/2026121810343100152",
+      "source": "디지털데일리",
       "publishedDate": "2026-12-18",
-      "summary": "Anthropic이 AI 에이전트들의 협업으로 생물학 가설 270개를 도출했습니다. 이 가설을 전 세계 연구자가 검증하도록 1억 달러를 지원하기로 했습니다.",
-      "scorePct": 21
+      "summary": "앤트로픽이 음성으로 문서를 작성하는 '퀵 라이트'와 모바일 실시간 통역 기능을 베타로 내놓았다. 메타도 '뮤즈 리얼타임 보이스'를 API로 공개해 오픈AI·구글까지 포함한 빅테크의 음성 AI 에이전트 경쟁이 격화되고 있다.",
+      "scorePct": 29
     },
     {
       "rank": 5,
-      "title": "[IT백과] 망분리 안에서 돌아가는 AI…금융권이 中 오픈웨이트 큐원·GLM을 택한 이유",
-      "url": "https://n.news.naver.com/mnews/article/138/0002252612",
+      "title": "\"해줘\"도 요령 있게…말 한마디로 달라지는 'AI 비서 100% 활용법'[AI대리인③]",
+      "url": "https://n.news.naver.com/mnews/article/003/0014393973",
       "source": "네이버",
-      "publishedDate": "2026-12-19",
-      "summary": "국내 은행·자산운용·증권·캐피털 등 금융권 상당수가 망분리 환경의 사내 AI 플랫폼 주력 모델로 중국산 오픈웨이트 모델을 쓰고 있습니다. 대표적으로 큐원(Qwen)과 GLM이 쓰이며, 기사는 금융권이 이 모델들을 택한 이유를 짚습니다.",
-      "scorePct": 21
+      "publishedDate": "2026-12-20",
+      "summary": "AI 비서에게 \"오늘 비 와?\"처럼 묻는 것과 \"평일마다 오전 7시에 서울 날씨를 확인하고, 퇴근 시간인 오후 6~8시에 비 소식이 있는 날만 아침에 우산을 챙기라고 알려줘\"라고 지시하는 것의 차이를 짚는다. 조건·시간·대상을 구체적으로 명시하는 프롬프트 요령을 소개한다.",
+      "scorePct": 14
     }
   ]
 }
