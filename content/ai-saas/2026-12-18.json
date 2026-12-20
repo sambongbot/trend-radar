@@ -6,7 +6,7 @@
     "source": "네이버",
     "publishedDate": "2026-12-17",
     "summary": "오픈AI가 내년 봄 기업공개(IPO)를 목표로 추진하며 2월 말 상장신청서 공개를 검토 중이다. 올해 현금 소진액은 61조 원으로 예상되며 인프라 투자와 분기 적자 부담이 커지고 있다.",
-    "scorePct": 30
+    "scorePct": 36
   },
   {
     "rank": 2,
@@ -15,7 +15,7 @@
     "source": "네이버",
     "publishedDate": "2026-12-18",
     "summary": "네이버클라우드가 내년 AI 팩토리 가동을 앞두고 사업 기획부터 제품 개발, 영업·마케팅까지 조직 전반을 재편했다. 목표 가동 규모는 55㎿이며 내년 수익화 전략을 본격화한다.",
-    "scorePct": 30
+    "scorePct": 36
   },
   {
     "rank": 3,
@@ -24,7 +24,7 @@
     "source": "SiliconANGLE",
     "publishedDate": "2026-12-15",
     "summary": "AI 안전 전문기업 Irregular가 Greenoaks 주도로 2억 달러 규모 시리즈B 투자를 유치했다. 기업가치는 15억 달러이며 Thrive Capital 등이 참여했다.",
-    "scorePct": 30
+    "scorePct": 36
   },
   {
     "rank": 4,
@@ -33,7 +33,7 @@
     "source": "네이버",
     "publishedDate": "2026-12-17",
     "summary": "전화 문의와 예약을 대신하는 AI 비서 서비스가 확산하는 가운데, 거래처 전화까지 AI에게 맡기는 사례가 나와 갑론을박이 벌어졌다. 상대방이 AI 전화임을 알고 끊어버렸다는 반응도 나왔다.",
-    "scorePct": 20
+    "scorePct": 27
   },
   {
     "rank": 5,
@@ -42,6 +42,6 @@
     "source": "네이버",
     "publishedDate": "2026-12-17",
     "summary": "기자 두 명이 네이버 AI 에이전트를 써서 서로 메신저를 주고받는 대신 에이전트끼리 대화하게 했다. 에이전트들은 18일 저녁이라는 날짜를 잡고 을지로 맥줏집까지 골랐다.",
-    "scorePct": 10
+    "scorePct": 18
   }
 ]

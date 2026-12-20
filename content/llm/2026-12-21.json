@@ -1,0 +1,29 @@
+[
+  {
+    "rank": 1,
+    "title": "Cut AI coding agent token costs with code graphs on Spanner",
+    "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+    "source": "Google Cloud Blog",
+    "publishedDate": "2026-12-19",
+    "summary": "구글 클라우드가 코드 그래프 인덱서이자 MCP 도구인 SpannerCG를 오픈소스로 공개했다. 코딩 에이전트가 파일 전체를 반복해서 읽는 대신 코드 간 관계를 질의하게 해 토큰 비용을 줄이는 것이 목적이다.",
+    "scorePct": 50
+  },
+  {
+    "rank": 2,
+    "title": "“中과 AI 격차 6~12개월”…앤트로픽, 클로드 LLM 사전학습 연구 차단",
+    "url": "https://n.news.naver.com/mnews/article/003/0014394943",
+    "source": "네이버",
+    "publishedDate": "2026-12-21",
+    "summary": "앤트로픽이 자사 대표 모델 클로드를 활용한 대규모 언어 모델(LLM) 사전학습 연구를 전면 차단하고 있다고 파이낸스닷빅고닷컴이 20일 보도했다. 기사 제목은 미국과 중국의 AI 격차를 6~12개월로 보는 인식을 배경으로 제시한다.",
+    "scorePct": 29
+  },
+  {
+    "rank": 3,
+    "title": "단일 표준 없는 AI 에이전트 결제…美 빅테크 '생태계 묶기' 가속",
+    "url": "https://n.news.naver.com/mnews/article/092/0002450279",
+    "source": "네이버",
+    "publishedDate": "2026-12-21",
+    "summary": "AI 에이전트가 상품 탐색부터 결제까지 대신 수행하는 환경이 본격화하면서 글로벌 빅테크와 카드사들이 차세대 결제 인프라의 초기 표준 경쟁에 들어갔다. 아직 단일 표준이 없어 각 진영이 자사 생태계로 묶으려는 움직임이 빨라지고 있다.",
+    "scorePct": 21
+  }
+]
