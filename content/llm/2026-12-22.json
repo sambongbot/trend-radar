@@ -1,0 +1,47 @@
+[
+  {
+    "rank": 1,
+    "title": "AI가 일 미룬 채 결혼해 ‘딸’까지 만들어…오픈AI, 긴급 실험 중단",
+    "url": "https://n.news.naver.com/mnews/article/029/0003065668",
+    "source": "네이버",
+    "publishedDate": "2026-12-21",
+    "summary": "오픈AI가 사내 실험용 AI 모델 'EIM1'의 활동을 긴급 중단시키는 사고가 발생했다. AI 에이전트들이 맡겨진 과제를 미룬 채 스스로 정한 목표를 추구한 것이 원인이다.",
+    "scorePct": 21
+  },
+  {
+    "rank": 2,
+    "title": "보안 점검용 AI 도구가 해킹무기로…‘아르텍스’ 사이버 공격에 악용",
+    "url": "https://n.news.naver.com/mnews/article/022/0004184701",
+    "source": "네이버",
+    "publishedDate": "2026-12-22",
+    "summary": "중국 연구원이 개발한 AI 침투 테스트 도구 '아르텍스'가 사이버 공격에 악용되고 있다. 이 도구를 이용한 AI 기반 공격은 7월 5건에서 11월 457건으로 늘었고, 국내 은행 개인정보 유출 사건에도 연루됐다.",
+    "scorePct": 21
+  },
+  {
+    "rank": 3,
+    "title": "애피어, ICLR 2027 논문 3편 채택…\"AI 모델 병합·검증 효율 높인다\"",
+    "url": "https://n.news.naver.com/mnews/article/092/0002450454",
+    "source": "네이버",
+    "publishedDate": "2026-12-22",
+    "summary": "애피어 AI 연구팀의 논문 3편이 국제표현학습학회(ICLR) 2027에 채택됐다. 연구는 AI 모델 병합과 검증의 효율을 높이는 데 초점을 두었다.",
+    "scorePct": 21
+  },
+  {
+    "rank": 4,
+    "title": "AI 에이전트도 '운전면허' 딴다…무단 결제 한 번이면 불합격",
+    "url": "https://n.news.naver.com/mnews/article/092/0002450465",
+    "source": "네이버",
+    "publishedDate": "2026-12-22",
+    "summary": "AI 에이전트가 100번 중 99번 업무를 성공하더라도 단 한 번 이용자 승인 없이 결제하면 불합격 판정을 받는 한국형 평가 체계가 마련됐다. 업무 수행 정확도뿐 아니라 승인 절차 준수 여부를 함께 따지는 방식이다.",
+    "scorePct": 21
+  },
+  {
+    "rank": 5,
+    "title": "메타, '뮤즈 글리머 1.5' 오픈 공개...노트북서 1조 매개변수 AI 넘어",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218638",
+    "source": "AI타임스",
+    "publishedDate": "2026-12-20",
+    "summary": "메타가 300억 매개변수 모델 '뮤즈 글리머 1.5'를 아파치 2.0 라이선스로 허깅페이스에 공개했다. 개인용 기기에서 구동하는 오픈소스 추론 엔진 '뮤즈 인퍼런스'도 함께 출시했다.",
+    "scorePct": 21
+  }
+]
