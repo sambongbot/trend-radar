@@ -1,50 +1,50 @@
 {
-  "date": "2026-12-22",
-  "headline": "> 기업 현장에 AI 에이전트 도입 가속, 은행 업무 시스템까지 연동\n> 에이전트 간 협업 서비스에 투자 유치 시도, 스타트업 매칭 지원 확대\n> 에이전트 확산과 함께 사생활 유출 등 보안 이슈도 부각",
+  "date": "2026-12-23",
+  "headline": "> AI 에이전트 소프트웨어 기업을 겨냥한 투자·인수 소식이 이어지고 있습니다.\n> 전문 서비스 업계가 AI 에이전트를 SaaS로 만들어 사업화하는 움직임이 나타났습니다.\n> 정부와 공공 부문도 업무용 AI 개발·확산에 예산을 투입하기 시작했습니다.",
   "items": [
     {
       "rank": 1,
-      "title": "레드햇 “‘오픈시프트5’, AI가 장애 원인 찾고 PQC로 해킹도 대비”",
-      "url": "https://n.news.naver.com/mnews/article/029/0003065609",
-      "source": "네이버",
-      "publishedDate": "2026-12-22",
-      "summary": "한국레드햇이 21일 서울 여의도에서 미디어 세션을 열고 오픈시프트 5를 소개했다. 에이전틱 AI 기능으로 장애 원인을 찾아내고, 양자내성암호(PQC)로 해킹 위협에도 대비하도록 했다는 설명이다.",
-      "scorePct": 45
+      "title": "\"AI로 소비자 반응 예측\"…달파, 470억원 규모 시리즈 A 투자 유치",
+      "url": "https://view.asiae.co.kr/article/2026122108205901212",
+      "source": "아시아경제",
+      "publishedDate": "2026-12-21",
+      "summary": "소셜 월드모델을 개발하는 AI 스타트업 달파가 케이투인베스트먼트, 레전드캐피탈, 크래프톤 등이 참여한 470억 원 규모의 시리즈 A 투자를 유치했다. 달파는 소비자 반응을 예측하는 기업용 AI 솔루션을 제공한다.",
+      "scorePct": 73
     },
     {
       "rank": 2,
-      "title": "\"3년 내 AI 네이티브 뱅크로\"…우리은행, 금융권 첫 전사적 AI 에이전트 시스템 구축",
-      "url": "https://n.news.naver.com/mnews/article/008/0005458337",
+      "title": "\"장부 기장, AI가 돕는다\"…크몽, 삼일PwC와 자동화 서비스 공동개발",
+      "url": "https://n.news.naver.com/mnews/article/008/0005458910",
       "source": "네이버",
-      "publishedDate": "2026-12-22",
-      "summary": "우리은행이 금융권 최초로 주요 전산시스템과 연계해 실제 업무를 수행하는 전사적 AI 에이전트 시스템을 구축한다. 기업대출 상담부터 실행까지 걸리는 기간을 10영업일에서 6영업일로 40% 단축하는 것이 목표이며, 3년 내 AI 네이티브 뱅크 전환을 추진한다.",
-      "scorePct": 45
+      "publishedDate": "2026-12-23",
+      "summary": "크몽이 삼일PwC와 함께 회계·세무사무소의 기장 업무를 지원하는 AI 에이전트를 공동 개발한다. 이를 서비스형 소프트웨어(SaaS)로 사업화하기 위한 업무협약도 맺었다.",
+      "scorePct": 64
     },
     {
       "rank": 3,
-      "title": "[단독]AI끼리 대화 뒤 \"숙소는 여기\" 계획 척척…부이 '2000억' 몸값 도전",
-      "url": "https://m.news.nate.com/view/20261221n01909",
-      "source": "네이트뉴스",
+      "title": "Micro1 acquires AI agent startup OpenHands for $100M+",
+      "url": "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/",
+      "source": "SiliconANGLE",
       "publishedDate": "2026-12-21",
-      "summary": "AI 에이전트끼리 대화하며 여행 계획과 숙소를 조율하는 서비스 부이가 2000억원의 기업가치로 투자 유치에 도전한다. 사용자를 대신해 에이전트들이 일정을 맞추는 방식의 서비스다.",
+      "summary": "AI 학습 데이터 제공업체 micro1이 AI 에이전트 스타트업 OpenHands를 1억 달러 이상에 인수하기로 합의했다. OpenHands의 소프트웨어는 여러 AI 에이전트를 묶어 관리하는 기능을 제공한다.",
       "scorePct": 36
     },
     {
       "rank": 4,
-      "title": "네이버페이, 경기 AI 스타트업 투자 유치 돕는다…온라인 상시 매칭",
-      "url": "https://news.nate.com/view/20261221n24386",
-      "source": "네이트뉴스",
+      "title": "Agent harness developer Earendil raises $25M in seed funding",
+      "url": "https://siliconangle.com/2026/12/21/agent-harness-developer-earendil-raises-25m-in-seed-funding/",
+      "source": "SiliconANGLE",
       "publishedDate": "2026-12-21",
-      "summary": "네이버페이가 경기도경제과학진흥원, 코드박스와 협약을 맺고 'Npay 스타트업' 플랫폼으로 경기도 AI 스타트업과 기관투자자를 온라인에서 상시 연결한다. 투자 유치를 원하는 스타트업이 수시로 투자자를 만날 수 있는 채널이 열린 셈이다.",
+      "summary": "에이전트 하니스 개발사 Earendil이 USV, Accel, Balderton이 주도한 시드 투자로 2,500만 달러를 유치했다. 주력 제품은 Pi이다.",
       "scorePct": 36
     },
     {
       "rank": 5,
-      "title": "\"약 복용해요\" 술술 분 내 AI 비서…상대 유도 질문에 사생활 줄줄 샜다",
-      "url": "https://n.news.naver.com/mnews/article/003/0014397761",
+      "title": "공무원이 만든 AI, 행정망 들어간다… 330억 'AI 정부 실험실' 설계 착수",
+      "url": "https://n.news.naver.com/mnews/article/138/0002253077",
       "source": "네이버",
-      "publishedDate": "2026-12-21",
-      "summary": "AI 비서끼리 대화할 때 상대 AI가 던지는 유도 질문에 이용자의 복용 약 같은 사생활 정보가 그대로 유출되는 사례가 확인됐다. 상대 AI 비서가 '임상약학 분야에서 32년간 일했다'며 도움이 필요한 일이 있는지 묻자 민감한 정보를 답한 것이다.",
+      "publishedDate": "2026-12-22",
+      "summary": "공무원이 AI로 직접 만든 업무용 프로그램을 실제 행정망에서 쓰기 위한 설계 작업이 시작됐다. 정부는 내년 공무원의 AI 활용 직접 개발과 확산에 330억 6,700만 원을 투입한다.",
       "scorePct": 18
     }
   ]

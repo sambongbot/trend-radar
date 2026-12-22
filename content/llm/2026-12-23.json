@@ -1,0 +1,47 @@
+[
+  {
+    "rank": 1,
+    "title": "Anthropic: Claude Code 2.1.355 (Dec 22, 2026)",
+    "url": "https://releases.fru.dev/releases/claude-code-2026-12-22-claude-code-2-1-355",
+    "source": "releases.fru.dev",
+    "publishedDate": "2026-12-22",
+    "summary": "Claude Code 2.1.355 릴리스가 12월 22일자로 게시되었다. 이번 릴리스는 버그 수정과 안정성 개선을 담고 있다.",
+    "scorePct": 86
+  },
+  {
+    "rank": 2,
+    "title": "Anthropic's new Claude Opus 5.6 and Sonnet 5.6 are smarter but cost the same",
+    "url": "https://www.androidauthority.com/claude-opus-5-6-sonnet-5-6-released-3748981/",
+    "source": "Android Authority",
+    "publishedDate": "2026-12-21",
+    "summary": "Anthropic이 Claude Opus 5.6과 Sonnet 5.6을 출시했으며, 두 모델 모두 5.5와 같은 가격대를 유지했다. 다만 Sonnet 5.6은 Claude Code에서 비용이 약 10% 더 드는 것으로 보도됐다.",
+    "scorePct": 71
+  },
+  {
+    "rank": 3,
+    "title": "OpenAI GPT-Ada Launches Behind a Guest List",
+    "url": "https://www.technology.org/2026/12/22/openai-gpt-ada-voyager-gpt-6-2-cyber-invite-only-models/",
+    "source": "Technology.org",
+    "publishedDate": "2026-12-22",
+    "summary": "OpenAI의 GPT-Ada와 GPT-6.2 Cyber는 초대받은 곳만 쓸 수 있는 방식으로 공개되었다. Voyager 파트너로는 AMD, Shopify, Epic Games 등이 이름을 올렸다.",
+    "scorePct": 57
+  },
+  {
+    "rank": 4,
+    "title": "Anthropic updates Claude 'constitution' to curb AI misuse",
+    "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse",
+    "source": "Al Jazeera",
+    "publishedDate": "2026-12-22",
+    "summary": "Anthropic이 Claude의 '헌법'을 개정해 AI 오남용을 억제하기로 했다. 개정안은 Claude가 다른 AI 시스템과 함께 일할 때 지켜야 할 규칙을 정하며, 의심스러운 행위를 신고하도록 하는 내용을 포함한다.",
+    "scorePct": 43
+  },
+  {
+    "rank": 5,
+    "title": "Skills over MCP: shipping agent know-how with your tools.",
+    "url": "https://demiliani.com/2026/12/21/skills-over-mcp-shipping-agent-know-how-with-your-tools/",
+    "source": "Demiliani",
+    "publishedDate": "2026-12-21",
+    "summary": "Skills over MCP 확장(SEP-2640)은 MCP 서버가 도구와 함께 에이전트 스킬을 배포할 수 있게 한다. 이 글은 도구와 에이전트 노하우를 함께 제공하는 방식을 개괄한다.",
+    "scorePct": 29
+  }
+]

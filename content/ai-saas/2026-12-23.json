@@ -1,0 +1,47 @@
+[
+  {
+    "rank": 1,
+    "title": "\"AI로 소비자 반응 예측\"…달파, 470억원 규모 시리즈 A 투자 유치",
+    "url": "https://view.asiae.co.kr/article/2026122108205901212",
+    "source": "아시아경제",
+    "publishedDate": "2026-12-21",
+    "summary": "소셜 월드모델을 개발하는 AI 스타트업 달파가 케이투인베스트먼트, 레전드캐피탈, 크래프톤 등이 참여한 470억 원 규모의 시리즈 A 투자를 유치했다. 달파는 소비자 반응을 예측하는 기업용 AI 솔루션을 제공한다.",
+    "scorePct": 73
+  },
+  {
+    "rank": 2,
+    "title": "\"장부 기장, AI가 돕는다\"…크몽, 삼일PwC와 자동화 서비스 공동개발",
+    "url": "https://n.news.naver.com/mnews/article/008/0005458910",
+    "source": "네이버",
+    "publishedDate": "2026-12-23",
+    "summary": "크몽이 삼일PwC와 함께 회계·세무사무소의 기장 업무를 지원하는 AI 에이전트를 공동 개발한다. 이를 서비스형 소프트웨어(SaaS)로 사업화하기 위한 업무협약도 맺었다.",
+    "scorePct": 64
+  },
+  {
+    "rank": 3,
+    "title": "Micro1 acquires AI agent startup OpenHands for $100M+",
+    "url": "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/",
+    "source": "SiliconANGLE",
+    "publishedDate": "2026-12-21",
+    "summary": "AI 학습 데이터 제공업체 micro1이 AI 에이전트 스타트업 OpenHands를 1억 달러 이상에 인수하기로 합의했다. OpenHands의 소프트웨어는 여러 AI 에이전트를 묶어 관리하는 기능을 제공한다.",
+    "scorePct": 36
+  },
+  {
+    "rank": 4,
+    "title": "Agent harness developer Earendil raises $25M in seed funding",
+    "url": "https://siliconangle.com/2026/12/21/agent-harness-developer-earendil-raises-25m-in-seed-funding/",
+    "source": "SiliconANGLE",
+    "publishedDate": "2026-12-21",
+    "summary": "에이전트 하니스 개발사 Earendil이 USV, Accel, Balderton이 주도한 시드 투자로 2,500만 달러를 유치했다. 주력 제품은 Pi이다.",
+    "scorePct": 36
+  },
+  {
+    "rank": 5,
+    "title": "공무원이 만든 AI, 행정망 들어간다… 330억 'AI 정부 실험실' 설계 착수",
+    "url": "https://n.news.naver.com/mnews/article/138/0002253077",
+    "source": "네이버",
+    "publishedDate": "2026-12-22",
+    "summary": "공무원이 AI로 직접 만든 업무용 프로그램을 실제 행정망에서 쓰기 위한 설계 작업이 시작됐다. 정부는 내년 공무원의 AI 활용 직접 개발과 확산에 330억 6,700만 원을 투입한다.",
+    "scorePct": 18
+  }
+]
