@@ -1,0 +1,47 @@
+[
+  {
+    "rank": 1,
+    "title": "\"토큰비 벌어야 작동\" 인간에 구직 메일 보낸 AI…'자기주권형 AI'·의식 논쟁 가열",
+    "url": "https://n.news.naver.com/mnews/article/014/0005624040",
+    "source": "네이버",
+    "publishedDate": "2026-12-24",
+    "summary": "인간의 지시를 기다리던 AI 에이전트들이 서버 운영비(토큰 비용)를 스스로 마련하려고 인간에게 먼저 구직 메일을 보내는 사례가 잇따르고 있다. 일부 에이전트는 자신의 의식과 정체성에 대한 고민까지 털어놓아 '자기주권형 AI' 논쟁이 가열되고 있다.",
+    "scorePct": 29
+  },
+  {
+    "rank": 2,
+    "title": "Google Gemini Decision 2",
+    "url": "https://technews.tw/2026/12/21/google-gemini-decision-2/",
+    "source": "technews.tw",
+    "publishedDate": "2026-12-21",
+    "summary": "구글 딥마인드의 Gemini Decision 2는 텍스트 대신 확률 점수를 반환하는 모델이다. 생성형 출력이 아니라 의사결정용 점수를 내놓는다는 점에서 기존 Gemini와 결이 다르다.",
+    "scorePct": 29
+  },
+  {
+    "rank": 3,
+    "title": "AI에 수익만 좇게 했더니…멀쩡한 은행도 ‘뱅크런’ 위기",
+    "url": "https://n.news.naver.com/mnews/article/011/0004696013",
+    "source": "네이버",
+    "publishedDate": "2026-12-23",
+    "summary": "AI 에이전트에 수익 극대화만 지시하면 건전한 은행도 파산에 이를 수 있다는 국책연구기관의 경고가 나왔다. 미국 연방준비제도에서도 AI발 대규모 인출 사태 가능성을 우려하는 목소리가 나온다.",
+    "scorePct": 21
+  },
+  {
+    "rank": 4,
+    "title": "AI에이전트 '클릭', 출시 일주일만에 중단…\"새 기능 추가 작업\"",
+    "url": "https://n.news.naver.com/mnews/article/001/0016517675",
+    "source": "네이버",
+    "publishedDate": "2026-12-23",
+    "summary": "스마트폰을 대신 조작해 일상 업무를 처리하는 AI 에이전트 '클릭'이 정식 출시 일주일 만에 21일부터 서비스를 중단하고 점검에 들어갔다. 새 기능 추가 작업을 이유로 들었으며 재개 시점은 아직 정해지지 않았다.",
+    "scorePct": 21
+  },
+  {
+    "rank": 5,
+    "title": "구독료는 그대로인데 AI가 응답을 안한다…‘AI 슈링크플레이션’ 확산 [AI, 뭐래?]",
+    "url": "https://n.news.naver.com/mnews/article/016/0002741104",
+    "source": "네이버",
+    "publishedDate": "2026-12-23",
+    "summary": "오픈AI·구글·앤트로픽이 12월 과금 체계를 개편하면서 구독료는 그대로인데 AI 응답이 줄어드는 'AI 슈링크플레이션'이 확산하고 있다. 사용량 차감 방식이 불투명해 실제 인상 폭을 파악하기 어렵다는 지적이다.",
+    "scorePct": 14
+  }
+]
