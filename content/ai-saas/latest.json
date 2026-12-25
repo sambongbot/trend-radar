@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-25",
-  "headline": "> AI 비서 스타트업에 대규모 투자가 몰리며 에이전트 시장이 커지고 있다\n> 외부 AI 서비스와 기업 데이터를 잇는 MCP 등 B2B 연동 제품이 잇따라 나온다\n> 대기업은 AI 팩토리 같은 B2B 사업에 집중하고, 보안·통역 솔루션은 적용 범위를 넓힌다",
+  "date": "2026-12-26",
+  "headline": "> 바이두, 업무 자율 처리 에이전트 '샤오다' 공개…기업용 플랫폼 7,000여 곳 사용\n> 영업·CS·세무 등 버티컬 AI 에이전트 스타트업에 투자 이어져\n> AI 에이전트가 SW 시장을 잠식한다는 우려와 달리 시장은 오히려 성장 가속",
   "items": [
     {
       "rank": 1,
-      "title": "AI 비서 피클, 시리즈A로 약 970억원 유치",
-      "url": "https://www.ddaily.co.kr/page/view/2026122216105579863",
-      "source": "디지털데일리",
-      "publishedDate": "2026-12-22",
-      "summary": "AI 비서 서비스 피클이 알토스벤처스 등 국내외 투자사에서 약 970억원 규모의 시리즈A 투자를 유치했다. 기존 투자자인 와이콤비네이터와 NFX도 후속 투자에 참여했고, 국내 월간 활성 이용자는 12월 10일 100만 명을 넘었다.",
-      "scorePct": 45
+      "title": "AI가 SW 시장 잠식한다더니…오히려 성장 빨라졌다",
+      "url": "https://n.news.naver.com/mnews/article/092/0002450934",
+      "source": "네이버",
+      "publishedDate": "2026-12-26",
+      "summary": "AI 에이전트가 소프트웨어 시장을 잠식할 것이라는 우려와 달리 글로벌 SW 산업의 성장세는 오히려 빨라진 것으로 나타났다. AI 확산이 일부 SW 제품 수요를 위축시킬 수는 있지만 전체 시장은 커지고 있다는 분석이다.",
+      "scorePct": 36
     },
     {
       "rank": 2,
-      "title": "데이터라이즈, 챗GPT·클로드서 자사몰 데이터 분석하는 'MCP' 출시",
-      "url": "https://m.news.nate.com/view/20261224n28675",
-      "source": "네이트뉴스",
-      "publishedDate": "2026-12-24",
-      "summary": "데이터라이즈가 자사몰 데이터를 챗GPT와 클로드 등 외부 AI 서비스에 연결해 분석할 수 있는 MCP를 출시했다. 커머스 사업자가 별도 분석 도구 없이 대화형 AI로 자사몰 데이터를 조회·분석할 수 있게 된다.",
+      "title": "Startup Funding News Today, December 23, 2026: Quantum Systems, Pickle, Thrive Health Tech & More",
+      "url": "https://techstartups.com/2026/12/23/startup-funding-news-today-december-23-2026-quantum-systems-pickle-thrive-health-tech-more/",
+      "source": "TechStartups",
+      "publishedDate": "2026-12-23",
+      "summary": "12월 23일 기준 AI 에이전트 스타트업 피클이 7,300만 달러, 영업·CS용 AI 에이전트를 만드는 페트리코가 260만 유로를 유치했다. 브라질 세무 자동화 스타트업 노르마는 200만 달러, 글로랑은 90억 원을 조달했다.",
       "scorePct": 36
     },
     {
       "rank": 3,
-      "title": "시큐브, 독자 AI 기술로 '랜섬웨어 대응' 고도화…리눅스까지 확대",
-      "url": "https://n.news.naver.com/mnews/article/003/0014404368",
+      "title": "남동발전, ‘현장 중심·현업 주도형 AI 대전환’으로 실질적 성과 창출 ‘박차’",
+      "url": "https://n.news.naver.com/mnews/article/082/0001413519",
       "source": "네이버",
-      "publishedDate": "2026-12-25",
-      "summary": "시큐브가 AI 기반 안티랜섬웨어 솔루션 '알그리핀(rGRIFFIN) 3.0'의 지원 범위를 윈도우에서 리눅스까지 넓혔다. 다양한 운영체제에서 AI 기반 랜섬웨어 대응 체계를 쓸 수 있게 된다.",
+      "publishedDate": "2026-12-26",
+      "summary": "한국남동발전이 현장 중심·현업 주도형 AI 대전환(AX)으로 발전 현장과 경영 전반의 성과 창출에 나선다. 스마트 경영혁신, 스마트 안전, 스마트 발전 등 3개 분야를 중심으로 추진한다.",
       "scorePct": 27
     },
     {
       "rank": 4,
-      "title": "코난테크놀로지의 AI 동시통역 솔루션 '링고엑스', 국제 포럼 이어 국방·안보 분야로 적용 확대",
-      "url": "https://n.news.naver.com/mnews/article/030/0003500581",
-      "source": "네이버",
-      "publishedDate": "2026-12-25",
-      "summary": "고보안 버티컬 에이전트 전문기업 코난테크놀로지가 AI 동시통역 솔루션 '링고엑스 컨퍼런스'를 국제 포럼에 이어 국방·안보 행사로 확대 적용하고 있다. 전문용어와 약어가 많은 국방 분야에서 발언의 맥락을 파악해 번역한다.",
+      "title": "기업용 AI에 몰리는 모험자본…'130억 유치' 인포시즈 IPO 채비",
+      "url": "https://www.etoday.co.kr/news/view/2664651",
+      "source": "이투데이",
+      "publishedDate": "2026-12-24",
+      "summary": "온톨로지 기술 기업 인포시즈가 130억 원을 유치한 데 이어 2028년 상장을 목표로 미래에셋증권을 주관사로 선정했다. 다만 최근 기업용 AI 기업들이 희망 공모가 하단보다 낮게 공모가를 확정하는 사례가 이어지고 있다.",
       "scorePct": 27
     },
     {
       "rank": 5,
-      "title": "AI 팩토리·국방 AX 힘주는 네이버클라우드",
-      "url": "https://n.news.naver.com/mnews/article/009/0005782496",
-      "source": "네이버",
-      "publishedDate": "2026-12-24",
-      "summary": "네이버클라우드가 마케팅·보안·검색 서비스 등 B2B 상품 30여 개를 종료하고 AI 팩토리 사업에 집중하고 있다. 전담 조직을 꾸려 영업한 끝에 2조 원 규모의 첫 수주를 따냈고, 해외 고객 확보와 국방 AX 시장 공략도 이어가고 있다.",
-      "scorePct": 18
+      "title": "Baidu Launches Xiaoda Agent as Dazi Platform Hits 7,000 Firms",
+      "url": "https://aiweekly.co/alerts/baidu-launches-xiaoda-agent-as-dazi-platform-hits-7000-firms",
+      "source": "AI Weekly",
+      "publishedDate": "2026-12-25",
+      "summary": "바이두가 12월 25일 상하이 AI 에이전트 컨퍼런스에서 업무를 자율 처리하는 어시스턴트 '샤오다'를 공개했다. 기업용 에이전트 플랫폼 '다쯔'는 70여 개 산업, 7,000개 이상 기업이 사용 중이다.",
+      "scorePct": 27
     }
   ]
 }
