@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-26",
-  "headline": "> 코딩은 클로드, 자율 에이전트는 GPT로 용도별 강자가 갈렸습니다.\n> Z.ai가 루프 트랜스포머 GLM-5.4의 가중치를 공개하고 엔비디아도 참여했습니다.\n> 에이전트 확산과 함께 통제·거버넌스 논의가 커지고 있습니다.",
+  "date": "2026-12-27",
+  "headline": "> Anthropic, Opus 5.6 논란과 차세대 Opus의 사전학습 연구 지원 중단 선언\n> 12월 한 달간 쏟아진 미국 AI 모델 21종, 세부 정보는 부족\n> 북한 해커의 챗GPT·제미나이 악용과 구글의 디지털 휴먼 오픈소스 공개",
   "items": [
     {
       "rank": 1,
-      "title": "코딩은 클로드, 에이전트는 GPT…용도별 최강 갈린 2026년 AI 모델",
-      "url": "https://news.nate.com/view/20261225n02277",
-      "source": "디지털투데이(네이트뉴스)",
-      "publishedDate": "2026-12-25",
-      "summary": "디지털투데이가 12월 24일(현지시간) 디크립트 보도를 인용해 2026년 AI 모델 평가를 전했습니다. 코딩 부문에서는 앤트로픽 클로드가, 업무 자동화와 자율형 에이전트 부문에서는 오픈AI GPT-6.3 아스트라가 각각 최강으로 꼽혔습니다.",
-      "scorePct": 50
+      "title": "A quote from Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "source": "Simon Willison's Weblog",
+      "publishedDate": "2026-12-26",
+      "summary": "앤트로픽의 숄토 더글러스(Sholto Douglas)가 Opus 5.6에서 기능이 조용히 빠졌다는 사용자 불만에 직접 답했다. 사이먼 윌리슨 블로그가 이 발언을 인용해 소개했다.",
+      "scorePct": 57
     },
     {
       "rank": 2,
-      "title": "월스트리트 출신 데이터 과학자의 도전…AI로 빅테크 뛰어넘었다",
-      "url": "https://n.news.naver.com/mnews/article/092/0002450940",
+      "title": "[안광섭 AI 진테제] 클로드 사용 차단이 위험한 이유",
+      "url": "https://n.news.naver.com/mnews/article/092/0002450968",
       "source": "네이버",
-      "publishedDate": "2026-12-26",
-      "summary": "국내 금융 AI 스타트업 뉴로퓨전이 글로벌 AI 미래 예측 벤치마크 '포캐스트벤치'의 종합 리더보드에서 구글 딥마인드와 앤트로픽 등 빅테크를 앞질렀습니다. 월스트리트 출신 데이터 과학자가 이끄는 팀이 거둔 성과입니다.",
-      "scorePct": 29
+      "publishedDate": "2026-12-27",
+      "summary": "앤트로픽이 지난 18일 차세대 오퍼스(Opus) 모델부터 LLM 사전학습 연구를 돕지 않겠다는 정책을 공지해 AI 업계가 크게 술렁였다. 칼럼은 클로드 사용 차단이 왜 위험한지 짚는다.",
+      "scorePct": 43
     },
     {
       "rank": 3,
-      "title": "AI 에이전트, 인간의 통제가 필요한 문명의 선물 [지평 테크레이더]",
-      "url": "https://n.news.naver.com/mnews/article/009/0005782626",
+      "title": "북한 해커, 챗GPT·제미나이로 가상자산 4억달러 탈취",
+      "url": "https://n.news.naver.com/mnews/article/629/0000565427",
       "source": "네이버",
       "publishedDate": "2026-12-26",
-      "summary": "법무법인 지평의 허종 변호사가 AI 에이전트의 이용자가 빠르게 늘고 에이전트 생태계까지 형성되고 있다고 짚었습니다. 칼럼은 이런 확산 속에서 에이전트에 대한 인간의 통제가 필요하다고 주장합니다.",
-      "scorePct": 21
+      "summary": "북한 해커들이 챗GPT와 제미나이를 활용해 피해자 유인부터 악성코드 제작까지 수행하며 4억달러가 넘는 가상자산을 탈취했다. 화상회의에서 얼굴을 도용하는 수법으로 전 세계 1400명이 피해를 입었다.",
+      "scorePct": 29
     },
     {
       "rank": 4,
-      "title": "Z.ai, 루프 트랜스포머 'GLM-5.4' 가중치 공개...엔비디아도 가세",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218835",
-      "source": "AI타임스",
+      "title": "Teare on American AI: 21 December Models, 0 Details",
+      "url": "https://shattered.io/teare-bye-bye-miss-american-ai-21-december-models-zero-details-dec-24/",
+      "source": "Shattered",
       "publishedDate": "2026-12-24",
-      "summary": "Z.ai가 같은 신경망 층을 반복 사용해 추론력을 높이는 플래그십 모델 GLM-5.4의 가중치를 최초 발표 약 한 달 만에 공개했습니다. 엔비디아도 작업별 반복 횟수를 조절할 수 있는 방식으로 이 프로젝트에 가세했습니다.",
-      "scorePct": 21
+      "summary": "화제가 된 '미국 AI 위기론' 헤드라인을 2026년 12월 데이터로 검증한 글이다. 12월에 나온 모델이 21종이지만 세부 정보는 하나도 공개되지 않았다는 점을 지적한다.",
+      "scorePct": 29
     },
     {
       "rank": 5,
-      "title": "AI가 찾았다… 58년 전 아폴로 8호 사진 속 ‘中 핵실험 추정 섬광’",
-      "url": "https://n.news.naver.com/mnews/article/022/0004185897",
+      "title": "\"사진·영상으로 3D 얼굴 뚝딱\"…구글, 디지털 휴먼 기술 공짜로 풀었다",
+      "url": "https://n.news.naver.com/mnews/article/018/0006430963",
       "source": "네이버",
-      "publishedDate": "2026-12-25",
-      "summary": "앤트로픽 AI가 1968년 아폴로 8호의 연속 사진에서 중국 상공의 섬광을 찾아냈습니다. 전문가는 이 섬광이 중국의 3메가톤 수소폭탄 실험과 시간·장소가 일치한다고 분석했습니다. 수학계 난제 풀이에 이어 나온 또 하나의 과학 분야 활용 사례입니다.",
-      "scorePct": 14
+      "publishedDate": "2026-12-27",
+      "summary": "구글이 사진이나 영상으로 사람의 3D 얼굴을 재현하고 표정과 몸짓을 세밀하게 조절할 수 있는 디지털 휴먼 기술을 오픈소스로 공개했다. 기업과 개발자는 별도 라이선스 비용 없이 쓸 수 있다.",
+      "scorePct": 21
     }
   ]
 }
