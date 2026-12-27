@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-27",
-  "headline": "> Anthropic, Opus 5.6 논란과 차세대 Opus의 사전학습 연구 지원 중단 선언\n> 12월 한 달간 쏟아진 미국 AI 모델 21종, 세부 정보는 부족\n> 북한 해커의 챗GPT·제미나이 악용과 구글의 디지털 휴먼 오픈소스 공개",
+  "date": "2026-12-28",
+  "headline": "> 연구자들이 Claude에 입력한 미공개 연구의 무단 활용을 우려하며 사용 중단을 선언했습니다.\n> 구글은 제미나이 네온이 어디까지 일하고 언제 멈춰야 하는지 학습시키는 과정을 공개했습니다.\n> OpenAI는 유료 ChatGPT·Codex 요금제용 사운드 생성 시스템 카드를 냈고, 에이전트의 예매 대행도 실사용 단계에 들어섰습니다.",
   "items": [
     {
       "rank": 1,
-      "title": "A quote from Sholto Douglas, Anthropic",
-      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-      "source": "Simon Willison's Weblog",
+      "title": "AI daily Dec 26, 2026",
+      "url": "https://vcdx133.com/2026/12/26/ai-daily-dec-26-2026",
+      "source": "vcdx133.com",
       "publishedDate": "2026-12-26",
-      "summary": "앤트로픽의 숄토 더글러스(Sholto Douglas)가 Opus 5.6에서 기능이 조용히 빠졌다는 사용자 불만에 직접 답했다. 사이먼 윌리슨 블로그가 이 발언을 인용해 소개했다.",
-      "scorePct": 57
+      "summary": "2026년 12월 26일자 AI 데일리 다이제스트로, OpenAI가 유료 ChatGPT와 Codex 요금제용 사운드 생성 시스템 카드를 공개했다는 소식을 담고 있습니다. 텐센트의 오픈 웨이트 관련 소식도 함께 실렸습니다.",
+      "scorePct": 86
     },
     {
       "rank": 2,
-      "title": "[안광섭 AI 진테제] 클로드 사용 차단이 위험한 이유",
-      "url": "https://n.news.naver.com/mnews/article/092/0002450968",
+      "title": "명절 기차표 구하려 '광클' 했는데…이젠 말 한마디로 끝? [AI비서 실력고사②]",
+      "url": "https://n.news.naver.com/mnews/article/015/0005370213",
       "source": "네이버",
       "publishedDate": "2026-12-27",
-      "summary": "앤트로픽이 지난 18일 차세대 오퍼스(Opus) 모델부터 LLM 사전학습 연구를 돕지 않겠다는 정책을 공지해 AI 업계가 크게 술렁였다. 칼럼은 클로드 사용 차단이 왜 위험한지 짚는다.",
-      "scorePct": 43
+      "summary": "AI 에이전트에게 공연 예매를 맡겨 서울 중구 충무아트센터 공연의 1열 좌석을 확보했다는 후기가 뮤지컬 팬들 사이에서 화제가 됐습니다. 명절 기차표 예매처럼 '광클' 경쟁이 필요한 작업을 말 한마디로 맡기는 사례를 다룬 기사입니다.",
+      "scorePct": 21
     },
     {
       "rank": 3,
-      "title": "북한 해커, 챗GPT·제미나이로 가상자산 4억달러 탈취",
-      "url": "https://n.news.naver.com/mnews/article/629/0000565427",
+      "title": "안시킨 일 하는 AI, 구글은 어떻게 고쳤나⋯'제미나이 네온' 학습 과정 공개",
+      "url": "https://n.news.naver.com/mnews/article/031/0001087214",
       "source": "네이버",
-      "publishedDate": "2026-12-26",
-      "summary": "북한 해커들이 챗GPT와 제미나이를 활용해 피해자 유인부터 악성코드 제작까지 수행하며 4억달러가 넘는 가상자산을 탈취했다. 화상회의에서 얼굴을 도용하는 수법으로 전 세계 1400명이 피해를 입었다.",
-      "scorePct": 29
+      "publishedDate": "2026-12-28",
+      "summary": "구글이 AI 에이전트 '제미나이 네온'에게 이용자가 맡긴 일을 어디까지 수행하고 언제 멈춰야 하는지 학습시키는 과정을 공개했습니다. 업무를 정확히 처리하는지뿐 아니라 어느 시점에 멈추는지도 평가 대상으로 삼았다는 점이 특징입니다. 안 시킨 일을 하는 문제를 고치는 데 초점을 맞췄습니다.",
+      "scorePct": 21
     },
     {
       "rank": 4,
-      "title": "Teare on American AI: 21 December Models, 0 Details",
-      "url": "https://shattered.io/teare-bye-bye-miss-american-ai-21-december-models-zero-details-dec-24/",
-      "source": "Shattered",
-      "publishedDate": "2026-12-24",
-      "summary": "화제가 된 '미국 AI 위기론' 헤드라인을 2026년 12월 데이터로 검증한 글이다. 12월에 나온 모델이 21종이지만 세부 정보는 하나도 공개되지 않았다는 점을 지적한다.",
-      "scorePct": 29
+      "title": "오답 줄이고 KTX 예매 확대…정부 '모두의 AI' 고도화(종합)",
+      "url": "https://n.news.naver.com/mnews/article/018/0006431305",
+      "source": "네이버",
+      "publishedDate": "2026-12-28",
+      "summary": "정부가 지난 14일 출시한 대국민 AI 서비스 '모두의 AI'가 오답을 줄이고 KTX 예매 기능을 확대하는 방향으로 고도화됩니다. 질문 맥락을 잘못 이해하거나 추론 과정에서 오류가 나는 문제를 개선하는 작업이 진행 중입니다.",
+      "scorePct": 14
     },
     {
       "rank": 5,
-      "title": "\"사진·영상으로 3D 얼굴 뚝딱\"…구글, 디지털 휴먼 기술 공짜로 풀었다",
-      "url": "https://n.news.naver.com/mnews/article/018/0006430963",
+      "title": "\"AI가 미공개 아이디어 무단 활용... 연구실에서 클로드 안 쓰겠다\"",
+      "url": "https://n.news.naver.com/mnews/article/469/0000973826",
       "source": "네이버",
       "publishedDate": "2026-12-27",
-      "summary": "구글이 사진이나 영상으로 사람의 3D 얼굴을 재현하고 표정과 몸짓을 세밀하게 조절할 수 있는 디지털 휴먼 기술을 오픈소스로 공개했다. 기업과 개발자는 별도 라이선스 비용 없이 쓸 수 있다.",
-      "scorePct": 21
+      "summary": "AI에 입력한 미공개 연구 아이디어가 무단으로 활용될 수 있다는 의구심이 국내외 과학기술계에서 잇따르고 있습니다. 한 연구자는 연구실에서 Claude를 쓰지 않겠다고 밝혔습니다. 연구자와 AI의 대화 내용이나 작업 흔적이 모델 학습에 쓰일 수 있다는 점이 우려의 핵심입니다.",
+      "scorePct": 14
     }
   ]
 }
