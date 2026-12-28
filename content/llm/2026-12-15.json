@@ -6,7 +6,7 @@
     "source": "shattered.io",
     "publishedDate": "2026-12-12",
     "summary": "GitHub Copilot의 Enterprise와 Business 요금제를 좌석당 $39 대 $19로 비교하고, Cursor·Claude Code와도 견준 글이다. 팀 단위 AI 코딩 도구 도입 시 비용 차이를 가늠할 수 있다.",
-    "scorePct": 57
+    "scorePct": 67
   },
   {
     "rank": 2,
@@ -15,7 +15,7 @@
     "source": "Technology.org",
     "publishedDate": "2026-12-14",
     "summary": "오픈소스 추론 엔진 Magnitude는 모델을 GPU, RAM, SSD에 나눠 올려 대형 모델을 실행하며, GitHub 주간 트렌딩 1위에 올랐다. GPU 메모리가 부족한 환경에서도 큰 모델을 돌릴 수 있는 접근이다.",
-    "scorePct": 43
+    "scorePct": 50
   },
   {
     "rank": 3,
@@ -24,7 +24,7 @@
     "source": "TechCrunch",
     "publishedDate": "2026-12-13",
     "summary": "테크크런치는 앤트로픽이 Claude 사용자의 요청을 분석한 결과, 가장 많이 요청한 주제가 AI 안전이었다고 보도했다. 사용자가 모델에 기대하는 바가 성능뿐 아니라 안전성에도 있음을 보여주는 자료다.",
-    "scorePct": 29
+    "scorePct": 33
   },
   {
     "rank": 4,
@@ -33,7 +33,7 @@
     "source": "shattered.io",
     "publishedDate": "2026-12-14",
     "summary": "VS Code와 Cursor의 사용 비중을 75.9% 대 17.9%로 비교한 글로, Cursor가 Grok Build로 이름을 바꾼 사실도 다룬다. 요금제별 가격 정보도 함께 정리했다.",
-    "scorePct": 29
+    "scorePct": 33
   },
   {
     "rank": 5,
@@ -42,6 +42,6 @@
     "source": "네이버",
     "publishedDate": "2026-12-14",
     "summary": "앤트로픽 공동 창업자 다리오 아모데이 CEO는 13일 AI가 인류를 멸종시킬 가능성은 10%보다 훨씬 낮다고 밝혔다. 자사 전·현직 연구원들이 제기한 비관론에 직접 선을 그은 발언이다.",
-    "scorePct": 14
+    "scorePct": 17
   }
 ]
