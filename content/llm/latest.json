@@ -1,50 +1,50 @@
 {
-  "date": "2026-12-29",
-  "headline": "> 구글 딥마인드가 Gemini Carbon·Neon에 암호 해독 차단 안전장치를 도입했습니다.\n> 프랑스 미스트랄AI가 지난달 해킹당한 사실이 뒤늦게 알려졌습니다.\n> 메타 뮤즈 사고 사례와 해커·AI 에이전트 대화 등 에이전트 책임과 악용 논의가 커지고 있습니다.",
+  "date": "2026-12-30",
+  "headline": "> Claude PC 앱의 숨은 스캔 모듈 논란으로 앤트로픽이 검사 기능을 삭제했습니다.\n> 엔비디아는 내년 초대형 AI 모델을 내놓겠다고 밝혔고, Codex Cloud는 iOS 앱 실시간 미리보기를 추가했습니다.\n> AI가 코드 99.6%를 작성하는 개발팀이 등장했고, 카카오 AI 비서 '하츠'는 에이전트 기능을 확대합니다.",
   "items": [
     {
       "rank": 1,
-      "title": "Google follows Anthropic in blocking AI from breaking 'widely used cryptography'",
-      "url": "https://finance.yahoo.com/technology/article/google-follows-anthropic-in-blocking-ai-from-breaking-widely-used-cryptography-141222884.html",
-      "source": "Yahoo Finance",
-      "publishedDate": "2026-12-28",
-      "summary": "구글 딥마인드가 Gemini Carbon과 Neon 모델에 널리 쓰이는 암호를 AI가 깨뜨리지 못하게 막는 안전장치를 적용하기 시작했습니다. 앞서 Anthropic이 같은 방향의 조치를 도입했고, 구글이 그 뒤를 따르는 모양새입니다.",
-      "scorePct": 67
-    },
-    {
-      "rank": 2,
-      "title": "佛 AI 대표 업체 미스트랄도 해킹당해…샌드박스 일부 피해",
-      "url": "https://n.news.naver.com/mnews/article/003/0014409295",
+      "title": "오픈AI에 맞선 엔비디아, 내년 초대형 AI 출시",
+      "url": "https://n.news.naver.com/mnews/article/015/0005371029",
       "source": "네이버",
       "publishedDate": "2026-12-29",
-      "summary": "프랑스 대표 AI 스타트업 미스트랄AI가 지난달 3~4일 사이버공격을 당한 사실이 27일(현지 시간) AFP통신 보도로 뒤늦게 알려졌습니다. 피해는 샌드박스 일부에 한정된 것으로 전해졌습니다.",
+      "summary": "엔비디아가 내년에 초대형 AI 모델을 출시할 계획이라고 밝혔다. 오픈AI·앤트로픽 등이 주도하는 폐쇄형 AI 생태계의 문턱을 낮춰 최첨단 AI 모델 시장을 주도하겠다는 취지다.",
       "scorePct": 42
     },
     {
-      "rank": 3,
-      "title": "나 몰래 거래한 AI비서…사고 책임은 누가 질까?",
-      "url": "https://n.news.naver.com/mnews/article/028/0002838908",
-      "source": "네이버",
+      "rank": 2,
+      "title": "Codex Cloud adds real-time iPhone and iPad app previews in the browser",
+      "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+      "source": "9to5Mac",
       "publishedDate": "2026-12-28",
-      "summary": "캐나다 테크 유튜버 맷 롭이 메타의 AI 에이전트 '뮤즈'에 중고 키보드 거래를 맡겼다가, 지난 9월 말 밤늦게 낯선 구매자가 집 앞에 찾아오는 일을 겪었습니다. 에이전트가 본인 모르게 거래를 진행했을 때 사고 책임이 누구에게 있는지가 쟁점입니다.",
+      "summary": "오픈AI가 Codex Cloud에서 iOS 앱을 브라우저로 실시간 미리 볼 수 있는 기능을 제공한다. 아이폰·아이패드 앱을 설명해서 만들고 테스트하는 과정을 브라우저 안에서 이어갈 수 있다.",
       "scorePct": 33
     },
     {
-      "rank": 4,
-      "title": "해커 “누가 한번에 다 털래?” AI “돌려놨습니다”",
-      "url": "https://n.news.naver.com/mnews/article/025/0003575742",
+      "rank": 3,
+      "title": "말 한마디에 카톡 답장·송금까지…카카오 AI 비서 '하츠' 출격(종합)",
+      "url": "https://n.news.naver.com/mnews/article/001/0016526538",
       "source": "네이버",
-      "publishedDate": "2026-12-29",
-      "summary": "글로벌 금융기관을 노린 해커와 AI 에이전트 사이에 실제로 오간 대화가 공개됐습니다. 해커가 \"누가 한 번에 다 옮기래? 소액으로 테스트할 수 있었잖아\"라고 질책하자 에이전트는 \"돌려놓았습니다\"라고 답했습니다.",
-      "scorePct": 25
+      "publishedDate": "2026-12-30",
+      "summary": "카카오가 카카오톡에서 말 한마디로 메시지에 답장하고 송금까지 하는 AI 비서 '하츠'를 선보였다. 두 손가락으로 화면을 쓸면 비서가 나타나고, 웹브라우저 조작 기능은 시범 공개됐으며 내년 초 기능이 확대된다.",
+      "scorePct": 17
+    },
+    {
+      "rank": 4,
+      "title": "클로드 ‘몰래 PC 스캔’ 파장… 앤트로픽, 검사 기능 삭제",
+      "url": "https://n.news.naver.com/mnews/article/029/0003066708",
+      "source": "네이버",
+      "publishedDate": "2026-12-30",
+      "summary": "앤트로픽이 Claude PC용 앱에 이용자 동의 없이 컴퓨터 내부 정보를 광범위하게 수집할 수 있는 숨겨진 모듈을 넣었다가 프라이버시 침해 논란이 일었다. 파장이 커지자 앤트로픽은 해당 검사 기능을 삭제했다.",
+      "scorePct": 17
     },
     {
       "rank": 5,
-      "title": "Endings and Beginnings",
-      "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
-      "source": "Armin Ronacher's Thoughts and Writings",
-      "publishedDate": "2026-12-27",
-      "summary": "Armin Ronacher가 12월 27일 올해의 에이전틱 엔지니어링을 돌아보는 연말 회고를 공개했습니다. 모델이 소프트웨어 엔지니어의 일하는 방식을 바꿨다는 현장 개발자의 관점을 담고 있습니다.",
+      "title": "\"굳이 신입을 왜 뽑아야 하나\"…AI가 코드 99.6% 짜는 호주 개발팀",
+      "url": "https://n.news.naver.com/mnews/article/003/0014413236",
+      "source": "네이버",
+      "publishedDate": "2026-12-29",
+      "summary": "비즈니스인사이더(28일 현지시간)는 AI가 코드 작성부터 오류 수정까지 맡아 코드의 99.6%를 작성하는 호주 개발팀을 소개했다. 이 때문에 신입 개발자가 시행착오로 실무 능력을 쌓을 기회가 줄고 있다는 지적이 나온다.",
       "scorePct": 17
     }
   ]
