@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-30",
-  "headline": "> 광고 에이전시용 AI 에이전트가 업무 90%를 줄이며 매출 6배 성장을 앞두고 있습니다.\n> 공간 데이터·AI 광고 기술 스타트업에 시리즈A·B 투자가 이어졌습니다.\n> AI 보안 플랫폼 기업의 경영 체제 전환과 휴머노이드의 산업 현장 적용 시도도 눈에 띕니다.",
+  "date": "2026-12-31",
+  "headline": "> 개인용 AI 에이전트가 기업용 플랫폼의 다음 사업으로 떠오르고 있습니다.\n> 에이전트 권한 통제와 보안 기업 인수, 대형 시리즈A가 이어지며 자금이 에이전트 인프라로 몰립니다.\n> B2B 영업과 업무 자동화 서비스에서는 베타 고객의 유료 전환 같은 실제 성과가 나오기 시작했습니다.",
   "items": [
     {
       "rank": 1,
-      "title": "광고 에이전시 업무 90% 줄인 AI ‘글로우비’, 올해 매출 6배 뛴다",
-      "url": "https://n.news.naver.com/mnews/article/243/0000107708",
-      "source": "네이버",
+      "title": "채널코퍼레이션, AI 비서 서비스 '모모' 출시",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219031",
+      "source": "AI타임스",
       "publishedDate": "2026-12-30",
-      "summary": "광고 에이전시용 AI 에이전트 '글로우비(Glow.B)'를 운영하는 바이엇의 올해 연매출이 약 17억 원으로 전년 대비 6배 가까이 성장할 전망이다. 이 서비스는 광고 에이전시의 업무를 90% 줄인 것으로 소개됐다.",
-      "scorePct": 45
+      "summary": "채널코퍼레이션이 2027년 1월 개인용 AI 에이전트 '모모'를 출시한다고 밝혔다. 채널톡을 쓰는 25만 고객사의 상담 데이터를 바탕으로 교환·환불·예약 변경 같은 후속 업무를 처리하는 서비스다.",
+      "scorePct": 64
     },
     {
       "rank": 2,
-      "title": "골목길까지 3D 데이터로…비지트, 현대차증권 등 시리즈A 유치",
-      "url": "https://n.news.naver.com/mnews/article/008/0005461642",
-      "source": "네이버",
-      "publishedDate": "2026-12-30",
-      "summary": "카메라 영상 기반 3차원 공간 데이터 기업 비지트가 현대차증권이 운용하는 블라인드 조합으로부터 시리즈A 투자를 유치했다. 2018년 설립된 이 회사는 고가의 라이다 장비 없이 카메라 영상만으로 골목길까지 3D 데이터를 구축한다.",
-      "scorePct": 36
+      "title": "상생랩스 '솔븐AI' 베타, LOI 체결 12개사 유상 계약 전환",
+      "url": "https://www.mt.co.kr/industry/2026/12/28/2026122810483490327",
+      "source": "머니투데이",
+      "publishedDate": "2026-12-28",
+      "summary": "AI 스타트업 상생랩스는 8월 도입의향서(LOI)를 체결한 12개 고객사가 메신저 기반 AI 업무 서비스 '솔븐AI' 베타를 모두 유상 계약으로 전환했다고 밝혔다.",
+      "scorePct": 45
     },
     {
       "rank": 3,
-      "title": "이동 데이터 30억건으로 옥외광고 효과 예측…드래프타입 30억원 시리즈B 투자 유치",
-      "url": "https://www.newstap.co.kr/news/articleView.html?idxno=341331",
-      "source": "뉴스탭",
-      "publishedDate": "2026-12-29",
-      "summary": "공간 데이터·AI 광고 기술 기업 드래프타입이 스톤브릿지벤처스로부터 약 30억원 규모의 시리즈B 투자를 유치했다. 이동 데이터 30억건을 활용해 옥외광고 효과를 예측하며, 투자금은 공간 데이터 인프라 확대와 광고 효과 예측·측정 기술 고도화에 쓰인다.",
-      "scorePct": 36
+      "title": "달파, 시리즈A 470억원 유치… 행동 예측 AI 연구 확대",
+      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899763",
+      "source": "한스경제",
+      "publishedDate": "2026-12-30",
+      "summary": "인공지능 스타트업 달파가 이달 시리즈A로 470억원을 유치했다고 30일 밝혔다. 누적 투자금은 603억원이며, 사람들이 기업의 의사결정에 어떻게 반응할지 예측하는 '소셜 월드모델' 연구를 확대한다.",
+      "scorePct": 45
     },
     {
       "rank": 4,
-      "title": "에이딘로보틱스, 섬유산업에 휴머노이드 투입 추진",
-      "url": "https://n.news.naver.com/mnews/article/018/0006432489",
-      "source": "네이버",
+      "title": "엔트러스트, AI 에이전트 권한 통제 '플레인아이디' 인수…약 2억5,000만 달러 추산",
+      "url": "https://www.jemin.com/news/articleView.html?idxno=856281",
+      "source": "제민일보",
       "publishedDate": "2026-12-30",
-      "summary": "로봇 감각지능 전문기업 에이딘로보틱스가 한국섬유기계융합연구원과 협력해 섬유산업 현장에 휴머노이드를 적용하는 기술 개발에 나선다. 로봇 부품·시스템과 휴머노이드 솔루션 개발이 협력 범위에 포함된다.",
-      "scorePct": 27
+      "summary": "미국 신원보안 기업 엔트러스트가 AI 에이전트의 권한을 실시간으로 통제하는 이스라엘 기업 플레인아이디를 인수했다고 29일(현지시간) 발표했다. 거래액은 비공개이나 CTech는 약 2억5,000만 달러로 추산했다.",
+      "scorePct": 45
     },
     {
       "rank": 5,
-      "title": "이글루코퍼레이션, 27년 만에 각자대표…AI 보안 수익화 '속도'",
-      "url": "https://n.news.naver.com/mnews/article/293/0000095568",
-      "source": "네이버",
-      "publishedDate": "2026-12-29",
-      "summary": "이글루코퍼레이션이 창립 27년 만에 창업자 대표 체제에서 전문경영인 각자대표 체제로 전환한다. AI 기반 보안 플랫폼 사업을 확대하고 경영 효율성을 높이려는 행보다.",
-      "scorePct": 18
+      "title": "Zodiem Unveils Autonomous AI Demo Agents for B2B SaaS Sales",
+      "url": "https://martechseries.com/predictive-ai/ai-platforms-machine-learning/zodiem-unveils-autonomous-ai-demo-agents-for-b2b-saas-sales/",
+      "source": "MarTech Series",
+      "publishedDate": "2026-12-28",
+      "summary": "Zodiem이 B2B 소프트웨어 구매자에게 개인화된 제품 시연을 제공하는 자율형 AI 데모 에이전트 플랫폼을 공개했다. B2B SaaS 영업 단계에 AI 에이전트를 투입하는 신규 제품이다.",
+      "scorePct": 45
     }
   ]
 }

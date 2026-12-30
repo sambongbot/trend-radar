@@ -1,0 +1,47 @@
+[
+  {
+    "rank": 1,
+    "title": "채널코퍼레이션, AI 비서 서비스 '모모' 출시",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219031",
+    "source": "AI타임스",
+    "publishedDate": "2026-12-30",
+    "summary": "채널코퍼레이션이 2027년 1월 개인용 AI 에이전트 '모모'를 출시한다고 밝혔다. 채널톡을 쓰는 25만 고객사의 상담 데이터를 바탕으로 교환·환불·예약 변경 같은 후속 업무를 처리하는 서비스다.",
+    "scorePct": 64
+  },
+  {
+    "rank": 2,
+    "title": "상생랩스 '솔븐AI' 베타, LOI 체결 12개사 유상 계약 전환",
+    "url": "https://www.mt.co.kr/industry/2026/12/28/2026122810483490327",
+    "source": "머니투데이",
+    "publishedDate": "2026-12-28",
+    "summary": "AI 스타트업 상생랩스는 8월 도입의향서(LOI)를 체결한 12개 고객사가 메신저 기반 AI 업무 서비스 '솔븐AI' 베타를 모두 유상 계약으로 전환했다고 밝혔다.",
+    "scorePct": 45
+  },
+  {
+    "rank": 3,
+    "title": "달파, 시리즈A 470억원 유치… 행동 예측 AI 연구 확대",
+    "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899763",
+    "source": "한스경제",
+    "publishedDate": "2026-12-30",
+    "summary": "인공지능 스타트업 달파가 이달 시리즈A로 470억원을 유치했다고 30일 밝혔다. 누적 투자금은 603억원이며, 사람들이 기업의 의사결정에 어떻게 반응할지 예측하는 '소셜 월드모델' 연구를 확대한다.",
+    "scorePct": 45
+  },
+  {
+    "rank": 4,
+    "title": "엔트러스트, AI 에이전트 권한 통제 '플레인아이디' 인수…약 2억5,000만 달러 추산",
+    "url": "https://www.jemin.com/news/articleView.html?idxno=856281",
+    "source": "제민일보",
+    "publishedDate": "2026-12-30",
+    "summary": "미국 신원보안 기업 엔트러스트가 AI 에이전트의 권한을 실시간으로 통제하는 이스라엘 기업 플레인아이디를 인수했다고 29일(현지시간) 발표했다. 거래액은 비공개이나 CTech는 약 2억5,000만 달러로 추산했다.",
+    "scorePct": 45
+  },
+  {
+    "rank": 5,
+    "title": "Zodiem Unveils Autonomous AI Demo Agents for B2B SaaS Sales",
+    "url": "https://martechseries.com/predictive-ai/ai-platforms-machine-learning/zodiem-unveils-autonomous-ai-demo-agents-for-b2b-saas-sales/",
+    "source": "MarTech Series",
+    "publishedDate": "2026-12-28",
+    "summary": "Zodiem이 B2B 소프트웨어 구매자에게 개인화된 제품 시연을 제공하는 자율형 AI 데모 에이전트 플랫폼을 공개했다. B2B SaaS 영업 단계에 AI 에이전트를 투입하는 신규 제품이다.",
+    "scorePct": 45
+  }
+]
