@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-31",
-  "headline": "> Anthropic이 Opus 5.6의 데이터 보존 정책을 강화했습니다.\n> 구글 제미나이 코드 일부가 해킹으로 유출돼 AI 모델 보안에 비상이 걸렸습니다.\n> OpenAI의 퍼플렉서티 기반 AI 속도 제한 구상과 정부의 4.6조 원 프론티어 AI 투자가 주목받았습니다.",
+  "date": "2027-01-01",
+  "headline": "> SpaceX의 Anthropic 모델 응답 기반 Grok 학습 의혹이 불거졌습니다.\n> 네이버가 건당 6원에 웹사이트를 조작하는 에이전트용 모델을 공개했습니다.\n> 에이전트가 결제 등 되돌리기 어려운 작업을 하기 전 사람 승인을 받게 하는 안전 기준이 확산 중입니다.",
   "items": [
     {
       "rank": 1,
-      "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
-      "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+      "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+      "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
       "source": "The Decoder",
       "publishedDate": "2026-12-30",
-      "summary": "Anthropic이 Claude Opus 5.6의 프롬프트와 응답을 기본 30일간 보관하도록 바꿨습니다. 제로 데이터 보존(ZDR) 계약을 맺은 기업 고객도 예외가 아니어서, 사용 범위가 제한됩니다.",
+      "summary": "뉴욕타임스에 따르면 SpaceX 측이 1년 넘게 Anthropic의 모델을 활용해 Grok을 학습시켰다고 한다. 경쟁 모델의 응답을 학습 데이터로 쓴 정황이 보도되면서 모델 증류와 이용약관 위반 논란이 다시 불거지고 있다.",
       "scorePct": 50
     },
     {
       "rank": 2,
-      "title": "제미나이 코드 빼낸 해커…'AI 두뇌'까지 탈취땐 재앙",
-      "url": "https://n.news.naver.com/mnews/article/009/0005784851",
+      "title": "AI 에이전트 ‘버드’ 키우는 네이버, 건당 6원에 웹사이트 조작하는 모델 공개",
+      "url": "https://n.news.naver.com/mnews/article/366/0001215167",
       "source": "네이버",
-      "publishedDate": "2026-12-30",
-      "summary": "구글이 크리스마스 연휴에 해킹당해 제미나이의 코드 일부가 유출됐으며, 직원 인증 취약점이 악용된 것으로 전해졌습니다. 빅테크 AI 모델 코드가 유출된 첫 사례로 FBI가 수사 중이고, 모델 가중치까지 탈취되면 모델을 손쉽게 복제할 수 있다는 우려가 나옵니다.",
+      "publishedDate": "2026-12-31",
+      "summary": "네이버가 이용자 대신 웹사이트를 조작하는 새 AI 모델 '하이퍼클로바X 옴니'를 공개했으며, 건당 약 6원 수준의 비용을 내세웠다. 여러 AI와 도구를 조율하는 '팀장' 역할을 맡아 자사 서비스와 공공·국방 분야 등에 활용될 예정이다.",
       "scorePct": 33
     },
     {
       "rank": 3,
-      "title": "Voice-controlled 3D printing with OpenAI",
-      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
-      "source": "Simon Willison's Weblog",
-      "publishedDate": "2026-12-30",
-      "summary": "Simon Willison이 Mac에서 음성 프롬프트로 간단한 3D 모델을 만들어 Bambu Studio에 넣고, 이를 바로 프린터로 보내는 과정을 소개했습니다. OpenAI 음성 기능을 활용한 실용 사례입니다.",
-      "scorePct": 33
+      "title": "AI 에이전트 결제 전 사람 승인 받도록…카카오, 새 윤리 원칙 마련",
+      "url": "https://n.news.naver.com/mnews/article/421/0009374350",
+      "source": "네이버",
+      "publishedDate": "2027-01-01",
+      "summary": "카카오가 AI 에이전트가 결제, 계약, 데이터 삭제처럼 되돌리기 어려운 작업을 수행할 때 사람의 사전 승인을 받도록 하는 AI 서비스 안전 관리 기준을 마련했다. 에이전트의 자율 실행 범위를 제한하는 구체적 원칙을 제시한 사례다.",
+      "scorePct": 25
     },
     {
       "rank": 4,
-      "title": "Can a word-guessing game keep AI under control?",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "source": "TechCrunch",
-      "publishedDate": "2026-12-28",
-      "summary": "OpenAI의 Jakub Pachocki가 퍼플렉서티를 업계 전반에 적용할 AI 속도 제한 장치로 쓰자는 구상을 내놨습니다. 연구자들은 이 방식에서 세 가지 맹점을 지적했습니다.",
-      "scorePct": 33
+      "title": "아스테로모프, 연구 맥락 반영하는 AI 문헌 검색 모델 ‘아스테로랭크’ 개발",
+      "url": "https://n.news.naver.com/mnews/article/144/0001157728",
+      "source": "네이버",
+      "publishedDate": "2027-01-01",
+      "summary": "과학 초지능 AI 기업 아스테로모프가 연구 맥락에 맞춰 문헌 검색 결과를 재정렬하는 AI 문헌 검색 모델 '아스테로랭크'를 개발했다. AI의 과학적 추론 역량을 높이기 위한 목적으로, 단순 키워드 일치가 아닌 연구 맥락을 반영한다.",
+      "scorePct": 25
     },
     {
       "rank": 5,
-      "title": "‘한국판 클로드 미토스’ 개발할 AI기업 세운다…정부, 4.6조 투입",
-      "url": "https://n.news.naver.com/mnews/article/020/0003773581",
+      "title": "“에이전트형 AI 활용 수학·과학적 난제 해결 시도 폭증할 것”",
+      "url": "https://n.news.naver.com/mnews/article/005/0001894649",
       "source": "네이버",
-      "publishedDate": "2026-12-30",
-      "summary": "정부가 내년에 4조6450억 원을 출자해 미국·중국 최상위 AI에 맞설 프론티어 AI 개발 기업을 세운다고 밝혔습니다. 민간 투자까지 합치면 9조 원 이상이 투입되며, 이른바 '한국판 클로드 미토스'를 목표로 합니다.",
-      "scorePct": 17
+      "publishedDate": "2027-01-01",
+      "summary": "AI 로보틱스 분야 석학이 에이전트형 AI를 활용한 수학·과학 난제 해결 시도가 크게 늘 것이라고 전망했다. 지난해 AI가 한 세기 넘게 풀리지 않던 수학 난제의 해법을 내놓았던 점이 근거로 언급됐다.",
+      "scorePct": 25
     }
   ]
 }
