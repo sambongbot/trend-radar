@@ -1,51 +1,51 @@
 {
-  "date": "2027-01-01",
-  "headline": "> SpaceX의 Anthropic 모델 응답 기반 Grok 학습 의혹이 불거졌습니다.\n> 네이버가 건당 6원에 웹사이트를 조작하는 에이전트용 모델을 공개했습니다.\n> 에이전트가 결제 등 되돌리기 어려운 작업을 하기 전 사람 승인을 받게 하는 안전 기준이 확산 중입니다.",
+  "date": "2027-01-02",
+  "headline": "> Grok 5가 Gemini 4 Neon과 동급이라는 평가가 나오며 모델 경쟁이 이어짐\n> 앤트로픽이 클로드 이용자 정보를 외부 업체에 잘못 보낸 사고로 협력업체 전수 감사에 착수함\n> AI 에이전트가 주문과 전화 같은 실제 행동을 맡는 사례가 늘고 있음",
   "items": [
     {
       "rank": 1,
-      "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
-      "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
-      "source": "The Decoder",
-      "publishedDate": "2026-12-30",
-      "summary": "뉴욕타임스에 따르면 SpaceX 측이 1년 넘게 Anthropic의 모델을 활용해 Grok을 학습시켰다고 한다. 경쟁 모델의 응답을 학습 데이터로 쓴 정황이 보도되면서 모델 증류와 이용약관 위반 논란이 다시 불거지고 있다.",
-      "scorePct": 50
+      "title": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "source": "Simon Willison's Weblog",
+      "publishedDate": "2026-12-31",
+      "summary": "SpaceX Super Intelligence의 Grok 5가 공개됐고, Artificial Analysis는 이 모델을 Gemini 4 Neon과 같은 수준으로 평가했다. 함께 소개된 River-1-Base는 Simon Willison이 정리한 글에서 다뤄진다.",
+      "scorePct": 67
     },
     {
       "rank": 2,
-      "title": "AI 에이전트 ‘버드’ 키우는 네이버, 건당 6원에 웹사이트 조작하는 모델 공개",
-      "url": "https://n.news.naver.com/mnews/article/366/0001215167",
+      "title": "앤트로픽, 일주일 새 개인정보 사고 두 건…외부 협력업체 전수 감사",
+      "url": "https://n.news.naver.com/mnews/article/138/0002253975",
       "source": "네이버",
-      "publishedDate": "2026-12-31",
-      "summary": "네이버가 이용자 대신 웹사이트를 조작하는 새 AI 모델 '하이퍼클로바X 옴니'를 공개했으며, 건당 약 6원 수준의 비용을 내세웠다. 여러 AI와 도구를 조율하는 '팀장' 역할을 맡아 자사 서비스와 공공·국방 분야 등에 활용될 예정이다.",
-      "scorePct": 33
+      "publishedDate": "2027-01-02",
+      "summary": "앤트로픽이 클로드 이용자의 채팅 제목과 일부 위치 정보를 외부 사기 탐지 업체에 잘못 보낸 사실을 인정하고 사과했다. 일주일 사이 개인정보 사고가 두 건 발생했고, 이에 따라 외부 협력업체 전수 감사에 들어갔다.",
+      "scorePct": 50
     },
     {
       "rank": 3,
-      "title": "AI 에이전트 결제 전 사람 승인 받도록…카카오, 새 윤리 원칙 마련",
-      "url": "https://n.news.naver.com/mnews/article/421/0009374350",
+      "title": "‘AI 석학’ 스튜어트 러셀 교수, 대형언어모델 개발 경쟁은 “10조 달러짜리 실수”[신년 인터뷰]",
+      "url": "https://n.news.naver.com/mnews/article/032/0003492599",
       "source": "네이버",
-      "publishedDate": "2027-01-01",
-      "summary": "카카오가 AI 에이전트가 결제, 계약, 데이터 삭제처럼 되돌리기 어려운 작업을 수행할 때 사람의 사전 승인을 받도록 하는 AI 서비스 안전 관리 기준을 마련했다. 에이전트의 자율 실행 범위를 제한하는 구체적 원칙을 제시한 사례다.",
-      "scorePct": 25
+      "publishedDate": "2027-01-02",
+      "summary": "AI 석학 스튜어트 러셀 UC버클리 교수는 신년 인터뷰에서 대형언어모델 개발 경쟁을 \"10조 달러짜리 실수\"라고 평가했다. 빅테크 기업이 천문학적 자금을 쏟아붓는 현재의 방향을 비판한 것이다.",
+      "scorePct": 33
     },
     {
       "rank": 4,
-      "title": "아스테로모프, 연구 맥락 반영하는 AI 문헌 검색 모델 ‘아스테로랭크’ 개발",
-      "url": "https://n.news.naver.com/mnews/article/144/0001157728",
+      "title": "쯔양도 안 통했는데…‘60만명’ 이탈 사태에 특단의 대책, 뭐길래",
+      "url": "https://n.news.naver.com/mnews/article/016/0002744362",
       "source": "네이버",
-      "publishedDate": "2027-01-01",
-      "summary": "과학 초지능 AI 기업 아스테로모프가 연구 맥락에 맞춰 문헌 검색 결과를 재정렬하는 AI 문헌 검색 모델 '아스테로랭크'를 개발했다. AI의 과학적 추론 역량을 높이기 위한 목적으로, 단순 키워드 일치가 아닌 연구 맥락을 반영한다.",
+      "publishedDate": "2027-01-02",
+      "summary": "요기요가 AI 에이전트 피클과의 연동을 추진한다. 이를 통해 앱을 쓰지 않고도 검색부터 주문·결제까지 할 수 있게 한다는 구상이며, 60만 명 이탈 사태에 대한 대책으로 나왔다.",
       "scorePct": 25
     },
     {
       "rank": 5,
-      "title": "“에이전트형 AI 활용 수학·과학적 난제 해결 시도 폭증할 것”",
-      "url": "https://n.news.naver.com/mnews/article/005/0001894649",
+      "title": "\"일정 짜줘\"가 끝이 아니다…AI 비서와 떠난 여행",
+      "url": "https://n.news.naver.com/mnews/article/648/0000053951",
       "source": "네이버",
-      "publishedDate": "2027-01-01",
-      "summary": "AI 로보틱스 분야 석학이 에이전트형 AI를 활용한 수학·과학 난제 해결 시도가 크게 늘 것이라고 전망했다. 지난해 AI가 한 세기 넘게 풀리지 않던 수학 난제의 해법을 내놓았던 점이 근거로 언급됐다.",
-      "scorePct": 25
+      "publishedDate": "2027-01-02",
+      "summary": "AI 비서가 일본의 유명 케이크 매장에 일본어로 직접 전화해 재고를 확인했다. 본점에 케이크가 120개 이상 남았다는 답을 받아 길 안내까지 제안한 여행 활용 사례다.",
+      "scorePct": 17
     }
   ]
 }

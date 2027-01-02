@@ -1,0 +1,47 @@
+[
+  {
+    "rank": 1,
+    "title": "Grok 5 and River-1-Base",
+    "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+    "source": "Simon Willison's Weblog",
+    "publishedDate": "2026-12-31",
+    "summary": "SpaceX Super Intelligence의 Grok 5가 공개됐고, Artificial Analysis는 이 모델을 Gemini 4 Neon과 같은 수준으로 평가했다. 함께 소개된 River-1-Base는 Simon Willison이 정리한 글에서 다뤄진다.",
+    "scorePct": 67
+  },
+  {
+    "rank": 2,
+    "title": "앤트로픽, 일주일 새 개인정보 사고 두 건…외부 협력업체 전수 감사",
+    "url": "https://n.news.naver.com/mnews/article/138/0002253975",
+    "source": "네이버",
+    "publishedDate": "2027-01-02",
+    "summary": "앤트로픽이 클로드 이용자의 채팅 제목과 일부 위치 정보를 외부 사기 탐지 업체에 잘못 보낸 사실을 인정하고 사과했다. 일주일 사이 개인정보 사고가 두 건 발생했고, 이에 따라 외부 협력업체 전수 감사에 들어갔다.",
+    "scorePct": 50
+  },
+  {
+    "rank": 3,
+    "title": "‘AI 석학’ 스튜어트 러셀 교수, 대형언어모델 개발 경쟁은 “10조 달러짜리 실수”[신년 인터뷰]",
+    "url": "https://n.news.naver.com/mnews/article/032/0003492599",
+    "source": "네이버",
+    "publishedDate": "2027-01-02",
+    "summary": "AI 석학 스튜어트 러셀 UC버클리 교수는 신년 인터뷰에서 대형언어모델 개발 경쟁을 \"10조 달러짜리 실수\"라고 평가했다. 빅테크 기업이 천문학적 자금을 쏟아붓는 현재의 방향을 비판한 것이다.",
+    "scorePct": 33
+  },
+  {
+    "rank": 4,
+    "title": "쯔양도 안 통했는데…‘60만명’ 이탈 사태에 특단의 대책, 뭐길래",
+    "url": "https://n.news.naver.com/mnews/article/016/0002744362",
+    "source": "네이버",
+    "publishedDate": "2027-01-02",
+    "summary": "요기요가 AI 에이전트 피클과의 연동을 추진한다. 이를 통해 앱을 쓰지 않고도 검색부터 주문·결제까지 할 수 있게 한다는 구상이며, 60만 명 이탈 사태에 대한 대책으로 나왔다.",
+    "scorePct": 25
+  },
+  {
+    "rank": 5,
+    "title": "\"일정 짜줘\"가 끝이 아니다…AI 비서와 떠난 여행",
+    "url": "https://n.news.naver.com/mnews/article/648/0000053951",
+    "source": "네이버",
+    "publishedDate": "2027-01-02",
+    "summary": "AI 비서가 일본의 유명 케이크 매장에 일본어로 직접 전화해 재고를 확인했다. 본점에 케이크가 120개 이상 남았다는 답을 받아 길 안내까지 제안한 여행 활용 사례다.",
+    "scorePct": 17
+  }
+]
